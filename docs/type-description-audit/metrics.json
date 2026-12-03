@@ -1,0 +1,1842 @@
+{
+  "scope": "16 primary descriptions from TypesHub; current uncommitted text, not deployed-site state",
+  "created": "2026-12-02T15:57:38.251775+03:00",
+  "core_segments": 654,
+  "types": [
+    {
+      "code": "ИЛЭ",
+      "name": "Дон Кихот",
+      "source": "src/content/docs/types/ИЛЭ Семантика 2016.md",
+      "sha256": "0f9da7dd43210da1f27557778161bea77ae7a932b0507683da27886c35fd026c",
+      "all_segments": 162,
+      "all_words": 1994,
+      "short_fragments_up_to_3_words": 1,
+      "segments_without_terminal_punctuation": 2,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 7,
+        "function_role": 24,
+        "function_manifest": 53,
+        "traits": 46
+      },
+      "core_segments": 53,
+      "core_words": 628,
+      "core_mean_words": 11.8,
+      "core_long_segments_over_30_words": 1,
+      "concreteness": {
+        "A": 13,
+        "B": 36,
+        "C": 4
+      },
+      "concreteness_percent": {
+        "A": 24.5,
+        "B": 67.9,
+        "C": 7.5
+      },
+      "situations": 4,
+      "functions_with_situation": 4,
+      "function_scores": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "СЭИ",
+      "name": "Дюма",
+      "source": "src/content/docs/types/СЭИ Семантика 2016.md",
+      "sha256": "d11cc8f9cc1ed6350ebe4575599768f23bc2d042ee4bfc1d115efe8fae326369",
+      "all_segments": 173,
+      "all_words": 1977,
+      "short_fragments_up_to_3_words": 5,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 13,
+        "function_role": 24,
+        "function_manifest": 49,
+        "traits": 55
+      },
+      "core_segments": 49,
+      "core_words": 544,
+      "core_mean_words": 11.1,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 16,
+        "B": 28,
+        "C": 5
+      },
+      "concreteness_percent": {
+        "A": 32.7,
+        "B": 57.1,
+        "C": 10.2
+      },
+      "situations": 4,
+      "functions_with_situation": 3,
+      "function_scores": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЭСЭ",
+      "name": "Гюго",
+      "source": "src/content/docs/types/ЭСЭ Семантика (2016).md",
+      "sha256": "ffca5bab7e0f094fa6f858b3c0e6a0bb9a71331c6ae86bf19e2b845832a10c88",
+      "all_segments": 145,
+      "all_words": 1807,
+      "short_fragments_up_to_3_words": 2,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 6,
+        "function_role": 24,
+        "function_manifest": 32,
+        "traits": 51
+      },
+      "core_segments": 32,
+      "core_words": 417,
+      "core_mean_words": 13.0,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 10,
+        "B": 19,
+        "C": 3
+      },
+      "concreteness_percent": {
+        "A": 31.2,
+        "B": 59.4,
+        "C": 9.4
+      },
+      "situations": 2,
+      "functions_with_situation": 2,
+      "function_scores": [
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЛИИ",
+      "name": "Робеспьер",
+      "source": "src/content/docs/types/ЛИИ v1.5 2026.md",
+      "sha256": "187cb7d53f49d7af67de41170a2d6ec33099bce740f60e036d759fca4151f14b",
+      "all_segments": 161,
+      "all_words": 2106,
+      "short_fragments_up_to_3_words": 0,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 7,
+        "block_role": 9,
+        "block_manifest": 14,
+        "function_role": 20,
+        "function_manifest": 51,
+        "traits": 45
+      },
+      "core_segments": 51,
+      "core_words": 730,
+      "core_mean_words": 14.3,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 10,
+        "B": 35,
+        "C": 6
+      },
+      "concreteness_percent": {
+        "A": 19.6,
+        "B": 68.6,
+        "C": 11.8
+      },
+      "situations": 6,
+      "functions_with_situation": 5,
+      "function_scores": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "aspect_scores": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЭИЭ",
+      "name": "Гамлет",
+      "source": "src/content/docs/types/ЭИЭ v1.6 2026.md",
+      "sha256": "cfdcc8854647014623ba5ee08fec0d6d079068cd860a1be516075c214a3918a7",
+      "all_segments": 195,
+      "all_words": 2376,
+      "short_fragments_up_to_3_words": 0,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 6,
+        "block_role": 9,
+        "block_manifest": 16,
+        "function_role": 20,
+        "function_manifest": 34,
+        "traits": 46,
+        "relations": 49
+      },
+      "core_segments": 34,
+      "core_words": 425,
+      "core_mean_words": 12.5,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 11,
+        "B": 22,
+        "C": 1
+      },
+      "concreteness_percent": {
+        "A": 32.4,
+        "B": 64.7,
+        "C": 2.9
+      },
+      "situations": 1,
+      "functions_with_situation": 1,
+      "function_scores": [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЛСИ",
+      "name": "Максим Горький",
+      "source": "src/content/docs/types/ЛСИ Семантика 2016.mdx",
+      "sha256": "8383dada58dc1be90c0ba6655796aff58740e0c4cad180dc9a185c40c05f0fa2",
+      "all_segments": 152,
+      "all_words": 1905,
+      "short_fragments_up_to_3_words": 0,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 8,
+        "function_role": 24,
+        "function_manifest": 40,
+        "traits": 48
+      },
+      "core_segments": 40,
+      "core_words": 539,
+      "core_mean_words": 13.5,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 12,
+        "B": 24,
+        "C": 4
+      },
+      "concreteness_percent": {
+        "A": 30.0,
+        "B": 60.0,
+        "C": 10.0
+      },
+      "situations": 4,
+      "functions_with_situation": 4,
+      "function_scores": [
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "СЛЭ",
+      "name": "Жуков",
+      "source": "src/content/docs/types/СЛЭ Семантика 2016.md",
+      "sha256": "121eda985328cbf6808bdf1ca599217c9bbf70dea1b920537726670232e6d2da",
+      "all_segments": 162,
+      "all_words": 1875,
+      "short_fragments_up_to_3_words": 1,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 11,
+        "block_manifest": 9,
+        "function_role": 24,
+        "function_manifest": 43,
+        "traits": 52
+      },
+      "core_segments": 43,
+      "core_words": 502,
+      "core_mean_words": 11.7,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 8,
+        "B": 33,
+        "C": 2
+      },
+      "concreteness_percent": {
+        "A": 18.6,
+        "B": 76.7,
+        "C": 4.7
+      },
+      "situations": 2,
+      "functions_with_situation": 2,
+      "function_scores": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ИЭИ",
+      "name": "Есенин",
+      "source": "src/content/docs/types/ИЭИ Семантика 2016.md",
+      "sha256": "e6805742f3b2d124f2944427865938683a86e51c9fbad011b8c1d5b54f84675a",
+      "all_segments": 165,
+      "all_words": 1893,
+      "short_fragments_up_to_3_words": 1,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 9,
+        "block_role": 9,
+        "block_manifest": 10,
+        "function_role": 24,
+        "function_manifest": 46,
+        "traits": 52
+      },
+      "core_segments": 46,
+      "core_words": 510,
+      "core_mean_words": 11.1,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 14,
+        "B": 26,
+        "C": 6
+      },
+      "concreteness_percent": {
+        "A": 30.4,
+        "B": 56.5,
+        "C": 13.0
+      },
+      "situations": 5,
+      "functions_with_situation": 4,
+      "function_scores": [
+        2,
+        3,
+        3,
+        3,
+        1,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 7,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЛИЭ",
+      "name": "Джек Лондон",
+      "source": "src/content/docs/types/ЛИЭ Семантика (2016).md",
+      "sha256": "83b59f5822ed9ff590b1a91c608a851d73c0f40359073e2872a9fa65b1ea74cd",
+      "all_segments": 149,
+      "all_words": 1649,
+      "short_fragments_up_to_3_words": 0,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 8,
+        "function_role": 21,
+        "function_manifest": 37,
+        "traits": 51
+      },
+      "core_segments": 37,
+      "core_words": 460,
+      "core_mean_words": 12.4,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 4,
+        "B": 29,
+        "C": 4
+      },
+      "concreteness_percent": {
+        "A": 10.8,
+        "B": 78.4,
+        "C": 10.8
+      },
+      "situations": 3,
+      "functions_with_situation": 3,
+      "function_scores": [
+        2,
+        3,
+        3,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 7,
+      "aspect_coverage_at_least_2": 7,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЭСИ",
+      "name": "Драйзер",
+      "source": "src/content/docs/types/ЭСИ Семантика 2016.md",
+      "sha256": "8cd9f159e1739fc8f754bf9b403eb7304e153648dd38d040d65137f724b3773e",
+      "all_segments": 151,
+      "all_words": 1775,
+      "short_fragments_up_to_3_words": 2,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 8,
+        "function_role": 24,
+        "function_manifest": 42,
+        "traits": 45
+      },
+      "core_segments": 42,
+      "core_words": 477,
+      "core_mean_words": 11.4,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 10,
+        "B": 30,
+        "C": 2
+      },
+      "concreteness_percent": {
+        "A": 23.8,
+        "B": 71.4,
+        "C": 4.8
+      },
+      "situations": 2,
+      "functions_with_situation": 2,
+      "function_scores": [
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "СЭЭ",
+      "name": "Наполеон",
+      "source": "src/content/docs/types/СЭЭ Семантика 2016.md",
+      "sha256": "2af5a7622e6ae33c859b19e181aaf8ae6f449e76d718a3316e1024d16fcfcbe0",
+      "all_segments": 144,
+      "all_words": 1676,
+      "short_fragments_up_to_3_words": 2,
+      "segments_without_terminal_punctuation": 3,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 12,
+        "function_role": 24,
+        "function_manifest": 30,
+        "traits": 46
+      },
+      "core_segments": 30,
+      "core_words": 369,
+      "core_mean_words": 12.3,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 10,
+        "B": 18,
+        "C": 2
+      },
+      "concreteness_percent": {
+        "A": 33.3,
+        "B": 60.0,
+        "C": 6.7
+      },
+      "situations": 2,
+      "functions_with_situation": 2,
+      "function_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 7,
+      "model_labels_match": true
+    },
+    {
+      "code": "ИЛИ",
+      "name": "Бальзак",
+      "source": "src/content/docs/types/ИЛИ Семантика (2016).md",
+      "sha256": "ae23918c331dd11731ebf6e3ea246e0bd5b2fc3484488e4e196bb9ec43eea0c8",
+      "all_segments": 899,
+      "all_words": 6641,
+      "short_fragments_up_to_3_words": 381,
+      "segments_without_terminal_punctuation": 648,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "source_note": 10,
+        "block_role": 9,
+        "block_manifest": 6,
+        "function_role": 24,
+        "function_manifest": 20,
+        "appendix_function": 381,
+        "traits": 59,
+        "appendix_relations": 304,
+        "relations": 63
+      },
+      "core_segments": 20,
+      "core_words": 281,
+      "core_mean_words": 14.1,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 7,
+        "B": 12,
+        "C": 1
+      },
+      "concreteness_percent": {
+        "A": 35.0,
+        "B": 60.0,
+        "C": 5.0
+      },
+      "situations": 1,
+      "functions_with_situation": 1,
+      "function_scores": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ИЭЭ",
+      "name": "Гексли",
+      "source": "src/content/docs/types/ИЭЭ Семантика (2016).md",
+      "sha256": "3abc9af244de15f2879d7333080b378d99339655814273321723801b3975d4f3",
+      "all_segments": 164,
+      "all_words": 1936,
+      "short_fragments_up_to_3_words": 2,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 10,
+        "function_role": 24,
+        "function_manifest": 42,
+        "traits": 56
+      },
+      "core_segments": 42,
+      "core_words": 504,
+      "core_mean_words": 12.0,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 13,
+        "B": 25,
+        "C": 4
+      },
+      "concreteness_percent": {
+        "A": 31.0,
+        "B": 59.5,
+        "C": 9.5
+      },
+      "situations": 4,
+      "functions_with_situation": 4,
+      "function_scores": [
+        2,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "СЛИ",
+      "name": "Габен",
+      "source": "src/content/docs/types/СЛИ Семантика (2016).md",
+      "sha256": "d55674bc6f9b3efc45508b7cdb717f64eeaf98cd63eb4bc57ac03aabf2842c57",
+      "all_segments": 161,
+      "all_words": 1801,
+      "short_fragments_up_to_3_words": 0,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 15,
+        "profile": 9,
+        "block_role": 9,
+        "block_manifest": 6,
+        "function_role": 24,
+        "function_manifest": 42,
+        "traits": 56
+      },
+      "core_segments": 42,
+      "core_words": 487,
+      "core_mean_words": 11.6,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 14,
+        "B": 25,
+        "C": 3
+      },
+      "concreteness_percent": {
+        "A": 33.3,
+        "B": 59.5,
+        "C": 7.1
+      },
+      "situations": 3,
+      "functions_with_situation": 3,
+      "function_scores": [
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЛСЭ",
+      "name": "Штирлиц",
+      "source": "src/content/docs/types/ЛСЭ Семантика 2016.md",
+      "sha256": "2f0a36ffe4db3d62659c504dbd5b2ab9a16117e98b3d78c09cd7324f557fa7d1",
+      "all_segments": 162,
+      "all_words": 1916,
+      "short_fragments_up_to_3_words": 0,
+      "segments_without_terminal_punctuation": 2,
+      "layers": {
+        "guide": 15,
+        "profile": 8,
+        "block_role": 9,
+        "block_manifest": 9,
+        "function_role": 24,
+        "function_manifest": 44,
+        "traits": 53
+      },
+      "core_segments": 44,
+      "core_words": 518,
+      "core_mean_words": 11.8,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 9,
+        "B": 32,
+        "C": 3
+      },
+      "concreteness_percent": {
+        "A": 20.5,
+        "B": 72.7,
+        "C": 6.8
+      },
+      "situations": 2,
+      "functions_with_situation": 2,
+      "function_scores": [
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "aspect_scores": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    },
+    {
+      "code": "ЭИИ",
+      "name": "Достоевский",
+      "source": "src/content/docs/types/ЭИИ v1.5 2026.md",
+      "sha256": "668b6b03bb37ad370a034859b2f11300033be81dbd7c1dda76ef8379465b17e3",
+      "all_segments": 168,
+      "all_words": 2077,
+      "short_fragments_up_to_3_words": 2,
+      "segments_without_terminal_punctuation": 1,
+      "layers": {
+        "guide": 16,
+        "profile": 9,
+        "block_role": 9,
+        "block_manifest": 17,
+        "function_role": 20,
+        "function_manifest": 49,
+        "traits": 48
+      },
+      "core_segments": 49,
+      "core_words": 677,
+      "core_mean_words": 13.8,
+      "core_long_segments_over_30_words": 0,
+      "concreteness": {
+        "A": 4,
+        "B": 38,
+        "C": 7
+      },
+      "concreteness_percent": {
+        "A": 8.2,
+        "B": 77.6,
+        "C": 14.3
+      },
+      "situations": 7,
+      "functions_with_situation": 6,
+      "function_scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "aspect_scores": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "function_coverage_at_least_2": 8,
+      "aspect_coverage_at_least_2": 8,
+      "model_labels_match": true
+    }
+  ],
+  "exact_repeats": [
+    {
+      "text": "<тип> анализирует силовое воздействие и волевые качества.",
+      "ids": [
+        "ЛСИ-F2-01",
+        "ЭСИ-F2-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "ЧС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> бывают не уверены в своем потенциале или в своих возможностях определять потенциал.",
+      "ids": [
+        "ЛСИ-F4-03",
+        "ЭСИ-F4-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> воодушевляют перспективы, информация о перспективах, о том, что в его поступках есть смысл.",
+      "ids": [
+        "ЛСИ-F6-01",
+        "ЭСИ-F6-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> говорит и думает о причинах.",
+      "ids": [
+        "ИЛЭ-F2-01",
+        "СЛЭ-F2-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> легко структурирует информацию, упорядочивает объекты и объясняет причинно-следственные связи, если видит, что это кому-то нужно и его труд уместен.",
+      "ids": [
+        "ИЛИ-F8-01",
+        "СЛИ-F8-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> много размышляет и говорит о времени, своевременности и смысле.",
+      "ids": [
+        "ЭИЭ-F2-01",
+        "ЛИЭ-F2-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> могут быть не уверены в правильности своего понимания отношений и уровня психологической дистанции.",
+      "ids": [
+        "ИЛЭ-F4-04",
+        "СЛЭ-F4-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> нуждается, чтобы его ориентировали во времени: когда что-то делать более своевременно или с каким темпом (в каком режиме) ему лучше действовать.",
+      "ids": [
+        "ЛСИ-F6-02",
+        "ЭСИ-F6-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> ожидает поддержки в структурировании информации и организации пространства.",
+      "ids": [
+        "ЭСЭ-F5-01",
+        "ЭИЭ-F5-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          5,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> подсознательно и автоматически регулирует уровень давления в жизни.",
+      "ids": [
+        "СЭИ-F7-01",
+        "СЛИ-F7-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "ЧС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> практичные, умеют в результате своего труда создавать качественные продукты, предметы.",
+      "ids": [
+        "ЛСИ-F8-01",
+        "ЭСИ-F8-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "БС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> с воодушевлением относится к проявлениям воли, устойчивости, настойчивости и властных качеств, а также к идеям, направленным на достижение влияния.",
+      "ids": [
+        "ЭИЭ-F6-01",
+        "ЛИЭ-F6-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> сложно перестраивать свои планы и гибко ориентироваться во времени, нередко бывает, что они приходят на полчаса раньше или на полчаса позже, потому что им трудно рассчитать время.",
+      "ids": [
+        "ЭСЭ-F4-02",
+        "ЛСЭ-F4-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> старается сохранять свое понимание корректности, и если ситуация, в которую он вовлечен, не согласуется с ним, это скорее всего вызовет у него протест и критическое отношение.",
+      "ids": [
+        "ИЛЭ-F4-02",
+        "СЛЭ-F4-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> стараются придерживаться естественных правил в отношениях, но, конечно, каждый человек будет воспринимать их по-своему.",
+      "ids": [
+        "ИЛЭ-F4-01",
+        "СЛЭ-F4-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "<тип> умеет шутить, особенно на людях.",
+      "ids": [
+        "ЛИЭ-F3-03",
+        "ЛСЭ-F3-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          3,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "адекватно воспитанные <тип> любят трудиться и могут делать это долго и упорно.",
+      "ids": [
+        "ИЛЭ-F8-02",
+        "СЛЭ-F8-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "быстро воспринимает конструктивную информацию, особенно на логичные темы.",
+      "ids": [
+        "ИЛЭ-F2-03",
+        "СЛЭ-F2-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "в сосредоточенном состоянии много внимания уделяет своей силе воли и целям.",
+      "ids": [
+        "СЭИ-F7-05",
+        "СЛИ-F7-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "ЧС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "в экстремальных ситуациях может оказывать мощный эмоциональный напор.",
+      "ids": [
+        "ЛИЭ-F3-05",
+        "ЛСЭ-F3-06"
+      ],
+      "position_aspect_pairs": [
+        [
+          3,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "видение перспектив, хорошие прогнозы вдохновляют <тип>, вводят его в рабочий режим.",
+      "ids": [
+        "ИЛЭ-F7-05",
+        "ИЭЭ-F7-05"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "видит мир немного размыто (в самой его сути), не вдаваясь в детали.",
+      "ids": [
+        "ИЛЭ-F1-04",
+        "ИЭЭ-F1-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          1,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "для <тип> очень важно развивать свою ответственность и корректность.",
+      "ids": [
+        "ИЛЭ-F4-07",
+        "СЛЭ-F4-07"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "для <тип> это выглядит, как несоответствие общества естественным законам.",
+      "ids": [
+        "ИЛЭ-F4-06",
+        "СЛЭ-F4-06"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "для <тип> это информация о времени и перспективах.",
+      "ids": [
+        "СЛЭ-F5-01",
+        "СЭЭ-F5-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          5,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "ему бывает не сложно навязать свою точку зрения на эти темы.",
+      "ids": [
+        "ИЛЭ-F5-03",
+        "ИЭЭ-F5-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          5,
+          "БС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "если <тип> хочет кого-то мотивировать, он обращает внимание на перспективы или показывает, какой смысл заключён в поступке.",
+      "ids": [
+        "ЭИЭ-F2-03",
+        "ЛИЭ-F2-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "если хочет отказать, говорит, что нет времени, потому что воспринимает поток времени как что-то неотвратимое, императивное, с чем можно только считаться.",
+      "ids": [
+        "ИЛЭ-F7-09",
+        "ИЭЭ-F7-08"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "заботятся о других, если видят, что им нужна помощь.",
+      "ids": [
+        "ЛСИ-F8-02",
+        "ЭСИ-F8-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "БС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "идеи, особенно уникальные, насыщенные потенциалом, вызывают у <тип> эмоциональный подъем.",
+      "ids": [
+        "ЭСЭ-F6-01",
+        "ЛСЭ-F6-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "им нелегко дается понимание абстракций, особенно если нет четких определений.",
+      "ids": [
+        "ЛСИ-F4-04",
+        "ЭСИ-F4-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "использует свое время и чувство времени для других.",
+      "ids": [
+        "ИЛЭ-F7-03",
+        "ИЭЭ-F7-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "их эмоциональные состояния якорятся и могут без внешних стимулов довольно долго сохраняться.",
+      "ids": [
+        "ИЛЭ-F6-04",
+        "СЛЭ-F6-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "критически относятся к оценке их потенциала (особенно негативной).",
+      "ids": [
+        "ЛСИ-F4-05",
+        "ЭСИ-F4-05"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "легко ориентируется в структурах и схемах.",
+      "ids": [
+        "ИЛЭ-F2-02",
+        "СЛЭ-F2-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "любит разобраться в том, как что-то устроено, экспериментировать.",
+      "ids": [
+        "ИЛЭ-F2-07",
+        "СЛЭ-F2-07"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "любят придумывать технологии и методики.",
+      "ids": [
+        "ИЛЭ-F8-04",
+        "СЛЭ-F8-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "может замечать недостатки в распределении времени у других людей и советовать им по этому поводу.",
+      "ids": [
+        "ИЛЭ-F7-04",
+        "ИЭЭ-F7-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "может любить все решать в последний момент, потому что именно тогда будет все видно, все возможности.",
+      "ids": [
+        "ИЛЭ-F7-02",
+        "ИЭЭ-F7-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          7,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "например, <тип> могут любить ходить по магазинам с друзьями.",
+      "ids": [
+        "ИЛЭ-F5-04",
+        "ИЭЭ-F5-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          5,
+          "БС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "например, <тип> может мирить людей, чтобы у них (или в коллективе) была более комфортная атмосфера.",
+      "ids": [
+        "СЭЭ-F8-02",
+        "ИЭЭ-F8-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "например, использование дисциплинарных мер в социальной организации.",
+      "ids": [
+        "ЛСИ-F2-04",
+        "ЭСИ-F2-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "ЧС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "нередко <тип> подвержены эмоциональному влиянию.",
+      "ids": [
+        "ИЛЭ-F6-03",
+        "СЛЭ-F6-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "неудачи в этой теме вызывают у него сильные негативные чувства.",
+      "ids": [
+        "ИЛЭ-F4-08",
+        "СЛЭ-F4-08"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "обычно хорошо ориентируется в пространстве.",
+      "ids": [
+        "ИЛЭ-F2-06",
+        "СЛЭ-F2-06"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "он нуждается в том, чтобы ему помогали с придумыванием чего-то нового, объясняли суть, указывали на потенциальные возможности.",
+      "ids": [
+        "ЭСЭ-F6-02",
+        "ЛСЭ-F6-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "они ценят свое время и с благодарностью относятся к тому, кто помогает им его экономить или более осмысленно распределять.",
+      "ids": [
+        "СЛЭ-F5-03",
+        "СЭЭ-F5-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          5,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "основная функция <тип> - интуиция.",
+      "ids": [
+        "ИЛЭ-F1-01",
+        "ИЭЭ-F1-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          1,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "отношение ко времени - самая глубокая и важная часть психики <тип>.",
+      "ids": [
+        "ЭСЭ-F4-01",
+        "ЛСЭ-F4-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "оценивает в людях прогностические способности и пунктуальность.",
+      "ids": [
+        "ЛСИ-F6-04",
+        "ЭСИ-F6-05"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "поддерживают чистоту и уют.",
+      "ids": [
+        "ЛСИ-F8-04",
+        "ЭСИ-F8-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "БС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "подобная деятельность автоматически вызывает у него побуждение к реализации этих идей.",
+      "ids": [
+        "ЭСЭ-F6-03",
+        "ЛСЭ-F6-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "при необходимости помочь близким предоставляют конкретную помощь делами или методическими советами, которые считают уместными.",
+      "ids": [
+        "ИЛЭ-F8-03",
+        "СЛЭ-F8-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "при необходимости помочь другим он готов увидеть новые возможности, понять суть ситуации и продумать план развития.",
+      "ids": [
+        "ЭИЭ-F8-02",
+        "ЛИЭ-F8-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "при обсуждении нравственных норм может демонстрировать неприятие общественной морали и упрямиться в своей точке зрения.",
+      "ids": [
+        "ИЛЭ-F4-05",
+        "СЛЭ-F4-05"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "причем, если ему надо, может начать легко манипулировать аргументами для достижения своей цели.",
+      "ids": [
+        "ИЛЭ-F2-05",
+        "СЛЭ-F2-05"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "с протестом относятся к ситуациям, в которых их режим пытаются корректировать.",
+      "ids": [
+        "ЭСЭ-F4-04",
+        "ЛСЭ-F4-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "БИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "считает, что взаимодействие должно приводить к какому-то продукту, оценивает действия с точки зрения достижения перспективной цели.",
+      "ids": [
+        "ИЛЭ-F8-01",
+        "СЛЭ-F8-01"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "также <тип> любит шутить шутки, делает это экспансивно, может сам пошутить и сам потом смеяться, чтобы заразить других.",
+      "ids": [
+        "СЭЭ-F8-03",
+        "ИЭЭ-F8-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          8,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "умеет выделить главную идею.",
+      "ids": [
+        "ИЛЭ-F1-03",
+        "ИЭЭ-F1-03"
+      ],
+      "position_aspect_pairs": [
+        [
+          1,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "умеет говорить логично, часто стремится к этому.",
+      "ids": [
+        "ИЛЭ-F2-04",
+        "СЛЭ-F2-04"
+      ],
+      "position_aspect_pairs": [
+        [
+          2,
+          "БЛ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "часто имеет хороший вкус, как минимум устойчивый и осознанный.",
+      "ids": [
+        "СЭИ-F1-06",
+        "СЛИ-F1-06"
+      ],
+      "position_aspect_pairs": [
+        [
+          1,
+          "БС"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "эмоциональные люди заряжают его, поддерживают его в тонусе.",
+      "ids": [
+        "ИЛЭ-F6-02",
+        "СЛЭ-F6-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          6,
+          "ЧЭ"
+        ]
+      ],
+      "same_pair": true
+    },
+    {
+      "text": "это значит, что понимание мира или ситуаций - это самое сердце психики <тип>, оно инертно и не склонно меняться.",
+      "ids": [
+        "ЛСИ-F4-02",
+        "ЭСИ-F4-02"
+      ],
+      "position_aspect_pairs": [
+        [
+          4,
+          "ЧИ"
+        ]
+      ],
+      "same_pair": true
+    }
+  ],
+  "sensitivity": {
+    "EII_C_percent_with_one_C_relabelled_B": 12.2,
+    "IEI_C_percent": 13.0
+  }
+}

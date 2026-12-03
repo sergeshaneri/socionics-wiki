@@ -1,0 +1,2 @@
+# Keep frozen source bytes and reproducibility hashes unchanged by checkout.
+* -text

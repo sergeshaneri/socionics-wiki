@@ -1,0 +1,116 @@
+{
+  "executed": "2026-12-02T16:22:14.659522+03:00",
+  "python": "3.14.9 (main, Oct 21 2026, 17:48:58) [MSC v.1944 64 bit (AMD64)]",
+  "repository": "main worktree",
+  "source_articles_modified_by_audit": false,
+  "sources_checked": 16,
+  "reference_tables_checked": 1,
+  "replay_files_checked": 30,
+  "replay_file_sets_equal": true,
+  "replay_file_hashes_equal": true,
+  "evidence_file_excluded_from_its_own_hash_map": "verification.json",
+  "file_sha256": {
+    "analyze.py": "26821a7b9bd9b3c146acae8b76af0a031fe900ba3852ce0029776e37cd85f54e",
+    "corpus.json": "376051827f6ab753b42b3e39000ce9a4fcee3b9fe8dd956f803bc2690d7d9c36",
+    "INDEX.md": "96ee4a967cff91bb56327fa6446305a4cdd6b7f18f16175fe4a9ac88883db83d",
+    "METHODOLOGY.md": "ad763476078781488ed36d567819898f5660448e4b0ac00c62f5faa14eadb58a",
+    "metrics.json": "342f8ab62a11af5e3f418c4330191191111d80143c95745cb116a55cebd38fd4",
+    "model-reference.json": "7e65f845656c2a458308c64ca4c711aba28fd1ae921b3b7755de763eb93819bf",
+    "reading-packet.md": "242152f365dcbdf5b6fa894bf93beb6684e5652738d565f110512721e6f96949",
+    "review-01.json": "5dcd97605204fe60e3b0bb5b4052de75d720f634a1bddb4eb0b73c946cf5a77d",
+    "review-02.json": "67539f46ca725e6a23ed1b302980d023308545a0f946f4bcc1e2ca459a8ea24b",
+    "review-03.json": "5c3814ed5e405880cfe3f75babb7a294790f3fff12fa8dd85be08bc12c009fc0",
+    "review-04.json": "5b7c152f16b33ddad65c7c909c55b9b46d4a959aae9c2d3fae93a9821a1dc45d",
+    "sentences.csv": "2d324968f30feb6d73e80ed7d9c253007a49d164ec96ca8c79f0794d60c9760d",
+    "sources/ИЛИ Семантика (2016).md": "ae23918c331dd11731ebf6e3ea246e0bd5b2fc3484488e4e196bb9ec43eea0c8",
+    "sources/ИЛЭ Семантика 2016.md": "0f9da7dd43210da1f27557778161bea77ae7a932b0507683da27886c35fd026c",
+    "sources/ИЭИ Семантика 2016.md": "e6805742f3b2d124f2944427865938683a86e51c9fbad011b8c1d5b54f84675a",
+    "sources/ИЭЭ Семантика (2016).md": "3abc9af244de15f2879d7333080b378d99339655814273321723801b3975d4f3",
+    "sources/ЛИИ v1.5 2026.md": "187cb7d53f49d7af67de41170a2d6ec33099bce740f60e036d759fca4151f14b",
+    "sources/ЛИЭ Семантика (2016).md": "83b59f5822ed9ff590b1a91c608a851d73c0f40359073e2872a9fa65b1ea74cd",
+    "sources/ЛСИ Семантика 2016.mdx": "8383dada58dc1be90c0ba6655796aff58740e0c4cad180dc9a185c40c05f0fa2",
+    "sources/ЛСЭ Семантика 2016.md": "2f0a36ffe4db3d62659c504dbd5b2ab9a16117e98b3d78c09cd7324f557fa7d1",
+    "sources/СЛИ Семантика (2016).md": "d55674bc6f9b3efc45508b7cdb717f64eeaf98cd63eb4bc57ac03aabf2842c57",
+    "sources/СЛЭ Семантика 2016.md": "121eda985328cbf6808bdf1ca599217c9bbf70dea1b920537726670232e6d2da",
+    "sources/СЭИ Семантика 2016.md": "d11cc8f9cc1ed6350ebe4575599768f23bc2d042ee4bfc1d115efe8fae326369",
+    "sources/СЭЭ Семантика 2016.md": "2af5a7622e6ae33c859b19e181aaf8ae6f449e76d718a3316e1024d16fcfcbe0",
+    "sources/ЭИИ v1.5 2026.md": "668b6b03bb37ad370a034859b2f11300033be81dbd7c1dda76ef8379465b17e3",
+    "sources/ЭИЭ v1.6 2026.md": "cfdcc8854647014623ba5ee08fec0d6d079068cd860a1be516075c214a3918a7",
+    "sources/ЭСИ Семантика 2016.md": "8cd9f159e1739fc8f754bf9b403eb7304e153648dd38d040d65137f724b3773e",
+    "sources/ЭСЭ Семантика (2016).md": "ffca5bab7e0f094fa6f858b3c0e6a0bb9a71331c6ae86bf19e2b845832a10c88",
+    "sources.json": "6ed69d4ee0658ee255b029e48046cdac9e65a853a58167c9469d696cc496f840",
+    "test_analyze.py": "bd7ad71072f627bd1ca1e5f8173fe61bdbc967e984660c3869f453b8c59b7777"
+  },
+  "subprocesses": [
+    {
+      "label": "Repository build",
+      "command": [
+        "python",
+        "analyze.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"types\": 16, \"core_sentences_annotated\": 654, \"all_segments\": 3313, \"functions_reviewed\": 128, \"repeat_clusters\": 64}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Repository tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_analyze.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_csv_rows_and_core_labels (test_analyze.AuditTests.test_csv_rows_and_core_labels) ... ok\ntest_duplicate_situation_negative_control (test_analyze.AuditTests.test_duplicate_situation_negative_control) ... ok\ntest_extraction_and_complete_manual_coverage (test_analyze.AuditTests.test_extraction_and_complete_manual_coverage) ... ok\ntest_frozen_source_hash_negative_control (test_analyze.AuditTests.test_frozen_source_hash_negative_control) ... ok\ntest_index_coverage_and_local_links (test_analyze.AuditTests.test_index_coverage_and_local_links) ... ok\ntest_metrics_arithmetic_and_scope (test_analyze.AuditTests.test_metrics_arithmetic_and_scope) ... ok\ntest_missing_manual_label_negative_control (test_analyze.AuditTests.test_missing_manual_label_negative_control) ... ok\ntest_segmentation_preserves_abbreviations (test_analyze.AuditTests.test_segmentation_preserves_abbreviations) ... ok\ntest_segmentation_preserves_decimal_and_closing_quote (test_analyze.AuditTests.test_segmentation_preserves_decimal_and_closing_quote) ... ok\ntest_source_copies_are_byte_exact (test_analyze.AuditTests.test_source_copies_are_byte_exact) ... ok\ntest_wrong_aspect_with_consistent_hash_negative_control (test_analyze.AuditTests.test_wrong_aspect_with_consistent_hash_negative_control) ... ok\ntest_wrong_function_owner_negative_control (test_analyze.AuditTests.test_wrong_function_owner_negative_control) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.878s\n\nOK\n"
+    },
+    {
+      "label": "Live source hashes",
+      "command": [
+        "python",
+        "analyze.py",
+        "check-live"
+      ],
+      "exit_code": 0,
+      "stdout": "All 16 live descriptions and the model reference match the frozen input; source articles unchanged.\n",
+      "stderr": ""
+    },
+    {
+      "label": "Standalone frozen extraction",
+      "command": [
+        "python",
+        "analyze.py",
+        "extract"
+      ],
+      "exit_code": 0,
+      "stdout": "[{\"code\": \"ИЛЭ\", \"all\": 162, \"function_manifest\": 53, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 7, \"function_role\": 24, \"function_manifest\": 53, \"traits\": 46}}, {\"code\": \"СЭИ\", \"all\": 173, \"function_manifest\": 49, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 13, \"function_role\": 24, \"function_manifest\": 49, \"traits\": 55}}, {\"code\": \"ЭСЭ\", \"all\": 145, \"function_manifest\": 32, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 6, \"function_role\": 24, \"function_manifest\": 32, \"traits\": 51}}, {\"code\": \"ЛИИ\", \"all\": 161, \"function_manifest\": 51, \"layers\": {\"guide\": 15, \"profile\": 7, \"block_role\": 9, \"block_manifest\": 14, \"function_role\": 20, \"function_manifest\": 51, \"traits\": 45}}, {\"code\": \"ЭИЭ\", \"all\": 195, \"function_manifest\": 34, \"layers\": {\"guide\": 15, \"profile\": 6, \"block_role\": 9, \"block_manifest\": 16, \"function_role\": 20, \"function_manifest\": 34, \"traits\": 46, \"relations\": 49}}, {\"code\": \"ЛСИ\", \"all\": 152, \"function_manifest\": 40, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 8, \"function_role\": 24, \"function_manifest\": 40, \"traits\": 48}}, {\"code\": \"СЛЭ\", \"all\": 162, \"function_manifest\": 43, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 11, \"block_manifest\": 9, \"function_role\": 24, \"function_manifest\": 43, \"traits\": 52}}, {\"code\": \"ИЭИ\", \"all\": 165, \"function_manifest\": 46, \"layers\": {\"guide\": 15, \"profile\": 9, \"block_role\": 9, \"block_manifest\": 10, \"function_role\": 24, \"function_manifest\": 46, \"traits\": 52}}, {\"code\": \"ЛИЭ\", \"all\": 149, \"function_manifest\": 37, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 8, \"function_role\": 21, \"function_manifest\": 37, \"traits\": 51}}, {\"code\": \"ЭСИ\", \"all\": 151, \"function_manifest\": 42, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 8, \"function_role\": 24, \"function_manifest\": 42, \"traits\": 45}}, {\"code\": \"СЭЭ\", \"all\": 144, \"function_manifest\": 30, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 12, \"function_role\": 24, \"function_manifest\": 30, \"traits\": 46}}, {\"code\": \"ИЛИ\", \"all\": 899, \"function_manifest\": 20, \"layers\": {\"guide\": 15, \"profile\": 8, \"source_note\": 10, \"block_role\": 9, \"block_manifest\": 6, \"function_role\": 24, \"function_manifest\": 20, \"appendix_function\": 381, \"traits\": 59, \"appendix_relations\": 304, \"relations\": 63}}, {\"code\": \"ИЭЭ\", \"all\": 164, \"function_manifest\": 42, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 10, \"function_role\": 24, \"function_manifest\": 42, \"traits\": 56}}, {\"code\": \"СЛИ\", \"all\": 161, \"function_manifest\": 42, \"layers\": {\"guide\": 15, \"profile\": 9, \"block_role\": 9, \"block_manifest\": 6, \"function_role\": 24, \"function_manifest\": 42, \"traits\": 56}}, {\"code\": \"ЛСЭ\", \"all\": 162, \"function_manifest\": 44, \"layers\": {\"guide\": 15, \"profile\": 8, \"block_role\": 9, \"block_manifest\": 9, \"function_role\": 24, \"function_manifest\": 44, \"traits\": 53}}, {\"code\": \"ЭИИ\", \"all\": 168, \"function_manifest\": 49, \"layers\": {\"guide\": 16, \"profile\": 9, \"block_role\": 9, \"block_manifest\": 17, \"function_role\": 20, \"function_manifest\": 49, \"traits\": 48}}]\n",
+      "stderr": ""
+    },
+    {
+      "label": "Standalone frozen report regeneration",
+      "command": [
+        "python",
+        "analyze.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"types\": 16, \"core_sentences_annotated\": 654, \"all_segments\": 3313, \"functions_reviewed\": 128, \"repeat_clusters\": 64}\n",
+      "stderr": ""
+    },
+    {
+      "label": "Standalone frozen tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_analyze.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_csv_rows_and_core_labels (test_analyze.AuditTests.test_csv_rows_and_core_labels) ... ok\ntest_duplicate_situation_negative_control (test_analyze.AuditTests.test_duplicate_situation_negative_control) ... ok\ntest_extraction_and_complete_manual_coverage (test_analyze.AuditTests.test_extraction_and_complete_manual_coverage) ... ok\ntest_frozen_source_hash_negative_control (test_analyze.AuditTests.test_frozen_source_hash_negative_control) ... ok\ntest_index_coverage_and_local_links (test_analyze.AuditTests.test_index_coverage_and_local_links) ... ok\ntest_metrics_arithmetic_and_scope (test_analyze.AuditTests.test_metrics_arithmetic_and_scope) ... ok\ntest_missing_manual_label_negative_control (test_analyze.AuditTests.test_missing_manual_label_negative_control) ... ok\ntest_segmentation_preserves_abbreviations (test_analyze.AuditTests.test_segmentation_preserves_abbreviations) ... ok\ntest_segmentation_preserves_decimal_and_closing_quote (test_analyze.AuditTests.test_segmentation_preserves_decimal_and_closing_quote) ... ok\ntest_source_copies_are_byte_exact (test_analyze.AuditTests.test_source_copies_are_byte_exact) ... ok\ntest_wrong_aspect_with_consistent_hash_negative_control (test_analyze.AuditTests.test_wrong_aspect_with_consistent_hash_negative_control) ... ok\ntest_wrong_function_owner_negative_control (test_analyze.AuditTests.test_wrong_function_owner_negative_control) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.768s\n\nOK\n"
+    }
+  ]
+}
