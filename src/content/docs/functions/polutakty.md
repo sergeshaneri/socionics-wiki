@@ -4,7 +4,6 @@ description: Полутакты
 categories: [formal]
 ---
 
-**
 
 Поясню как работает вся модель А последовательно.
 
@@ -47,5 +46,3 @@ categories: [formal]
 ![](https://lh7-us.googleusercontent.com/VIH5V_Zv-_zfjCpmYLxdSJUQvmRqT2GcuC2dUvXKHH9ALbJJ_i6hys0vC3-xr1eFlBUyKGm1q6eHkJX9VcradJJfIT5Zy5h1mOJtlfcGtmlpcx_HHrzZaazaSa_q7kUpPLTbzZ1vRQwyVV6bD3rnDQQ)
 
 ![](https://lh7-us.googleusercontent.com/QFWjsRKrwtDTfZGTf_TuOUTV9tJG4-X5rcNiLYDPP52GNHrvFt7PqLiFuigzo1JgKfx4p0OrDetX7kJF0Ln5HT5YRfvXfX9_108noDqykQCTx_sbL0ZqQqTj9TY5YgmBpt-nQ8FhGLOlsDwXorPizwU)
-
-**

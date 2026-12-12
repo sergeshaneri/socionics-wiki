@@ -6,7 +6,6 @@ categories: [meta, formal]
 
 https://docs.google.com/document/d/1fohndFEOP-QF1dmW7RCkzU0vX0JnyHp1sLBk1JvXACQ/edit
 
-**
 
 пц/рз связывает кв/дк и вертность со знаками - игры ума
 
@@ -859,17 +858,3 @@ dynamic braid
 ||||||||||||||||||
 ||||||||||||||||||
 ||||||||||||||||||
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-**

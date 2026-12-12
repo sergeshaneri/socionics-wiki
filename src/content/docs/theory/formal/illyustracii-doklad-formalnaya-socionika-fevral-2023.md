@@ -4,7 +4,6 @@ description: Иллюстрации доклад Формальная Социо
 categories: [meta, formal]
 ---
 
-**
 
 ![](https://lh7-us.googleusercontent.com/k9CG0mVrmEVi9FNUJYfV7JLhb0V3H3n7GHkz67RGXAjqoOkpqH9lvJYL8DxdAyo_Ivaw86yVNyVLSPr47V8pYCszEGiF6uP15E55SkrSKQOLQ3ZJakuyDA_DDU6gzL9YTaeYF6F4QEIRKJGeWoVoug)
 
@@ -123,5 +122,3 @@ categories: [meta, formal]
   
 
 ![](https://lh7-us.googleusercontent.com/3pvG1UsTu69rZPZOWfalLRzIzm_MmMggfC3cPdOpDyDyFBy6fW0aal7aKcNRGBGAfxRE1HjiwO-aNSXohYysk8hski1KC1V1JEVd9WyAtBMc-YKOecC2p6wOKwm2fU7MoR-9E8U-t0kDyXUYAw8UuQ)
-
-**

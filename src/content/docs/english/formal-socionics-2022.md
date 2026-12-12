@@ -77,7 +77,7 @@ the dichotomies are:
 4. mental/vital (its ancestor)
 
 **Inf3 \- Aspecton \- Funccion**   
-\- 8 functions and information elements
+- 8 functions and information elements
 
 ![][image3]
 

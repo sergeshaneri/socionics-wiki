@@ -6,7 +6,6 @@ categories: [meta]
 
 https://youtu.be/3wGIU9Jlt2U
 
-**
 
 Понимание Соционики - это один большой Информационный Метаболизм.
 
@@ -111,7 +110,3 @@ https://youtu.be/3wGIU9Jlt2U
   
 
 Примеры.
-
-  
-  
-**

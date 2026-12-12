@@ -61,10 +61,10 @@ We call these levels **Informacions**, and their entirety the **System of Inform
 
 Sylvester's construction is a recursive algorithm that allows for the building of a sequence of Hadamard matrices of size
 
-       [![][image1]](https://www.codecogs.com/eqnedit.php?latex=%202%5En%20%5Ctimes%202%5En%20#0)  
+[$2^n \times 2^n$](https://www.codecogs.com/eqnedit.php?latex=%202%5En%20%5Ctimes%202%5En%20#0 "2^n \\times 2^n")
        
 . The process begins with the simplest possible object—a first-order matrix,  
-     [**![][image2]**](https://www.codecogs.com/eqnedit.php?latex=%20H_0%20%3D%20%5B1%5D%20#0)  
+     [**$H_0 = [1]$**](https://www.codecogs.com/eqnedit.php?latex=%20H_0%20%3D%20%5B1%5D%20#0 "H_0 = [1]")
      
 
 **Zeroth Level (The Foundation):**  
@@ -73,28 +73,28 @@ This element symbolizes the initial, undivided unity, "Existence" as such, prior
 **First Level (Duon):**  
 The first iteration of the algorithm creates the matrix
 
-     [![][image3]](https://www.codecogs.com/eqnedit.php?latex=%20H_1%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_0%20%26%20H_0%20%5C%5C%20H_0%20%26%20%5Cneg%20H_0%20%5Cend%7Bpmatrix%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%201%20%26%201%20%5C%5C%201%20%26%200%20%5Cend%7Bpmatrix%7D%20#0)  
+<span style="display:block; overflow-x:auto; padding-block:0.5em"><span style="display:block; width:max-content; padding-inline:0.25em">[$H_1 = \begin{pmatrix} H_0 & H_0 \\ H_0 & \neg H_0 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$](https://www.codecogs.com/eqnedit.php?latex=%20H_1%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_0%20%26%20H_0%20%5C%5C%20H_0%20%26%20%5Cneg%20H_0%20%5Cend%7Bpmatrix%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%201%20%26%201%20%5C%5C%201%20%26%200%20%5Cend%7Bpmatrix%7D%20#0 "H_1 = \\begin{pmatrix} H_0 & H_0 \\\\ H_0 & \\neg H_0 \\end{pmatrix} = \\begin{pmatrix} 1 & 1 \\\\ 1 & 0 \\end{pmatrix}")</span></span>
        
 (2x2 dimension). The construction operation involves creating a block matrix where the bottom-right block is inverted (1 becomes 0, 0 becomes 1). Here, the first act of dichotomous division occurs. It describes the most basic structure, consisting of two elements (rows) and their two signs (columns). This is the first level of informational metabolism, which we call the **Duon**. The first level of IM describes the presence of external and internal informational spaces; we will examine the elements of all levels in more detail in the following sections.
 
 **Second Level (Metabon):**  
-The next iteration uses [![][image4]](https://www.codecogs.com/eqnedit.php?latex=%20H_1%20#0) to construct [![][image5]](https://www.codecogs.com/eqnedit.php?latex=%20%20H_2%20#0) (4x4). This process demonstrates the principle of fractality: the structure of [![][image4]](https://www.codecogs.com/eqnedit.php?latex=%20H_1%20#0) is repeated four times within  [![][image5]](https://www.codecogs.com/eqnedit.php?latex=%20%20H_2%20#0), three times without change and once with inversion.
+The next iteration uses [$H_1$](https://www.codecogs.com/eqnedit.php?latex=%20H_1%20#0 "H_1") to construct [$H_2$](https://www.codecogs.com/eqnedit.php?latex=%20%20H_2%20#0 "H_2") (4x4). This process demonstrates the principle of fractality: the structure of [$H_1$](https://www.codecogs.com/eqnedit.php?latex=%20H_1%20#0 "H_1") is repeated four times within  [$H_2$](https://www.codecogs.com/eqnedit.php?latex=%20%20H_2%20#0 "H_2"), three times without change and once with inversion.
 
-[![][image6]](https://www.codecogs.com/eqnedit.php?latex=%20H_2%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_1%20%26%20H_1%20%5C%5C%20H_1%20%26%20%5Cneg%20H_1%20%5Cend%7Bpmatrix%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%201%20%26%201%20%26%201%20%26%201%20%5C%5C%201%20%26%200%20%26%201%20%26%200%20%5C%5C%201%20%26%201%20%26%200%20%26%200%20%5C%5C%201%20%26%200%20%26%200%20%26%201%20%5Cend%7Bpmatrix%7D%20#0)
+<span style="display:block; overflow-x:auto; padding-block:0.5em"><span style="display:block; width:max-content; padding-inline:0.25em">[$H_2 = \begin{pmatrix} H_1 & H_1 \\ H_1 & \neg H_1 \end{pmatrix} = \begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 0 \\ 1 & 0 & 0 & 1 \end{pmatrix}$](https://www.codecogs.com/eqnedit.php?latex=%20H_2%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_1%20%26%20H_1%20%5C%5C%20H_1%20%26%20%5Cneg%20H_1%20%5Cend%7Bpmatrix%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%201%20%26%201%20%26%201%20%26%201%20%5C%5C%201%20%26%200%20%26%201%20%26%200%20%5C%5C%201%20%26%201%20%26%200%20%26%200%20%5C%5C%201%20%26%200%20%26%200%20%26%201%20%5Cend%7Bpmatrix%7D%20#0 "H_2 = \\begin{pmatrix} H_1 & H_1 \\\\ H_1 & \\neg H_1 \\end{pmatrix} = \\begin{pmatrix} 1 & 1 & 1 & 1 \\\\ 1 & 0 & 1 & 0 \\\\ 1 & 1 & 0 & 0 \\\\ 1 & 0 & 0 & 1 \\end{pmatrix}")</span></span>
 
  Thus, the second, more complex level is generated—the **Metabon**. It is so named because at this level, flows of information appear between the internal and external informational spaces, which can be interpreted as metabolism.
 
 **Third Level (Aspecton/Funcion):**  
 Continuing the algorithm, we obtain the matrix
 
-     [![][image7]](https://www.codecogs.com/eqnedit.php?latex=%20H_3%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_2%20%26%20H_2%20%5C%5C%20H_2%20%26%20%5Cneg%20H_2%20%5Cend%7Bpmatrix%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%201%20%26%201%20%26%201%20%26%201%20%26%201%20%26%201%20%26%201%20%26%201%20%5C%5C%201%20%26%200%20%26%201%20%26%200%20%26%201%20%26%200%20%26%201%20%26%200%20%5C%5C%201%20%26%201%20%26%200%20%26%200%20%26%201%20%26%201%20%26%200%20%26%200%20%5C%5C%201%20%26%200%20%26%200%20%26%201%20%26%201%20%26%200%20%26%200%20%26%201%20%5C%5C%201%20%26%201%20%26%201%20%26%201%20%26%200%20%26%200%20%26%200%20%26%200%20%5C%5C%201%20%26%200%20%26%201%20%26%200%20%26%200%20%26%201%20%26%200%20%26%201%20%5C%5C%201%20%26%201%20%26%200%20%26%200%20%26%200%20%26%200%20%26%201%20%26%201%20%5C%5C%201%20%26%200%20%26%200%20%26%201%20%26%200%20%26%201%20%26%201%20%26%200%20%5Cend%7Bpmatrix%7D%20#0)  
+<span style="display:block; overflow-x:auto; padding-block:0.5em"><span style="display:block; width:max-content; padding-inline:0.25em">[$H_3 = \begin{pmatrix} H_2 & H_2 \\ H_2 & \neg H_2 \end{pmatrix} = \begin{pmatrix} 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 0 & 1 & 1 & 0 & 0 \\ 1 & 0 & 0 & 1 & 1 & 0 & 0 & 1 \\ 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 \\ 1 & 0 & 1 & 0 & 0 & 1 & 0 & 1 \\ 1 & 1 & 0 & 0 & 0 & 0 & 1 & 1 \\ 1 & 0 & 0 & 1 & 0 & 1 & 1 & 0 \end{pmatrix}$](https://www.codecogs.com/eqnedit.php?latex=%20H_3%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_2%20%26%20H_2%20%5C%5C%20H_2%20%26%20%5Cneg%20H_2%20%5Cend%7Bpmatrix%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%201%20%26%201%20%26%201%20%26%201%20%26%201%20%26%201%20%26%201%20%26%201%20%5C%5C%201%20%26%200%20%26%201%20%26%200%20%26%201%20%26%200%20%26%201%20%26%200%20%5C%5C%201%20%26%201%20%26%200%20%26%200%20%26%201%20%26%201%20%26%200%20%26%200%20%5C%5C%201%20%26%200%20%26%200%20%26%201%20%26%201%20%26%200%20%26%200%20%26%201%20%5C%5C%201%20%26%201%20%26%201%20%26%201%20%26%200%20%26%200%20%26%200%20%26%200%20%5C%5C%201%20%26%200%20%26%201%20%26%200%20%26%200%20%26%201%20%26%200%20%26%201%20%5C%5C%201%20%26%201%20%26%200%20%26%200%20%26%200%20%26%200%20%26%201%20%26%201%20%5C%5C%201%20%26%200%20%26%200%20%26%201%20%26%200%20%26%201%20%26%201%20%26%200%20%5Cend%7Bpmatrix%7D%20#0 "H_3 = \\begin{pmatrix} H_2 & H_2 \\\\ H_2 & \\neg H_2 \\end{pmatrix} = \\begin{pmatrix} 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\\\ 1 & 0 & 1 & 0 & 1 & 0 & 1 & 0 \\\\ 1 & 1 & 0 & 0 & 1 & 1 & 0 & 0 \\\\ 1 & 0 & 0 & 1 & 1 & 0 & 0 & 1 \\\\ 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 \\\\ 1 & 0 & 1 & 0 & 0 & 1 & 0 & 1 \\\\ 1 & 1 & 0 & 0 & 0 & 0 & 1 & 1 \\\\ 1 & 0 & 0 & 1 & 0 & 1 & 1 & 0 \\end{pmatrix}")</span></span>
        
 (8x8). This structure describes the level of the **Aspecton** (Information Metabolism Elements) and the **Funcion** (functions of Model A).
 
 **Fourth Level (Socion):**  
 The final iteration gives us the matrix
 
-  [![][image8]](https://www.codecogs.com/eqnedit.php?latex=%20H_4%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_3%20%26%20H_3%20%5C%5C%20H_3%20%26%20%5Cneg%20H_3%20%5Cend%7Bpmatrix%7D%20#0)  
+  [$H_4 = \begin{pmatrix} H_3 & H_3 \\ H_3 & \neg H_3 \end{pmatrix}$](https://www.codecogs.com/eqnedit.php?latex=%20H_4%20%3D%20%5Cbegin%7Bpmatrix%7D%20H_3%20%26%20H_3%20%5C%5C%20H_3%20%26%20%5Cneg%20H_3%20%5Cend%7Bpmatrix%7D%20#0 "H_4 = \\begin{pmatrix} H_3 & H_3 \\\\ H_3 & \\neg H_3 \\end{pmatrix}")
        
 (16x16), which is the mathematical basis of the **Socion**. The Socion describes the Types of Informational Metabolism (TIMs), Intertype Relations (ITRs), and the Augustinavičiūtė-Reinin Signs (Reinins). The Hadamard matrix defines the external structure of the elements, how they are connected to the entire system through the Reinins, with which elements they belong to the same subset, and with which they do not. 
 
@@ -117,11 +117,11 @@ At the level of types and relations, there is also a division into 8 pairs (**oc
 
 **2.1.3. Mathematical Properties and their Socionic Interpretation**
 
-**Symmetry**[![][image9]](https://www.codecogs.com/eqnedit.php?latex=%20H%20%3D%20H%5ET%20#0)**:** Matrices constructed by Sylvester's method are symmetric. This means the n-th row is always identical to the n-th column. Each row can be associated with its "code"—the sequence of zeros and ones it represents. Similarly, each column can be associated with its "code"—the sequence of values it assigns to all rows. The property of symmetry means that the "code" of the n-th row and the "code" of the n-th column always coincide.
+**Symmetry** [$H = H^T$](https://www.codecogs.com/eqnedit.php?latex=%20H%20%3D%20H%5ET%20#0 "H = H^T")**:** Matrices constructed by Sylvester's method are symmetric. This means the n-th row is always identical to the n-th column. Each row can be associated with its "code"—the sequence of zeros and ones it represents. Similarly, each column can be associated with its "code"—the sequence of values it assigns to all rows. The property of symmetry means that the "code" of the n-th row and the "code" of the n-th column always coincide.
 
 **Socionic Interpretation:** This property is the mathematical basis for **Churyumov's principle of correspondence**. If rows are the elements of the system (e.g., TIMs) and columns are their signs, the matrix's symmetry proves that a canonical one-to-one correspondence exists between them. Each element corresponds to its own unique, isomorphic sign.
 
-**Orthogonality:** Any two distinct rows (or columns) in a Hadamard matrix are orthogonal. From an information theory perspective, this means the Hamming distance (the number of differing positions) between any two distinct rows is always   [![][image10]](https://www.codecogs.com/eqnedit.php?latex=%202%5E%7Bn-1%7D%20#0) which is exactly half the length of the row.
+**Orthogonality:** Any two distinct rows (or columns) in a Hadamard matrix are orthogonal. From an information theory perspective, this means the Hamming distance (the number of differing positions) between any two distinct rows is always   [$2^{n-1}$](https://www.codecogs.com/eqnedit.php?latex=%202%5E%7Bn-1%7D%20#0 "2^{n-1}") which is exactly half the length of the row.
 
 **Socionic Interpretation (Maximal Distinction):** The maximal Hamming distance between rows means the system provides the greatest possible distinction between one element and another. This makes their patterns, and consequently their semantic meanings, maximally unique and distinctive, and the entire system information-dense.
 
@@ -129,7 +129,7 @@ At the level of types and relations, there is also a division into 8 pairs (**oc
 
 **Socionic Interpretation (Principle of Dichotomy):** This is a direct embodiment of the principle of dichotomy. Each element of the system can only take one of two mutually exclusive values for each sign. This also manifests the fundamental property of the psyche—the ability to make distinctions.
 
-**Group Structure:** The rows (and columns) of the matrix form a mathematical structure known as an **Abelian group**, isomorphic to [![][image11]](https://www.codecogs.com/eqnedit.php?latex=%20\(%5Cmathbb%7BZ%7D%2F2%5Cmathbb%7BZ%7D\)%5En%20#0) 
+**Group Structure:** The rows (and columns) of the matrix form a mathematical structure known as an **Abelian group**, isomorphic to [$(\mathbb{Z}/2\mathbb{Z})^n$](https://www.codecogs.com/eqnedit.php?latex=%20\(%5Cmathbb%7BZ%7D%2F2%5Cmathbb%7BZ%7D\)%5En%20#0 "(\\mathbb{Z}/2\\mathbb{Z})^n")
 
 The group operation corresponding to the structure of the Hadamard matrix is **XNOR (logical equivalence)**. The XNOR operation on two binary vectors (rows) yields a new vector that is also a row in the same matrix.
 

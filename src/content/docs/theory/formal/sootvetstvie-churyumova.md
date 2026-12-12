@@ -4,7 +4,6 @@ description: Соответствие Чурюмова
 categories: [meta, formal]
 ---
 
-**
 
 Социон
 
@@ -52,13 +51,13 @@ categories: [meta, formal]
 
 3. Бс/Пр - Беспечность/Предусмотрительность ЭСЭ 
 
-4.  Ин/Сн - Интуиция/Сенсорика - ЛИИ 
+4. Ин/Сн - Интуиция/Сенсорика - ЛИИ 
 
 5. Дм/Ар  - Демократия/Аристократия - ЭИЭ 
 
 6. +/-  - Позитивизм/Негативизм - ЛСИ 
 
-7 .Ус/Уп - Уступчивость/Упрямость - СЛЭ 
+7. Ус/Уп - Уступчивость/Упрямость - СЛЭ 
 
 8. Лг/Эт - Мышление (Логика)/Эмоционирование (Этика) - ИЭИ 
 
@@ -66,9 +65,9 @@ categories: [meta, formal]
 
 10. Кн/Эм - Конструктивизм/Эмотивизм - ЭСИ 
 
-11.Пц/Рз - Процесс (Правые)/Результат (Левые) - СЭЭ 
+11. Пц/Рз - Процесс (Правые)/Результат (Левые) - СЭЭ 
 
-12.?/! - Квестимность/Деклатимность - ИЛИ 
+12. ?/! - Квестимность/Деклатимность - ИЛИ 
 
 13. Рс/Рш - Рассудительность/Решительность - ИЭЭ 
 
@@ -76,7 +75,7 @@ categories: [meta, formal]
 
 15. Наль  - Иррациональность/Рациональность - ЛСЭ 
 
-16.Таль  - Статика/Динамика - ЭИИ 
+16. Таль  - Статика/Динамика - ЭИИ 
 
 ![](https://lh7-us.googleusercontent.com/mDiCCNo6vxSbWLM-9f8ylb8LRq7M_PoJ6GtOwfTIa8c1ts-3EN5ULNSLIQy1J9M05Mk1AF9WM2A7yN3nHAoJjA3IKevpJxJ4Bo2Lx84dUmx3GFFvKSrNBk0Youw7eJ-7m11jIcBt4Pxrk4BqrUo6xlA)
 
@@ -142,5 +141,3 @@ categories: [meta, formal]
   
 
 ![](https://lh7-us.googleusercontent.com/-_GzGf88vfQ_l5zBeFpx0aMuFvRosUGQ-_t45-Fa-KLJM4TalvQYTbrnhOC2D-UqhJptzcwLSKSc4_FqssXz3SQ_Gjlm7x2XxCVWGz7B-2c9iTgDWJ7RpF9grJo0qRIjdStYuvPfIquEvi--cJK-1NM)
-
-**

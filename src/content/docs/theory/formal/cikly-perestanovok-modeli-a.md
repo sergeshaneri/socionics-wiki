@@ -4,7 +4,6 @@ description: циклы перестановок модели А
 categories: [meta, formal]
 ---
 
-**
 
 в нумерации модели А
 
@@ -136,5 +135,3 @@ categories: [meta, formal]
 (35)(46)
 
 (1476)(2385)
-
-**

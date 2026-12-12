@@ -5,7 +5,6 @@ categories: [formal]
 ---
 
 https://docs.google.com/document/d/12pJs68H_A4kmTRIdKb0vvzub6QhJKibl1smpK-C07k4/edit
-**
 
 Инф 3 - прототип октотомии
 
@@ -319,39 +318,3 @@ https://docs.google.com/document/d/12pJs68H_A4kmTRIdKb0vvzub6QhJKibl1smpK-C07k4/
   
 
 ТЖ РД-ДЕ
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-**

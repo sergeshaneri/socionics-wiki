@@ -4,7 +4,6 @@ description: БИ Семантика Вдохновение
 categories: [semantic]
 ---
 
-**
 
 мне кажется твое "вдохновить" - это би (что не странно ты ведь бальзак ![😌](https://lh7-us.googleusercontent.com/zhBY-m7REAKdrj32ph478k3Ddu6NQyYUxJS9nLEV6miTU2S2p27GGKKZTNjwBT0W6JxWkPg6HD8BMjftpliaioCpbEpw-K0wz9bOKW8Fcctmty639ZtxaHfnXLSmuYn0OnqK3ohY1KbnYkwC8PDLUg))
 
@@ -19,5 +18,3 @@ categories: [semantic]
   
 
 это я к тому, что вдохновение это би :)
-
-**

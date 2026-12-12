@@ -6,7 +6,6 @@ categories: [formal]
 
 https://docs.google.com/document/d/1KybwZBP5MxMpSXfrKtY96qMhkGEmiSue-IeOOw_qK8o/edit
 
-**
 
 Введение
 
@@ -1090,6 +1089,3 @@ https://docs.google.com/document/d/1KybwZBP5MxMpSXfrKtY96qMhkGEmiSue-IeOOw_qK8o/
 |ЭИЭ|ЛСИ|СЛЭ|ИЭИ|
 |ЛИЭ|ЭСИ|СЭЭ|ИЛИ|
 |ИЭЭ|СЛИ|ЛСЭ|ЭИИ|
-
-  
-**

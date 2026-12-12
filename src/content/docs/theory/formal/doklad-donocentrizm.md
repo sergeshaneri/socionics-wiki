@@ -4,7 +4,6 @@ description: Доклад Доноцентризм
 categories: [formal]
 ---
 
-**
 
 ![](https://lh7-us.googleusercontent.com/qDGrWxB_iU2VoKI5SnJBfJshB__E6Qo5gxxo8RIpP1ix3LLKXOGnEpVDjQzIZ4fD8brrmfwKj7Qp6K4Bj3pjeRYOjzZ5Bz5SvGN7gniAsuJai4KnozmymUlPw7mwlP2pVyxRDQ8jGH_faRlvZQy2TZs)
 
@@ -560,5 +559,3 @@ categories: [formal]
   
 
 ![](https://lh7-us.googleusercontent.com/IuV_-JAAfOqWlE0CDbwivF9hRKKKcy3XJ9rtNnZxNiJJXLfLCZiTfKTesWL4jO5OafIW4WTN3RyZUgEME2fqqjhtbttO6AJcfSl9mLsIUzWr0kuB6VAxVSGW6O5-kydZoRb7ffG-JJyj6r0eGH2ApRA)
-
-**

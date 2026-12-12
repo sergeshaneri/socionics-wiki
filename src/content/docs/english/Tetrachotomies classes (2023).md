@@ -4,7 +4,6 @@ description: Tetrachotomies classes (2023)
 ---
 
 
-**
 
 Tetrachotomies Classes (v2)
 
@@ -100,12 +99,3 @@ Tetrachotomies List
 34. logic/ethic  Process/Result  tactical/strategic
     
 35. logic/ethic ?/!  judicious/decisive
-    
-
-  
-  
-  
-  
-  
-  
-**

@@ -3,7 +3,6 @@ title: Model A machinetranslated
 description: Model A machinetranslated
 ---
 
-**
 
   
 Semyon Churiumov has discovered that Model A functions semantics can be expressed via the Information Elements (IE). By saying that we mean that functions but itself, not combine with element they process in particular model A, but abstract functions that are equal for all TIMs have semantic equivalence to ILE’s Information Elements in those Functions
@@ -115,6 +114,3 @@ Realization-Technological Function - Extraverted Thinking (L). This is the funct
   
 
 It is extrovert (outward), productive (from itself outstanding), contact (directly to the external environment), estimated (sets the criterion of the goal), vital (automatic), strong (confident, necessary), labor (practice oriented, not Discussion) function. This is the type activity. He issues a product for this function as a result of his program, automatically and results-oriented.
-
-  
-**

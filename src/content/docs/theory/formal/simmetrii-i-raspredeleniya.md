@@ -4,7 +4,6 @@ description: Симметрии и Распределения
 categories: [meta, formal]
 ---
 
-**
 
 Вопрос распределения решила Аушра, когда узнала от Рейнина об их наличии (тогда же она разработала их семантику). Правильные (симметричные) группы, образующиеся при дихотомическом делении, которые она обнаружила, по праву можно называть октавами Аушры. Как ты знаешь, Социон дальше делится тетратомически на тетрады Рейнина. Сейчас известно дальнейшее, октотомическое (на 8 групп), разделение на диады Чурюмова. 
 
@@ -35,5 +34,3 @@ categories: [meta, formal]
   
 
 ![](https://lh7-us.googleusercontent.com/hMClCNRcJh2crEHA7E2KVo-qMrGLSsjfnw4jhhiVx4ETvBa4xkNjIErFmGkwJukILii7f6paHlmt-JVs2E-G0jg6sDUVKNTk6KW4e1JyzLmd3apdJEUkiIrWgEGRzYua4jvy2CzfoAuy_sFxWO8enYM)
-
-**

@@ -3,7 +3,6 @@ title: Fractal Socionics basics
 description: Fractal Socionics basics
 ---
 
-**  
 
 – Basic Fractal stuff
 
@@ -392,25 +391,3 @@ Dichotomy Generations pattern
 |3|3|2|2|
 
   #gdrive #соционика #english
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-**

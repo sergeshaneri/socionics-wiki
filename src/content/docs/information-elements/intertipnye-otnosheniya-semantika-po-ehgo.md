@@ -4,7 +4,6 @@ description: ИнтерТипные Отношения Семантика по �
 categories: [semantic]
 ---
 
-**
 
 По Чурюмову каждое интертипное отношение (ИТО) соответствует одному ТИМу, тому, который находится в этих отношениях с ИЛЭ. ИТО можно описывать через модель А, так же как и типы. 
 
@@ -179,7 +178,3 @@ categories: [semantic]
 лытов (негативный отзыв)
 
 [https://socioniko.net/ru/1.begin/introsoc.html](https://socioniko.net/ru/1.begin/introsoc.html)
-
-  
-  
-**

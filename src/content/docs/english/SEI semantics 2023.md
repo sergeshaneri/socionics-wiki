@@ -3,7 +3,6 @@ title: SEI semantics 2023
 description: SEI semantics 2023
 ---
 
-**  
 
 [Ego block 1](https://docs.google.com/document/d/1acC_5KKhB-WCY4m5E5VWlaK1ZWY7RW_feacsaOLx2o0/edit#heading=h.tibri58vw2nh)
 
@@ -245,6 +244,3 @@ Receptive-Adaptive temperament. By a person's emotion SEI can easily understand 
   
 
 Sincere (soulful) style of communication. They find cooperation successful if participants exchange information about relationships and priorities, form new values, and settle relationships.
-
-  
-**

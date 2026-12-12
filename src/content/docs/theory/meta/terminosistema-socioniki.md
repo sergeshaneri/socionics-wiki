@@ -4,7 +4,6 @@ description: Терминосистема Соционики
 categories: [meta]
 ---
 
-**
 
 функции расположил по порядку гуленко 
 
@@ -312,9 +311,7 @@ Asymmetric interactions:
 
 Сюда копировал описание признаков, но она на троечку.
 
-[https://docs.google.com/document/d/19eQRxGMil-wZ1dnZ79WMgAWCNqOX5UmomaA8chDAEyo/edit  
-  
-](https://docs.google.com/document/d/19eQRxGMil-wZ1dnZ79WMgAWCNqOX5UmomaA8chDAEyo/edit)
+[https://docs.google.com/document/d/19eQRxGMil-wZ1dnZ79WMgAWCNqOX5UmomaA8chDAEyo/edit](https://docs.google.com/document/d/19eQRxGMil-wZ1dnZ79WMgAWCNqOX5UmomaA8chDAEyo/edit)
 
 Составные и просты названия дихотомий
 
@@ -698,16 +695,3 @@ The first of these, the one dependent on no Jungian dichotomy, is the identity -
   
 
 Прикладной раздел Соционики очень широк, в связи с ее фундаментальным методологическим потенциалом. По большому счету это раздел Соционики описывающий сферы примения методологии в других прикладных науках.
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-**

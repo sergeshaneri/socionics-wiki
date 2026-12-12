@@ -6,46 +6,46 @@ categories: [meta]
 
 | | exist | extravert | carefree | intuitive | democratic | positivist | yielding | logical | merry | constructivist | right | asking| judicious | tactical | irrational | static |  
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |  
-| \*\*ILE\*\* | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |  
-| \*\*SEI\*\* | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 |  
-| \*\*ESE\*\* | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 |  
-| \*\*LII\*\* | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 |  
-| \*\*EIE\*\* | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |  
-| \*\*LSI\*\* | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 |  
-| \*\*SLE\*\* | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |  
-| \*\*IEI\*\* | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 |  
-| \*\*LIE\*\* | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-| \*\*ESI\*\* | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |  
-| \*\*SEE\*\* | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |  
-| \*\*ILI\*\* | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 |  
-| \*\*IEE\*\* | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |  
-| \*\*SLI\*\* | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0 |  
-| \*\*LSE\*\* | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 |  
-| \*\*EII\*\* | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 |
+| **ILE** | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| **SEI** | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 |
+| **ESE** | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 |
+| **LII** | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 |
+| **EIE** | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
+| **LSI** | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 |
+| **SLE** | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
+| **IEI** | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 |
+| **LIE** | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **ESI** | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
+| **SEE** | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
+| **ILI** | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 |
+| **IEE** | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
+| **SLI** | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 0 |
+| **LSE** | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 |
+| **EII** | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 |
 
-\#\#\# \*\*Summary Table: Model A for All 16 TIMs\*\*
+### **Summary Table: Model A for All 16 TIMs**
 
 | TIM | 1 (Leading) | 2 (Creative) | 3 (Role) | 4 (Vulnerable) | 5 (Suggestive) | 6 (Activating) | 7 (Ignoring) | 8 (Demonstrative) |  
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |  
-| \*\*ILE\*\* | \*\*Ne\*\* | \*\*Ti\*\* | \*\*Se\*\* | \*\*Fi\*\* | \*\*Si\*\* | \*\*Fe\*\* | \*\*Ni\*\* | \*\*Te\*\* |  
-| \*\*SEI\*\* | \*\*Si\*\* | \*\*Fe\*\* | \*\*Ni\*\* | \*\*Te\*\* | \*\*Ne\*\* | \*\*Ti\*\* | \*\*Se\*\* | \*\*Fi\*\* |  
-| \*\*ESE\*\* | \*\*Fe\*\* | \*\*Si\*\* | \*\*Te\*\* | \*\*Ni\*\* | \*\*Ti\*\* | \*\*Ne\*\* | \*\*Fi\*\* | \*\*Se\*\* |  
-| \*\*LII\*\* | \*\*Ti\*\* | \*\*Ne\*\* | \*\*Fi\*\* | \*\*Se\*\* | \*\*Fe\*\* | \*\*Si\*\* | \*\*Te\*\* | \*\*Ni\*\* |  
+| **ILE** | **Ne** | **Ti** | **Se** | **Fi** | **Si** | **Fe** | **Ni** | **Te** |
+| **SEI** | **Si** | **Fe** | **Ni** | **Te** | **Ne** | **Ti** | **Se** | **Fi** |
+| **ESE** | **Fe** | **Si** | **Te** | **Ni** | **Ti** | **Ne** | **Fi** | **Se** |
+| **LII** | **Ti** | **Ne** | **Fi** | **Se** | **Fe** | **Si** | **Te** | **Ni** |
 | | | | | | | | | |  
-| \*\*EIE\*\* | \*\*Fe\*\* | \*\*Ni\*\* | \*\*Te\*\* | \*\*Si\*\* | \*\*Ti\*\* | \*\*Se\*\* | \*\*Fi\*\* | \*\*Ne\*\* |  
-| \*\*LSI\*\* | \*\*Ti\*\* | \*\*Se\*\* | \*\*Fi\*\* | \*\*Ne\*\* | \*\*Fe\*\* | \*\*Ni\*\* | \*\*Te\*\* | \*\*Si\*\* |  
-| \*\*SLE\*\* | \*\*Se\*\* | \*\*Ti\*\* | \*\*Ne\*\* | \*\*Fi\*\* | \*\*Ni\*\* | \*\*Fe\*\* | \*\*Si\*\* | \*\*Te\*\* |  
-| \*\*IEI\*\* | \*\*Ni\*\* | \*\*Fe\*\* | \*\*Si\*\* | \*\*Te\*\* | \*\*Se\*\* | \*\*Ti\*\* | \*\*Ne\*\* | \*\*Fi\*\* |  
+| **EIE** | **Fe** | **Ni** | **Te** | **Si** | **Ti** | **Se** | **Fi** | **Ne** |
+| **LSI** | **Ti** | **Se** | **Fi** | **Ne** | **Fe** | **Ni** | **Te** | **Si** |
+| **SLE** | **Se** | **Ti** | **Ne** | **Fi** | **Ni** | **Fe** | **Si** | **Te** |
+| **IEI** | **Ni** | **Fe** | **Si** | **Te** | **Se** | **Ti** | **Ne** | **Fi** |
 | | | | | | | | | |  
-| \*\*LIE\*\* | \*\*Te\*\* | \*\*Ni\*\* | \*\*Fe\*\* | \*\*Si\*\* | \*\*Fi\*\* | \*\*Se\*\* | \*\*Ti\*\* | \*\*Ne\*\* |  
-| \*\*ESI\*\* | \*\*Fi\*\* | \*\*Se\*\* | \*\*Ti\*\* | \*\*Ne\*\* | \*\*Te\*\* | \*\*Ni\*\* | \*\*Fe\*\* | \*\*Si\*\* |  
-| \*\*SEE\*\* | \*\*Se\*\* | \*\*Fi\*\* | \*\*Ne\*\* | \*\*Ti\*\* | \*\*Ni\*\* | \*\*Te\*\* | \*\*Si\*\* | \*\*Fe\*\* |  
-| \*\*ILI\*\* | \*\*Ni\*\* | \*\*Te\*\* | \*\*Si\*\* | \*\*Fe\*\* | \*\*Se\*\* | \*\*Fi\*\* | \*\*Ne\*\* | \*\*Ti\*\* |  
+| **LIE** | **Te** | **Ni** | **Fe** | **Si** | **Fi** | **Se** | **Ti** | **Ne** |
+| **ESI** | **Fi** | **Se** | **Ti** | **Ne** | **Te** | **Ni** | **Fe** | **Si** |
+| **SEE** | **Se** | **Fi** | **Ne** | **Ti** | **Ni** | **Te** | **Si** | **Fe** |
+| **ILI** | **Ni** | **Te** | **Si** | **Fe** | **Se** | **Fi** | **Ne** | **Ti** |
 | | | | | | | | | |  
-| \*\*IEE\*\* | \*\*Ne\*\* | \*\*Fi\*\* | \*\*Se\*\* | \*\*Ti\*\* | \*\*Si\*\* | \*\*Te\*\* | \*\*Ni\*\* | \*\*Fe\*\* |  
-| \*\*SLI\*\* | \*\*Si\*\* | \*\*Te\*\* | \*\*Ni\*\* | \*\*Fe\*\* | \*\*Ne\*\* | \*\*Fi\*\* | \*\*Se\*\* | \*\*Ti\*\* |  
-| \*\*LSE\*\* | \*\*Te\*\* | \*\*Si\*\* | \*\*Fe\*\* | \*\*Ni\*\* | \*\*Fi\*\* | \*\*Ne\*\* | \*\*Ti\*\* | \*\*Se\*\* |  
-| \*\*EII\*\* | \*\*Fi\*\* | \*\*Ne\*\* | \*\*Ti\*\* | \*\*Se\*\* | \*\*Te\*\* | \*\*Si\*\* | \*\*Fe\*\* | \*\*Ni\*\* |
+| **IEE** | **Ne** | **Fi** | **Se** | **Ti** | **Si** | **Te** | **Ni** | **Fe** |
+| **SLI** | **Si** | **Te** | **Ni** | **Fe** | **Ne** | **Fi** | **Se** | **Ti** |
+| **LSE** | **Te** | **Si** | **Fe** | **Ni** | **Fi** | **Ne** | **Ti** | **Se** |
+| **EII** | **Fi** | **Ne** | **Ti** | **Se** | **Te** | **Si** | **Fe** | **Ni** |
 
 "Aspecton" ($H\_3$ Matrix, 8x8)
 
@@ -53,50 +53,50 @@ This table describes the 8 Information Elements (rows) and their properties acco
 
 | | Exist | Vert | dt/bt | Det/Inv | al/gm | Imp/Exp | Nality | Tality |  
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |  
-| \*\*Ne\*\* | \+ | \+ | \+ | \+ | \+ | \+ | \+ | \+ |  
-| \*\*Si\*\* | \+ | \- | \+ | \- | \+ | \- | \+ | \- |  
-| \*\*Fe\*\* | \+ | \+ | \- | \- | \+ | \+ | \- | \- |  
-| \*\*Ti\*\* | \+ | \- | \- | \+ | \+ | \- | \- | \+ |  
-| \*\*Te\*\* | \+ | \+ | \+ | \+ | \- | \- | \- | \- |  
-| \*\*Fi\*\* | \+ | \- | \+ | \- | \- | \+ | \- | \+ |  
-| \*\*Se\*\* | \+ | \+ | \- | \- | \- | \- | \+ | \+ |  
-| \*\*Ni\*\* | \+ | \- | \- | \+ | \- | \+ | \+ | \- |
+| **Ne** | \+ | \+ | \+ | \+ | \+ | \+ | \+ | \+ |
+| **Si** | \+ | \- | \+ | \- | \+ | \- | \+ | \- |
+| **Fe** | \+ | \+ | \- | \- | \+ | \+ | \- | \- |
+| **Ti** | \+ | \- | \- | \+ | \+ | \- | \- | \+ |
+| **Te** | \+ | \+ | \+ | \+ | \- | \- | \- | \- |
+| **Fi** | \+ | \- | \+ | \- | \- | \+ | \- | \+ |
+| **Se** | \+ | \+ | \- | \- | \- | \- | \+ | \+ |
+| **Ni** | \+ | \- | \- | \+ | \- | \+ | \+ | \- |
 
-\*\*Exist\*\* (Existence)  
-\*\*Vert\*\* (Vertness: Extraverted/Introverted)  
-\*\*dt/bt\*\* (delta/beta values)  
-\*\*Det/Inv\*\* (Detached/Involved)  
-\*\*al/gm\*\* (alpha/gamma values)  
-\*\*Imp/Exp\*\* (Implicit/Explicit)  
-\*\*Nality\*\* (Nality: Irrational/Rational)  
-\*\*Tality\*\* (Tality: Static/Dynamic)
+**Exist** (Existence)\
+**Vert** (Vertness: Extraverted/Introverted)\
+**dt/bt** (delta/beta values)\
+**Det/Inv** (Detached/Involved)\
+**al/gm** (alpha/gamma values)\
+**Imp/Exp** (Implicit/Explicit)\
+**Nality** (Nality: Irrational/Rational)\
+**Tality** (Tality: Static/Dynamic)
 
 \---
 
-\#\#\# \*\*Table 3: "Functionon" ($H\_3$ Matrix, 8x8)\*\*
+### **Table 3: "Functionon" ($H\_3$ Matrix, 8x8)**
 
-This table describes the 8 Model A functions (rows) and their properties according to 7 dichotomies \+ the "Existence" trait (columns). The rows are arranged in the \*\*canonical order\*\* derived from the fractal construction.
+This table describes the 8 Model A functions (rows) and their properties according to 7 dichotomies \+ the "Existence" trait (columns). The rows are arranged in the **canonical order** derived from the fractal construction.
 
 | | Exist | Vert | Eval/Sit | Str/Wk | Val/Sub | In/Cont | Nality | Tality |  
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |  
-| \*\*lead (1)\*\* | \+ | \+ | \+ | \+ | \+ | \+ | \+ | \+ |  
-| \*\*sugg (5)\*\* | \+ | \- | \+ | \- | \+ | \- | \+ | \- |  
-| \*\*activ (6)\*\* | \+ | \+ | \- | \- | \+ | \+ | \- | \- |  
-| \*\*creat (2)\*\* | \+ | \- | \- | \+ | \+ | \- | \- | \+ |  
-| \*\*demons (8)\*\* | \+ | \+ | \+ | \+ | \- | \- | \- | \- |  
-| \*\*vuln (4)\*\* | \+ | \- | \+ | \- | \- | \+ | \- | \+ |  
-| \*\*role (3)\*\* | \+ | \+ | \- | \- | \- | \- | \+ | \+ |  
-| \*\*ignor (7)\*\* | \+ | \- | \- | \+ | \- | \+ | \+ | \- |
+| **lead (1)** | \+ | \+ | \+ | \+ | \+ | \+ | \+ | \+ |
+| **sugg (5)** | \+ | \- | \+ | \- | \+ | \- | \+ | \- |
+| **activ (6)** | \+ | \+ | \- | \- | \+ | \+ | \- | \- |
+| **creat (2)** | \+ | \- | \- | \+ | \+ | \- | \- | \+ |
+| **demons (8)** | \+ | \+ | \+ | \+ | \- | \- | \- | \- |
+| **vuln (4)** | \+ | \- | \+ | \- | \- | \+ | \- | \+ |
+| **role (3)** | \+ | \+ | \- | \- | \- | \- | \+ | \+ |
+| **ignor (7)** | \+ | \- | \- | \+ | \- | \+ | \+ | \- |
 
-\*\*Terminology for "Functionon" dichotomies:\*\*  
-\*\*Exist\*\* (Existence)  
-\*\*Vert\*\* (Vertness: Bold/Cautious or Extraverted/Introverted functions)  
-\*\*Eval/Sit\*\* (Evaluatory/Situational)  
-\*\*Str/Wk\*\* (Strong/Weak)  
-\*\*Val/Sub\*\* (Valued/Subdued or Verbal/Laborious)  
-\*\*In/Cont\*\* (Inert/Contact)  
-\*\*Nality\*\* (Nality: Accepting/Producing)  
-\*\*Tality\*\* (Tality: Mental/Vital)
+**Terminology for "Functionon" dichotomies:**\
+**Exist** (Existence)\
+**Vert** (Vertness: Bold/Cautious or Extraverted/Introverted functions)\
+**Eval/Sit** (Evaluatory/Situational)\
+**Str/Wk** (Strong/Weak)\
+**Val/Sub** (Valued/Subdued or Verbal/Laborious)\
+**In/Cont** (Inert/Contact)\
+**Nality** (Nality: Accepting/Producing)\
+**Tality** (Tality: Mental/Vital)
 
 Конечно. Я выполнил полную переработку, перевод и проверку формул для всех восьми диад в соответствии с вашими новыми, точными инструкциями.
 
