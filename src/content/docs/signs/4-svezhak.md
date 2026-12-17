@@ -33,11 +33,12 @@ categories: [formal]
 
 Стимульная группа
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ  |
+<table id="diagram-1" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="green">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="green">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="green">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗК-ПЗ КВ РД-ДЕ   
 D8  
@@ -76,11 +77,12 @@ D8
 
 (1) \= 4 х 4
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ  |
+<table id="diagram-2" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="blue">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="green">ЭСИ</td><td class="blue">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ АК КВ СЭ   
 D4,3
@@ -151,11 +153,12 @@ D4,3
 
 1 \= 3 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-3" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="blue">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="green">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="blue">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 стили коммуникации
 
@@ -204,11 +207,12 @@ D8,1
 \*  вопросы с порядком цифрового кодирования  
 1 \= 3 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-4" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="blue">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="green">ЛСИ</td><td class="blue">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ АК ПЗ-ЗК ДЕ-РД  
 D8,1  
@@ -256,11 +260,12 @@ D8,1
 
 **1 \= 4 х 4**
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-5" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="green">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="blue">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="blue">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 кольца заказа  
 ТЖ ПЗ СЭ ЗК
@@ -321,11 +326,12 @@ D8,1
 
 1 \= 3 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-6" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="blue">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="green">СЛИ</td><td class="blue">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 ТЖ АК РД-ДЕ ПЗ-ЗК  
 D8,1
@@ -367,11 +373,12 @@ D8,1
 
 1 \= 2 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-7" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="blue">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="blue">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="green">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 это должна быть одна из базовых ориентаций социона\!  
 соционический темперамент  
@@ -387,18 +394,20 @@ The first and the last dichotomies give the central tetrachotomy as  a result
 Model A Invariant properties:  
 (2→2) X 4
 
-| Ne | Si | Fe | Ti |
-| :---- | :---- | :---- | :---- |
-| Te | Fi | Se | Ni |
+<table id="diagram-8" class="color-diagram">
+  <tr><td class="blue">Ne</td><td class="green">Si</td><td class="red">Fe</td><td class="gold">Ti</td></tr>
+  <tr><td class="red">Te</td><td class="gold">Fi</td><td class="blue">Se</td><td class="green">Ni</td></tr>
+</table>
 
 → 
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-| accepting | producing |  | bold/ | cautious  | \= | mental | vital | \= |  |  |
+<table id="diagram-9" class="color-diagram">
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td class="red"></td></tr>
+  <tr><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="red"></td><td class="blue"></td></tr>
+  <tr><td></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td></td><td></td><td></td><td class="green"></td><td class="gold"></td></tr>
+  <tr><td class="blue"></td><td></td><td></td><td></td><td class="blue"></td><td></td><td></td><td></td><td></td><td class="gold"></td><td class="green"></td></tr>
+  <tr><td>accepting</td><td>producing</td><td></td><td>bold/</td><td>cautious</td><td>=</td><td>mental</td><td>vital</td><td>=</td><td></td><td></td></tr>
+</table>
 
 парная к **Ус/Уп \=  Пц/Рз Х Рс/Рш (30, а)**
 
@@ -432,11 +441,12 @@ Model A Invariant properties:
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | SLI | ЛСЭ | ЭИИ |
+<table id="diagram-10" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="green">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="red">ЛСИ</td><td class="gold">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="blue">ЭСИ</td><td class="green">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="red">SLI</td><td class="gold">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ КВ КФ  
 D2xC2, 8
@@ -489,11 +499,12 @@ D2xC2, 8
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-11" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="blue">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="green">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="blue">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ КН-ПК КВ ПД-МИ  
 D8,4  
@@ -555,11 +566,12 @@ D8,4
 
 3 \= 3 х 4
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-12" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="green">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="blue">ЛСИ</td><td class="green">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="red">ЭСИ</td><td class="gold">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="red">СЛИ</td><td class="gold">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ ЗК-ПЗ КН-ПК  
 C4xC2  
@@ -619,11 +631,12 @@ C4xC2
 
 3 \= 3 х 4
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-13" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="green">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="blue">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="blue">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗК-ПЗ КФ ПД-МИ  
 D8,2
@@ -686,11 +699,12 @@ D8,2
 
 3 \= 3 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-14" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="green">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="red">ЛСИ</td><td class="gold">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="red">ЭСИ</td><td class="gold">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="blue">СЛИ</td><td class="green">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ РД-ДЕ ПД-МИ  
 D4xC2,1
@@ -717,11 +731,12 @@ D4xC2,1
 
 3 \= 3 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-15" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="blue">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="blue">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="green">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ МИ-ПД РО-ДЕ ПП  
 D4xC2,1
@@ -756,11 +771,12 @@ D4xC2,1
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-16" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="green">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="green">ЭСИ</td><td class="green">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗЕ КВ ПП  
 D2xC2,5
@@ -811,11 +827,12 @@ D2xC2,5
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-17" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="gold">ЭИЭ</td><td class="red">ЛСИ</td><td class="green">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="blue">ЛИЭ</td><td class="green">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="green">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ МИ-ПД КВ КН-ПК  
 D8, 4  
@@ -877,11 +894,12 @@ D8, 4
 
 3 \= 3 х 4
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-18" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="green">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="green">ЛСИ</td><td class="green">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗЕ ЗК-ПК МИ-ПД  
 D8,2
@@ -945,11 +963,12 @@ D8,2
 3 \= 3 х 4  
 дуальна к 23
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-19" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="blue">ЭИЭ</td><td class="green">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="red">ЭСИ</td><td class="green">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="green">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗК-ПЗ ПП КН-ПК  
 C4xC2
@@ -1008,11 +1027,12 @@ C4xC2
 3 \= 3 х 2  
 самодуальная
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-20" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="green">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="green">СЛИ</td><td class="green">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗЕ РО-ДЕ КН-ПК  
 рацы деловятся
@@ -1045,11 +1065,12 @@ C4xC2
 
 3 \= 3 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-21" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="gold">ЭИЭ</td><td class="red">ЛСИ</td><td class="green">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="red">ЭСИ</td><td class="green">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="blue">ИЭЭ</td><td class="green">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ МИ=ПД ПП РО=ДЕ  
 рацы и иррацы попадают в разные подгруппы  
@@ -1079,11 +1100,12 @@ C4xC2
 4 \= 3 х 3   
 Пара к 
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-22" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="blue">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="green">ЛСИ</td><td class="green">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="red">ЭСИ</td><td class="red">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="gold">СЛИ</td><td class="gold">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ АК ЗЕ  
 D2xC2,7  
@@ -1136,11 +1158,12 @@ D2xC2,7
 
 4 \= 3 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-23" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="blue">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="blue">ЭСИ</td><td class="green">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ АК КФ ПП  
 D2xC2,6
@@ -1189,11 +1212,12 @@ D2xC2,6
 
 4 \= 4 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-24" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="green">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="red">ЛСИ</td><td class="gold">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="green">ЭСИ</td><td class="blue">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="gold">СЛИ</td><td class="red">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ СЭ ПП  
 С2xC2
@@ -1260,11 +1284,12 @@ D2xC2,6
 
 4 \= 4 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-25" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="green">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="blue">ЭСИ</td><td class="blue">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗЕ КФ СЭ  
 D4,4  
@@ -1338,11 +1363,12 @@ D4,4
 
 4 \= 3 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-26" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="blue">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="blue">ЛСИ</td><td class="green">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ АК КН-ПК МИ-ПД  
 D8,4  
@@ -1404,11 +1430,12 @@ D8,4
 
 4 \= 3 х 3 
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-27" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="blue">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="red">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="red">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="blue">СЛИ</td><td class="green">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ АК ПД-МИ КН-ПК  
 иррацы полудуалятся рацы миражатся  
@@ -1472,11 +1499,12 @@ D8,4
 
 4 \= 4 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-28" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="blue">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="blue">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="green">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ КН СЭ ПК  
 очень красивая симметрия  
@@ -1537,11 +1565,12 @@ C4,2
 
 4 \= 3 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-29" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="gold">ЭИЭ</td><td class="red">ЛСИ</td><td class="green">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="blue">СЭЭ</td><td class="green">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="blue">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ МИ СЭ ПД  
 D4,2
@@ -1604,11 +1633,12 @@ D4,2
 
 3 \= 3х2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-30" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="green">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="green">ЛСИ</td><td class="blue">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="red">ЭСИ</td><td class="gold">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="gold">СЛИ</td><td class="red">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ ДЕ=РО МИ=ПД  
 чередование отношений в разных четверках  
@@ -1647,11 +1677,12 @@ ra D2xC2,3
 
 29. # Ус/Уп \= Кн/Эм  Х Таль (29,A)
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-31" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="blue">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="blue">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="green">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ ДЕ=РО КФ КН-ПК  
 чередование еотношений в разных четверках
@@ -1690,11 +1721,12 @@ D8,3 \- перемешано както жестко
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-32" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="blue">СЭИ</td><td class="green">ЭСЭ</td><td class="green">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="red">ЛСИ</td><td class="gold">СЛЭ</td><td class="gold">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="gold">ЭСИ</td><td class="red">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="green">СЛИ</td><td class="blue">ЛСЭ</td><td class="blue">ЭИИ</td></tr>
+</table>
 
 ТЖ ДУ ЗК-ПЗ КН-ПК  
 **C4xC2**  
@@ -1759,11 +1791,12 @@ D8,3 \- перемешано както жестко
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-33" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="gold">ЭИЭ</td><td class="red">ЛСИ</td><td class="green">СЛЭ</td><td class="blue">ИЭИ</td></tr>
+  <tr><td class="green">ЛИЭ</td><td class="blue">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="blue">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 ТЖ МИ-ПД КФ ЗК-ПЗ  
 иррацы миражатся рацы полудуалятся  
@@ -1829,11 +1862,12 @@ D8,2
 
 3 \= 3 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-34" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="green">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="blue">ЛСИ</td><td class="blue">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="red">ЛИЭ</td><td class="gold">ЭСИ</td><td class="gold">СЭЭ</td><td class="red">ИЛИ</td></tr>
+  <tr><td class="gold">ИЭЭ</td><td class="red">СЛИ</td><td class="red">ЛСЭ</td><td class="gold">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗЕ КН-ПК ДЕ-РО  
 D8,3  
@@ -1875,11 +1909,12 @@ D8,3
 
 3 \= 3 х 2
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-35" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="blue">СЛЭ</td><td class="green">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="red">ЭСИ</td><td class="green">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="blue">СЛИ</td><td class="gold">ЛСЭ</td><td class="red">ЭИИ</td></tr>
+</table>
 
 ТЖ ДЕ=РО ПП ПД=МИ  
 irрацы D2xC2,2  
@@ -1907,11 +1942,12 @@ ra D2xC2,1
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-36" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="red">ЭСЭ</td><td class="gold">ЛИИ</td></tr>
+  <tr><td class="green">ЭИЭ</td><td class="blue">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="red">ЭСИ</td><td class="green">СЭЭ</td><td class="blue">ИЛИ</td></tr>
+  <tr><td class="red">ИЭЭ</td><td class="gold">СЛИ</td><td class="blue">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 ТЖ КН-ПК ПП ЗК-ПЗ  
 С4xC2  
@@ -1971,11 +2007,12 @@ ra D2xC2,1
 
 3 \= 4 х 3
 
-| ИЛЭ | СЭИ | ЭСЭ | ЛИИ |
-| :---- | :---- | :---- | :---- |
-| ЭИЭ | ЛСИ | СЛЭ | ИЭИ |
-| ЛИЭ | ЭСИ | СЭЭ | ИЛИ |
-| ИЭЭ | СЛИ | ЛСЭ | ЭИИ |
+<table id="diagram-37" class="color-diagram">
+  <tr><td class="blue">ИЛЭ</td><td class="green">СЭИ</td><td class="green">ЭСЭ</td><td class="blue">ЛИИ</td></tr>
+  <tr><td class="red">ЭИЭ</td><td class="gold">ЛСИ</td><td class="gold">СЛЭ</td><td class="red">ИЭИ</td></tr>
+  <tr><td class="gold">ЛИЭ</td><td class="red">ЭСИ</td><td class="red">СЭЭ</td><td class="gold">ИЛИ</td></tr>
+  <tr><td class="green">ИЭЭ</td><td class="blue">СЛИ</td><td class="blue">ЛСЭ</td><td class="green">ЭИИ</td></tr>
+</table>
 
 ТЖ ЗЕ ПД-МИ ЗК-ПК  
 D8,2  

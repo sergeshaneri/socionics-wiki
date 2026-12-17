@@ -30,19 +30,23 @@ categories: [formal]
 
 Рассматривая модели А ТИМов, мы можем рассматривать их как Аспекты уже помещенные в модель как в ячейки, это и есть перестановка, отображение. (отсчет ведется от ИЛЭ, по Чурюмову)
 
-Аспектон→Функцион
-
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
-
-→
-
-| 1 | 2 |
-| :---- | :---- |
-| 4 | 3 |
-| 6 | 5 |
-| 7 | 8 |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-1" class="color-diagram">
+  <tr><td>чи</td><td>бс</td><td>чэ</td><td>бл</td></tr>
+  <tr><td>чл</td><td>бэ</td><td>чс</td><td>би</td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-2" class="color-diagram">
+  <tr><td>1</td><td>2</td></tr>
+  <tr><td>4</td><td>3</td></tr>
+  <tr><td>6</td><td>5</td></tr>
+  <tr><td>7</td><td>8</td></tr>
+</table>
+  </div>
+</figure>
 
 Оба эти пространства описываются 7 дихотомическими признаками, и в терминах этих признаков можно выразить особенности отображений аспектов в модели А. Здесь у нас применяется матрица H8
 
@@ -51,19 +55,23 @@ categories: [formal]
 Каждый АРП связан с моделью А. Он имеет свой инвариант, влияющий на перестановки. Например, у всех статиков статичные аспекты отображаются в ментальные функции. Инвариант АРПа так же связан с его местом в системе (матрице Адамара). Для АРПа отображение аспектов в в функции (его инвариант) \- это не конкретная перестановка, а “примерная” или можно сказать “распределенная”, возможно даже “в суперпозиции”. Инвариант отображения АРПа не может сказать где конкретно будет аспект (как это могла быть сделать модель А конкретного ТИМа), но АРП может сказать примерно. Например, бл, у статиков будет в ментале. (и другие статичные аспекты)
 
 Мы можем проиллюстрировать это диаграммой:  
-Аспектон→Функцион
-
-| ЧИ | БС | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ | ЧС | БИ |
-
-→
-
-| 1 | 2 |
-| :---- | :---- |
-| 4 | 3 |
-| 6 | 5 |
-| 7 | 8 |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-3" class="color-diagram">
+  <tr><td class="blue">ЧИ</td><td>БС</td><td>ЧЭ</td><td class="blue">БЛ</td></tr>
+  <tr><td>ЧЛ</td><td class="blue">БЭ</td><td class="blue">ЧС</td><td>БИ</td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-4" class="color-diagram">
+  <tr><td class="blue">1</td><td class="blue">2</td></tr>
+  <tr><td class="blue">4</td><td class="blue">3</td></tr>
+  <tr><td>6</td><td>5</td></tr>
+  <tr><td>7</td><td>8</td></tr>
+</table>
+  </div>
+</figure>
 
 диаграмма показывает свойство отображения аспектов у статиков. их статичные аспекты (отмечены цветом в Аспектоне) отображаются в ментальные функции (отмечены цветом в Функционе)
 
@@ -134,17 +142,23 @@ categories: [formal]
 \[**БС БЛ БЭ БИ** | Интровертные\]  →  (**1 3 6 8** | Экстравертные)  
 \[**ЧИ ЧЭ ЧЛ ЧС** | Экстравертные\] → (**2 4 5 7** | Интровертные)
 
-| ЧИ | БС | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ | ЧС | БИ |
-
-→
-
-| 1 | 2 |
-| :---- | :---- |
-| 4 | 3 |
-| 6 | 5 |
-| 7 | 8 |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-5" class="color-diagram">
+  <tr><td class="blue">ЧИ</td><td>БС</td><td class="blue">ЧЭ</td><td>БЛ</td></tr>
+  <tr><td class="blue">ЧЛ</td><td>БЭ</td><td class="blue">ЧС</td><td>БИ</td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-6" class="color-diagram">
+  <tr><td class="blue">1</td><td>2</td></tr>
+  <tr><td>4</td><td class="blue">3</td></tr>
+  <tr><td class="blue">6</td><td>5</td></tr>
+  <tr><td>7</td><td class="blue">8</td></tr>
+</table>
+  </div>
+</figure>
 
 ### **Нальность**
 
@@ -153,15 +167,23 @@ categories: [formal]
 Иррационалы: Иррац ИА в Акцептных ФН \+ Рац ИА в Продуктивных Фн  
 Рационалы: Иррац ИА в Продуктивных ФН \+ Рац ИА в Акцептных Фн
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-7" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="green"></td><td class="blue"></td><td class="blue"></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-8" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="blue"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+</table>
+  </div>
+</figure>
 
 Иррационалы  
 \[**ЧИ БС ЧС БИ** | иррациональные\] → (**1 3 5 7** | акцептные)  
@@ -175,15 +197,23 @@ categories: [formal]
 
 Распределяет статичные/динамичные аспекты по ментальным/витальным функциям
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-9" class="color-diagram">
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td></tr>
+  <tr><td></td><td class="blue"></td><td class="blue"></td><td></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-10" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td></td><td></td></tr>
+  <tr><td></td><td></td></tr>
+</table>
+  </div>
+</figure>
 
 Статики: Стат ИА в Ментал Фн \+ Динам ИА в Витал Фн  
 Динамики: Динам ИА в Ментал Фн \+ Стат ИА в Ментал Фн
@@ -208,9 +238,10 @@ categories: [formal]
 
 паттерн тетрахотомии
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-11" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="blue">бс</td><td class="green">чэ</td><td class="green">бл</td></tr>
+  <tr><td class="red">чл</td><td class="red">бэ</td><td class="gold">чс</td><td class="gold">би</td></tr>
+</table>
 
 \[**ЧИ БС** | дельта, альфа, иррациональные\]   
 \[**ЧС БИ** | бета, гамма, иррациональные\]   
@@ -221,9 +252,10 @@ categories: [formal]
 
 паттерн тетрахотомии
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-12" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="gold">чл</td><td class="red">бэ</td><td class="green">чс</td><td class="blue">би</td></tr>
+</table>
 
 \[**ЧИ БИ** | отвлеченные неявные иррациональные\]   
 \[**БС ЧС** | вовлеченные явные иррациональные\]   
@@ -252,15 +284,23 @@ categories: [formal]
 \[**ЧС БИ** | бета, гамма, иррациональные\]  → (**1 4 5 8** | оценочные)  
 \[**ЧИ БС** | дельта, альфа, иррациональные\] → (**2 3 6 7** | ситуационные)
 
-| Ne | Si |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  | Se | Ni |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-13" class="color-diagram">
+  <tr><td class="blue">Ne</td><td class="blue">Si</td><td></td><td></td></tr>
+  <tr><td></td><td></td><td class="green">Se</td><td class="green">Ni</td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-14" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="blue"></td></tr>
+</table>
+  </div>
+</figure>
 
 ### **Уступчивые/Упрямые**
 
@@ -277,15 +317,23 @@ categories: [formal]
 \[**ЧЭ БЛ** | бета альфа рациональные\] → (**1 4 5 8** | оценочные)  
 \[**ЧЛ БЭ** | дельта гамма рациональные\] → (**2 3 6 7** | ситуационные)
 
-|  |  | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-15" class="color-diagram">
+  <tr><td></td><td></td><td class="blue">ЧЭ</td><td class="blue">БЛ</td></tr>
+  <tr><td class="green">ЧЛ</td><td class="green">БЭ</td><td></td><td></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-16" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="blue"></td></tr>
+</table>
+  </div>
+</figure>
 
 АРП основанные на сильные/слабые:
 
@@ -304,15 +352,23 @@ categories: [formal]
 \[**БС ЧС** | вовлеченные явные иррациональные\]  →  (**1 2 7 8** | сильные)  
 \[**ЧИ БИ** | отвлеченные неявные иррациональные\] → (**3 4 5 6** | слабые)
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-17" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td class="green"></td><td class="blue"></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-18" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+</table>
+  </div>
+</figure>
 
 ### **Логики/Этики**
 
@@ -329,15 +385,23 @@ categories: [formal]
 \[**ЧЭ БЭ** | Вовлеченные неявные рационаональные\] →  (**1 2 7 8** | сильные)  
 \[**ЧЛ БЛ** | отвлеченные явные рациональные\] → (**3 4 5 6** | слабые)
 
-|  |  | Fe | Ti |
-| :---- | :---- | :---- | :---- |
-| Te | Fi |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-19" class="color-diagram">
+  <tr><td></td><td></td><td class="green">Fe</td><td class="blue">Ti</td></tr>
+  <tr><td class="blue">Te</td><td class="green">Fi</td><td></td><td></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-20" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+</table>
+  </div>
+</figure>
 
 АРП основанные на вербальные/лаборные:
 
@@ -356,15 +420,23 @@ categories: [formal]
 \[**ЧЛ БЭ** | дельта гамма рациональные\] → (**1 2 5 6** | вербальные)  
 \[**ЧЭ БЛ** | бета альфа рациональные\] → (**3 4 7 8** | лаборные)
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-21" class="color-diagram">
+  <tr><td></td><td></td><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td><td></td><td></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-22" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+</table>
+  </div>
+</figure>
 
 ### **Рассудительные/Решительные**
 
@@ -381,15 +453,23 @@ categories: [formal]
 \[**ЧС БИ** | бета, гамма, иррациональные\] → (**1 2 5 6** | вербальные)  
 \[**ЧИ БС** | дельта, альфа, иррациональные\] → (**3 4 7 8** | лаборные)
 
-| Ne | Si |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  | Se | Ni |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-23" class="color-diagram">
+  <tr><td class="blue">Ne</td><td class="blue">Si</td><td></td><td></td></tr>
+  <tr><td></td><td></td><td class="green">Se</td><td class="green">Ni</td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-24" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+</table>
+  </div>
+</figure>
 
 АРП основанные на инертные/контактные:
 
@@ -408,15 +488,23 @@ categories: [formal]
 \[**ЧЛ БЛ** | отвлеченные явные рациональные\] → (**1 4 6 7** | Инертные)  
 \[**ЧЭ БЭ** | Вовлеченные неявные рационаональные\] → (**2 3 5 8** | Контактные)
 
-|  |  | Fe | Ti |
-| :---- | :---- | :---- | :---- |
-| Te | Fi |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-25" class="color-diagram">
+  <tr><td></td><td></td><td class="green">Fe</td><td class="blue">Ti</td></tr>
+  <tr><td class="blue">Te</td><td class="green">Fi</td><td></td><td></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-26" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+</table>
+  </div>
+</figure>
 
 ### **Тактики/Стратеги**
 
@@ -433,15 +521,23 @@ categories: [formal]
 \[**БС ЧС** | вовлеченные явные иррациональные\]  → (**1 4 6 7** | Инертные)  
 \[**ЧИ БИ** | отвлеченные неявные иррациональные\] → (**2 3 5 8** | Контактные)
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<figure class="arp-map">
+  <div><span class="arp-label">Аспектон</span>
+<table id="diagram-27" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td class="green"></td><td class="blue"></td></tr>
+</table>
+  </div>
+  <span class="arp-arrow">→</span>
+  <div><span class="arp-label">Функцион</span>
+<table id="diagram-28" class="color-diagram">
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="green"></td></tr>
+</table>
+  </div>
+</figure>
 
 ## **Порядкозависимые 2x2**
 
@@ -476,27 +572,30 @@ categories: [formal]
 2 эквивалентность  
 сначала указаны 4 признака аспектов которые формируют тетрахотомию
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-29" class="color-diagram">
+  <tr><td class="blue">сущ</td><td>верт</td><td>дт/бт</td><td class="blue">от/вл</td></tr>
+  <tr><td class="blue">аф/гм</td><td>-яв/яв</td><td>наль</td><td class="blue">таль</td></tr>
+</table>
 
 паттерн тетрахотомии: деление на 4 пары аспектов
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-30" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="blue">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 →  
 *Горизонтальные блоки*
 
 *(тетрахотомия функций)*
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | \= |  |  | \= | 4А |  |
+<table id="diagram-31" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td></td><td></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td></td><td></td><td></td><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="gold"></td><td class="gold"></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="red"></td><td class="red"></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td>=</td><td></td><td></td><td>=</td><td>4А</td><td></td></tr>
+</table>
 
 формула которое записывает это отображение
 
@@ -506,77 +605,86 @@ categories: [formal]
 
 1 эквивалентность
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-32" class="color-diagram">
+  <tr><td class="blue">сущ</td><td class="blue">верт</td><td>дт/бт</td><td>от/вл</td></tr>
+  <tr><td class="blue">аф/гм</td><td class="blue">-яв/яв</td><td>наль</td><td>таль</td></tr>
+</table>
 
 паттерн тетратомии
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-33" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="blue">чэ</td><td class="green">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
 →
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|   |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | \= |  |  | \= |  |  |
+<table id="diagram-34" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td class="red"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td class="red"></td><td class="green"></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td>=</td><td></td><td></td><td>=</td><td></td><td></td></tr>
+</table>
 
 \[**ЧИ ЧЭ** \~ **БИ БС** \~ **ЧС ЧЛ** \~ **БЭ БИ**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | длинные вертикальные)
 
 3 эквивалентность
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-35" class="color-diagram">
+  <tr><td class="blue">сущ</td><td class="blue">верт</td><td class="blue">дт/бт</td><td class="blue">от/вл</td></tr>
+  <tr><td>аф/гм</td><td>-яв/яв</td><td>наль</td><td>таль</td></tr>
+</table>
 
 паттерн тетратомии
 
 элементы братья
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-36" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="blue">чл</td><td class="green">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
 →  
 *Мерности*
 
 Условно назовем эти 4 блока 4Б (4 блока Букалова), т.к. они соответствуют распределению функций по размерностям, введенным Александром Валентиновичем. Разберем каждый блок конкретно:  ***IL*** – программный, объектный, оценочный; ***il*** – программный релятивный, ситуативный; ***SE*** – потенциальный, объектный, ситуативный; ***se*** – потенциальный, релятивный, оценочный. 
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  | s |  |  | E | \= |  | l | \= | 4Б | ***L***\-Б |
+<table id="diagram-37" class="color-diagram">
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td class="red"></td></tr>
+  <tr><td></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td></td><td></td><td></td><td class="green"></td><td class="gold"></td></tr>
+  <tr><td class="blue"></td><td></td><td></td><td></td><td class="blue"></td><td></td><td></td><td></td><td></td><td class="gold"></td><td class="green"></td></tr>
+  <tr><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="red"></td><td class="blue"></td></tr>
+  <tr><td></td><td>s</td><td></td><td></td><td>E</td><td>=</td><td></td><td>l</td><td>=</td><td>4Б</td><td><em><strong>L</strong></em>-Б</td></tr>
+</table>
 
 \[**ЧИ ЧЛ** \~ **БЛ БИ** \~ **ЧС ЧЭ** \~ **БС БЭ**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | мерности)
 
 4 эквивалентность
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-38" class="color-diagram">
+  <tr><td class="blue">сущ</td><td>верт</td><td class="blue">дт/бт</td><td>от/вл</td></tr>
+  <tr><td>аф/гм</td><td class="blue">-яв/яв</td><td>наль</td><td class="blue">таль</td></tr>
+</table>
 
 паттерн тетратомии
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-39" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="green">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 →
 
 ***Вертикальный блок***
 
-|  |  |  |  |  |  |  |  |  |  |  |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | \= |  |  | \= |  |  |
+<table id="diagram-40" class="color-diagram">
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="blue"></td><td></td><td class="blue"></td><td></td><td></td><td class="blue"></td><td class="green"></td></tr>
+  <tr><td></td><td class="blue"></td><td></td><td></td><td></td><td></td><td class="blue"></td><td></td><td></td><td class="red"></td><td class="gold"></td></tr>
+  <tr><td></td><td class="blue"></td><td></td><td></td><td></td><td></td><td class="blue"></td><td></td><td></td><td class="red"></td><td class="gold"></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td><td>=</td><td></td><td></td><td>=</td><td></td><td></td></tr>
+</table>
 
 \[**ЧИ БЭ** \~ **ЧС БЛ** \~ **БС ЧЛ** \~ **БИ ЧЭ**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7**  | вертикальные)
 
@@ -604,33 +712,38 @@ categories: [formal]
 
 паттерн тетрахотомии: деление на 4 пары аспектов
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-41" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="blue">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 идем назад к паттерну перемножения 3 дихотомий которые создают такую тетрахотомию
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-42" class="color-diagram">
+  <tr><td class="blue">сущ</td><td>верт</td><td>дт/бт</td><td class="blue">от/вл</td></tr>
+  <tr><td class="blue">аф/гм</td><td>-яв/яв</td><td>наль</td><td class="blue">таль</td></tr>
+</table>
 
 его нужно домножить (логическая эквиваленция XNOR) на паттерн ЧС
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-43" class="color-diagram">
+  <tr><td class="blue">сущ</td><td class="blue">верт</td><td>дт/бт</td><td>от/вл</td></tr>
+  <tr><td>аф/гм</td><td>-яв/яв</td><td class="blue">наль</td><td class="blue">таль</td></tr>
+</table>
 
 в результате получим паттерн 
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-44" class="color-diagram">
+  <tr><td class="blue">сущ</td><td>верт</td><td class="blue">дт/бт</td><td>от/вл</td></tr>
+  <tr><td>аф/гм</td><td class="blue">-яв/яв</td><td>наль</td><td class="blue">таль</td></tr>
+</table>
 
 который совпадает с первым по вертности нальности и самое главное тальности, именно внутри совпадений по тальности произошло переключение и мы распределяем в горизонтальные блоки другие пары аспектов, которые теперь соответствуют другим признакам, и описываются следующим паттерном тетрахотомии
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-45" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="green">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 \[**ЧИ БЭ** \~ **ЧС БЛ** \~ **БС ЧЛ** \~ **БИ ЧЭ**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | горизонтальные)
 
@@ -640,34 +753,39 @@ categories: [formal]
 
 элементы братья
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-46" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="blue">чл</td><td class="green">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
 паттерн 3 дихотомий
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-47" class="color-diagram">
+  <tr><td class="blue">сущ</td><td class="blue">верт</td><td class="blue">дт/бт</td><td class="blue">от/вл</td></tr>
+  <tr><td>аф/гм</td><td>-яв/яв</td><td>наль</td><td>таль</td></tr>
+</table>
 
    
 домножаем на ЧС 
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-48" class="color-diagram">
+  <tr><td class="blue">сущ</td><td class="blue">верт</td><td>дт/бт</td><td>от/вл</td></tr>
+  <tr><td>аф/гм</td><td>-яв/яв</td><td class="blue">наль</td><td class="blue">таль</td></tr>
+</table>
 
 и получаем другую тетрахотомию совпадающую по вертности но отличающуюся по нальности
 
-| сущ | верт | дт/бт | от/вл |
-| :---- | :---- | :---- | :---- |
-| аф/гм | \-яв/яв | наль | таль |
+<table id="diagram-49" class="color-diagram">
+  <tr><td class="blue">сущ</td><td class="blue">верт</td><td>дт/бт</td><td>от/вл</td></tr>
+  <tr><td class="blue">аф/гм</td><td class="blue">-яв/яв</td><td>наль</td><td>таль</td></tr>
+</table>
 
 паттерн тетратомии
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-50" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="blue">чэ</td><td class="green">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
 которую мы теперь отображаем в изначальную тетрахотомию функций  
 \[**ЧИ ЧЭ** \~ **БИ БС** \~ **ЧС ЧЛ** \~ **БЭ БИ**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | мерности)
@@ -700,33 +818,37 @@ categories: [formal]
 
 Эта формула работает по тому же принципу что и дм/ар, но тетрахотомии аспектов и функций при этом используются такие, которые нельзя получить в классических координатах. Мы здесь не будем приводить всю систему признаков Ньюмана и сразу покажем получившиеся тетрахотомии, а также дадим свой способ построения этих формул.
 
-| ЧИ | БС | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ | ЧС | БИ |
+<table id="diagram-51" class="color-diagram">
+  <tr><td class="blue">ЧИ</td><td class="gold">БС</td><td class="green">ЧЭ</td><td class="gold">БЛ</td></tr>
+  <tr><td class="blue">ЧЛ</td><td class="red">БЭ</td><td class="green">ЧС</td><td class="red">БИ</td></tr>
+</table>
 
 ***\~ →*** 
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-52" class="color-diagram">
+  <tr><td class="blue"></td><td class="red"></td></tr>
+  <tr><td class="gold"></td><td class="green"></td></tr>
+  <tr><td class="green"></td><td class="red"></td></tr>
+  <tr><td class="gold"></td><td class="blue"></td></tr>
+</table>
 
 \[**ЧИ ЧЛ** \~ **ЧЭ ЧС** \~ **БС БЛ** \~ **БЭ БИ**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)
 
 И вторая формула
 
-| ЧИ | БС | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ | ЧС | БИ |
+<table id="diagram-53" class="color-diagram">
+  <tr><td class="blue">ЧИ</td><td class="gold">БС</td><td class="blue">ЧЭ</td><td class="red">БЛ</td></tr>
+  <tr><td class="green">ЧЛ</td><td class="gold">БЭ</td><td class="green">ЧС</td><td class="red">БИ</td></tr>
+</table>
 
 ***\~ →***
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-54" class="color-diagram">
+  <tr><td class="blue"></td><td class="red"></td></tr>
+  <tr><td class="gold"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="red"></td><td class="green"></td></tr>
+</table>
 
 \[**ЧИ ЧЭ \~ ЧЛ ЧС \~ БС БЭ \~ БЛ БИ**\] →  (**1 6** \~ **2 7** \~ **3 8** \~ **4 5**)
 
@@ -746,20 +868,23 @@ categories: [formal]
 
 первый из них участвует в отображении эквивалентностей между тетрахомиями, а второй линейно отображает все 8 аспектов в два захода по 4\.
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-55" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="blue">чл</td><td class="green">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
-| ЧИ | БС | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ | ЧС | БИ |
+<table id="diagram-56" class="color-diagram">
+  <tr><td class="blue">ЧИ</td><td>БС</td><td class="blue">ЧЭ</td><td>БЛ</td></tr>
+  <tr><td class="blue">ЧЛ</td><td>БЭ</td><td class="blue">ЧС</td><td>БИ</td></tr>
+</table>
 
 \=  
 нам нужно прочитать формулу вертности таким образом, что она отображает “тождественно” (черные аспекты) в экстравертные функции и нетождественно (белые) в интровертные функции.
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-57" class="color-diagram">
+  <tr><td class="blue">чи</td><td>бс</td><td class="red">чэ</td><td>бл</td></tr>
+  <tr><td class="blue">чл</td><td>бэ</td><td class="red">чс</td><td>би</td></tr>
+</table>
 
 в экстравертных аспектах формула осталась та же 2 диады взятые из изначальной тетрахотомии
 
@@ -769,36 +894,41 @@ categories: [formal]
 
 используем другую тетрахотомии из дм/ар совпадающую по вертности
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-58" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="blue">чэ</td><td class="green">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
-| ЧИ | бс | ЧЭ | бл |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | бэ | ЧС | би |
+<table id="diagram-59" class="color-diagram">
+  <tr><td>ЧИ</td><td class="green">бс</td><td>ЧЭ</td><td class="green">бл</td></tr>
+  <tr><td>ЧЛ</td><td class="gold">бэ</td><td>ЧС</td><td class="gold">би</td></tr>
+</table>
 
 и соединяя эти две половинки формулы мы получаем формулу \+/- , то же происходит с функциями в модели А
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-60" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="green">бл</td></tr>
+  <tr><td class="blue">чл</td><td class="gold">бэ</td><td class="red">чс</td><td class="gold">би</td></tr>
+</table>
 
 таким образом мы получили “перекошенную” тетрахотомию которую можно получить только в признаках Ньюмана на основе понимания интерференции формул дм/ар и верт. операцию интерференцию введеную над формулами дихотомий мы более детально опишем отдельно, но должно быть она должна делать множество формул группой изоморфной группе АРПов.  
 \[**ЧИ ЧЛ** \~ **ЧЭ ЧС** \~ **БС БЛ** \~ **БЭ БИ**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)
 
 к такой тетрахотомии по принципу квантовой запутанности подстравается вторая организованная по таким же принципам, примечательно то что среди черных/белых аспектов паттерны подобны
 
-| ЧИ | БС | ЧЭ | БЛ |
-| :---- | :---- | :---- | :---- |
-| ЧЛ | БЭ | ЧС | БИ |
+<table id="diagram-61" class="color-diagram">
+  <tr><td class="blue">ЧИ</td><td class="gold">БС</td><td class="blue">ЧЭ</td><td class="red">БЛ</td></tr>
+  <tr><td class="green">ЧЛ</td><td class="gold">БЭ</td><td class="green">ЧС</td><td class="red">БИ</td></tr>
+</table>
 
 ***\~ →***
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-62" class="color-diagram">
+  <tr><td class="blue"></td><td class="red"></td></tr>
+  <tr><td class="gold"></td><td class="green"></td></tr>
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="red"></td><td class="green"></td></tr>
+</table>
 
 \[**ЧИ ЧЭ \~ ЧЛ ЧС \~ БС БЭ \~ БЛ БИ**\] →  (**1 6** \~ **2 7** \~ **3 8** \~ **4 5**)
 
@@ -826,96 +956,111 @@ categories: [formal]
 
 \[**ЧИ БЛ** \~ **БС ЧЛ** \~ **ЧЭ БИ** \~ **БЭ ЧС**\]
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-63" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="blue">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
+<table id="diagram-64" class="color-diagram">
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td></tr>
+  <tr><td></td><td class="blue"></td><td class="blue"></td><td></td></tr>
+</table>
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-65" class="color-diagram">
+  <tr><td class="blue">чи</td><td>бс</td><td>чэ</td><td class="blue">бл</td></tr>
+  <tr><td>чл</td><td class="gold">бэ</td><td class="gold">чс</td><td>би</td></tr>
+</table>
 
 теперь возьмем другой дм/ар совпадающий по тальности, от него возьмем паттерны 2 диад куда у тальности отображаются динамические аспеткы
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-66" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="green">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 разделение динамических аспектов
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-67" class="color-diagram">
+  <tr><td>чи</td><td class="green">бс</td><td class="red">чэ</td><td>бл</td></tr>
+  <tr><td class="green">чл</td><td>бэ</td><td>чс</td><td class="red">би</td></tr>
+</table>
 
 при их объединении
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-68" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="blue">бл</td></tr>
+  <tr><td class="green">чл</td><td class="gold">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 ***→***  
 (**1 2** \~ **3 4** \~ **5 8** \~ **6 7**)
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-69" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="gold"></td><td class="gold"></td></tr>
+  <tr><td class="red"></td><td class="green"></td></tr>
+  <tr><td class="red"></td><td class="green"></td></tr>
+</table>
 
 (паттерн такой склееной тетрахотомии для функций строим по соответствию)
 
 И другая формула подстраивающаяся по принципу дополнительности, в ней идет другой разрез и склеивание.
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-70" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="red">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="green">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
-|  |  |  |  |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
+<table id="diagram-71" class="color-diagram">
+  <tr><td class="blue"></td><td></td><td></td><td class="blue"></td></tr>
+  <tr><td></td><td class="blue"></td><td class="blue"></td><td></td></tr>
+</table>
 
 так же как с \+/- оставим только паттерны 2 диад куда отображаются статичные аспекты 
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-72" class="color-diagram">
+  <tr><td class="blue">чи</td><td>бс</td><td>чэ</td><td class="gold">бл</td></tr>
+  <tr><td>чл</td><td class="blue">бэ</td><td class="gold">чс</td><td>би</td></tr>
+</table>
 
 теперь возьмем другой дм/ар совпадающий по тальности, от него возьмем паттерны 2 диад куда у тальности отображаются динамические аспеткы
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-73" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="blue">бл</td></tr>
+  <tr><td class="red">чл</td><td class="gold">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 разделение динамических аспектов
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-74" class="color-diagram">
+  <tr><td>чи</td><td class="green">бс</td><td class="green">чэ</td><td>бл</td></tr>
+  <tr><td class="red">чл</td><td>бэ</td><td>чс</td><td class="red">би</td></tr>
+</table>
 
 при их объединении
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-75" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="red">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 \[**ЧИ БЭ** \~ **БС ЧЭ** \~ **БЛ ЧС** \~ **ЧЛ БИ**\] **→** (**14** \~ **23** \~ **56** \~ **78\)**
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-76" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="red">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 ***→***
 
 (**1 4** \~ **2 3** \~ **5 6** \~ **7 8**)
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-77" class="color-diagram">
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="red"></td><td class="red"></td></tr>
+</table>
 
 квестимы   
 \[**ЧИ БЛ** \~ **БС ЧЛ** \~ **ЧЭ БИ** \~ **БЭ ЧС**\] → (**1 2** \~ **3 4** \~ **5 8** \~ **6 7**)   
@@ -927,34 +1072,38 @@ categories: [formal]
 
 \[**ЧИ БЛ** \~ **БС ЧЛ** \~ **ЧЭ БИ** \~ **БЭ ЧС**\]
 
-| Ne | Si | Fe | Ti |
-| :---- | :---- | :---- | :---- |
-| Te | Fi | Se | Ni |
+<table id="diagram-78" class="color-diagram">
+  <tr><td class="blue">Ne</td><td class="red">Si</td><td class="gold">Fe</td><td class="blue">Ti</td></tr>
+  <tr><td class="red">Te</td><td class="green">Fi</td><td class="green">Se</td><td class="gold">Ni</td></tr>
+</table>
 
 (**1 2** \~ **3 4** \~ **5 8** \~ **6 7**)
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-79" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="gold"></td><td class="red"></td></tr>
+  <tr><td class="gold"></td><td class="red"></td></tr>
+</table>
 
 **(диагональный паттерн в аспектоне соответсвует вертикальному в модели А**  
 **а горизонтальный горизонтальному)**
 
 \[**ЧИ БЭ** \~ **БС ЧЭ** \~ **БЛ ЧС** \~ **ЧЛ БИ**\] **→** (**14** \~ **23** \~ **56** \~ **78\)**
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-80" class="color-diagram">
+  <tr><td class="blue">чи</td><td class="green">бс</td><td class="green">чэ</td><td class="gold">бл</td></tr>
+  <tr><td class="red">чл</td><td class="blue">бэ</td><td class="gold">чс</td><td class="red">би</td></tr>
+</table>
 
 (**1 4** \~ **2 3** \~ **5 6** \~ **7 8**)
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-81" class="color-diagram">
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="red"></td><td class="red"></td></tr>
+</table>
 
 Еще один способ описать связь ?/\! с моделью А предложен ШСС и выржается через знаки функций по Ермаку. Согласно этому принципу у квестимов черные аспекты со знаком \+ а белые аспекты со знаком \-
 
@@ -998,9 +1147,10 @@ categories: [formal]
 
 ***Макроаспекты***
 
-| Ne | Si | Fe | Ti |
-| :---- | :---- | :---- | :---- |
-| Te | Fi | Se | Ni |
+<table id="diagram-82" class="color-diagram">
+  <tr><td class="blue">Ne</td><td class="green">Si</td><td class="red">Fe</td><td class="gold">Ti</td></tr>
+  <tr><td class="gold">Te</td><td class="red">Fi</td><td class="green">Se</td><td class="blue">Ni</td></tr>
+</table>
 
 У процессеров последовательность макроаспектов Интуиция-Логика-Сенсорика-Этика по ходу полутактов
 
@@ -1019,11 +1169,12 @@ categories: [formal]
 **в блоках ?/\! у процессеров инфа по полутактам идет от \+ аспектов к \-**   
 **а у результатеров от \- к \+**
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-83" class="color-diagram">
+  <tr><td class="blue"></td><td class="blue"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="gold"></td><td class="red"></td></tr>
+  <tr><td class="gold"></td><td class="red"></td></tr>
+</table>
 
 **в дополнительном блоке наоборот у** 
 
@@ -1032,11 +1183,12 @@ categories: [formal]
 
 (**1 4** \~ **2 3** \~ **5 6** \~ **7 8**)
 
-|  |  |
-| :---- | :---- |
-|  |  |
-|  |  |
-|  |  |
+<table id="diagram-84" class="color-diagram">
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="blue"></td><td class="gold"></td></tr>
+  <tr><td class="green"></td><td class="green"></td></tr>
+  <tr><td class="red"></td><td class="red"></td></tr>
+</table>
 
 # Диаграммы и таблицы
 
@@ -1069,11 +1221,12 @@ categories: [formal]
 
 **таль** – Ментальные / Витальные
 
-| 1 | 2 |
-| :---- | :---- |
-| 4 | 3 |
-| 6 | 5 |
-| 7 | 8 |
+<table id="diagram-86" class="color-diagram">
+  <tr><td>1</td><td>2</td></tr>
+  <tr><td>4</td><td>3</td></tr>
+  <tr><td>6</td><td>5</td></tr>
+  <tr><td>7</td><td>8</td></tr>
+</table>
 
 **Аспектон**
 
@@ -1104,9 +1257,10 @@ categories: [formal]
 
 таль \- тальность (статика/динамика)
 
-| чи | бс | чэ | бл |
-| :---- | :---- | :---- | :---- |
-| чл | бэ | чс | би |
+<table id="diagram-88" class="color-diagram">
+  <tr><td>чи</td><td>бс</td><td>чэ</td><td>бл</td></tr>
+  <tr><td>чл</td><td>бэ</td><td>чс</td><td>би</td></tr>
+</table>
 
 Аспектон Ньюмана (используется для \+/- и ?/\!)
 

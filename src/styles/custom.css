@@ -19,3 +19,130 @@
 @import './responsive.css';
 @import './article-reader.css';
 @import './editorial.css';
+
+/* Aspect and function matrices in the ARP article. */
+article.sl-markdown-content:has(.color-diagram) {
+  --matrix-line: color-mix(in srgb, currentColor 18%, transparent);
+  --matrix-cell: color-mix(in srgb, currentColor 6%, transparent);
+  --matrix-blue: #83b9ff;
+  --matrix-green: #87d6b3;
+  --matrix-red: #ff958a;
+  --matrix-gold: #f6cc79;
+  container-type: inline-size;
+}
+
+article.sl-markdown-content:has(.color-diagram) .sl-heading-wrapper {
+  margin-block: 3.25rem 1rem;
+  text-wrap: balance;
+}
+
+article.sl-markdown-content:has(.color-diagram) .level-h1:first-child {
+  margin-top: 0;
+}
+
+article.sl-markdown-content:has(.color-diagram) .level-h1:first-child h1 {
+  font: italic 500 clamp(1.45rem, 4cqi, 1.95rem)/1.22 "Cormorant Garamond", Georgia, serif;
+  color: var(--reader-muted);
+}
+
+article.sl-markdown-content:has(.color-diagram) p {
+  text-wrap: pretty;
+  line-height: 1.72;
+}
+
+article.sl-markdown-content .arp-map {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  justify-content: center;
+  align-items: center;
+  column-gap: clamp(.5rem, 6cqi, 3.25rem);
+  margin: 2rem 0;
+  padding: 1.75rem 0;
+  border-block: 1px solid var(--matrix-line);
+  scroll-margin-top: 10rem;
+}
+
+article.sl-markdown-content .arp-map > div {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  align-self: stretch;
+  align-items: center;
+  justify-items: center;
+  row-gap: 1rem;
+  margin: 0;
+}
+
+.arp-map .arp-label {
+  font-size: clamp(.78rem, 2.6cqi, 1rem);
+  font-weight: 600;
+  letter-spacing: .015em;
+  line-height: 1.2;
+}
+
+.arp-map .arp-arrow {
+  margin: 2.2rem 0 0;
+  color: var(--reader-muted);
+  font: 400 clamp(1.4rem, 5cqi, 2.3rem)/1 Georgia, serif;
+}
+
+article.sl-markdown-content table.color-diagram {
+  --unit: clamp(2rem, 10.4cqi, 4rem);
+  display: table;
+  width: auto;
+  margin: 1.6rem auto;
+  border: none;
+  border-collapse: separate;
+  border-spacing: clamp(2px, .6cqi, 4px);
+  scroll-margin-top: 12rem;
+}
+
+article.sl-markdown-content .arp-map table.color-diagram {
+  margin: 0;
+}
+
+article.sl-markdown-content table.color-diagram tr {
+  background: transparent;
+}
+
+article.sl-markdown-content table.color-diagram td {
+  width: var(--unit);
+  min-width: var(--unit);
+  height: calc(var(--unit) * .78);
+  padding: .2em;
+  text-align: center;
+  vertical-align: middle;
+  font-size: clamp(.88rem, 3cqi, 1.16rem);
+  line-height: 1.2;
+  font-weight: 550;
+  border: 0;
+  border-radius: 5px;
+  background: var(--fill, var(--matrix-cell));
+  color: var(--ink, inherit);
+}
+
+table.color-diagram td.blue  { --fill: var(--matrix-blue); --ink: #0c2647; }
+table.color-diagram td.green { --fill: var(--matrix-green); --ink: #0c3528; }
+table.color-diagram td.red   { --fill: var(--matrix-red); --ink: #4a1918; }
+table.color-diagram td.gold  { --fill: var(--matrix-gold); --ink: #412907; }
+
+article.sl-markdown-content table.color-diagram:has(td:nth-child(11)) {
+  --unit: min(7.5cqi, 2.9rem);
+}
+
+article.sl-markdown-content table.color-diagram:has(td:nth-child(11)) td {
+  font-size: clamp(.72rem, 2.6cqi, 1rem);
+  padding: 0;
+}
+
+article.sl-markdown-content table.color-diagram:has(td:nth-child(11)) :is(td:nth-child(3n), tr:last-child td) {
+  background: transparent;
+}
+
+@container (max-width: 22rem) {
+  article.sl-markdown-content .arp-map {
+    column-gap: .35rem;
+  }
+  article.sl-markdown-content .arp-map table.color-diagram {
+    --unit: 10cqi;
+  }
+}
