@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs';
 import { buildPermalinkMap, normalizeSlug } from './src/lib/wiki-links.mjs';
 import { withRedirectBase } from './src/lib/redirects.mjs';
 
-const base = '/socionics-wiki';
+const base = '';
 const permalinkMap = buildPermalinkMap();
 
 // Редиректы со старых путей (articles/, новое/) на новые. См. migration-redirects.json
@@ -19,8 +19,8 @@ const migrationRedirects = JSON.parse(
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://sergeshaneri.github.io/socionics-wiki',
-	base,
+	site: 'https://fractalsocionics.ru',
+	base: '/',
 	output: 'static',
 	redirects: withRedirectBase(migrationRedirects, base),
 	markdown: {
