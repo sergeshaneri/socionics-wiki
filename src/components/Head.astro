@@ -26,7 +26,7 @@ const imageUrl = new URL('shaneri.jpg', siteBase).toString();
 // Splash-страницы (index, services, contact) уже покрыты Person schema выше.
 const isSplash = entry?.data?.template === 'splash';
 const isArticle = entry && !isSplash;
-const articleData = isArticle
+const article = isArticle
   ? articleSchema({
       headline: entry.data.title,
       description: entry.data.description ?? undefined,
@@ -35,6 +35,9 @@ const articleData = isArticle
       keywords: Array.isArray(entry.data.categories) ? entry.data.categories : undefined,
     })
   : null;
+const articleData = article && entry.id.startsWith('types/типы-по-чурюмову/')
+  ? { ...article, author: { '@type': 'Person', name: 'Семён Иванович Чурюмов' } }
+  : article;
 ---
 
 {head.map(({ tag: Tag, attrs, content }) => <Tag {...attrs} set:html={content} />)}
