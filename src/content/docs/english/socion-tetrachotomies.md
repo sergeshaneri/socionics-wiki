@@ -4,7 +4,7 @@ description: "The 35 tetrachotomies of the socion, their intertype relationships
 categories: [meta]
 ---
 
-> **Editorial note:** This is a working version. Some type-group headings in sections 7, 13, 26 and 31 differ from their diagrams; sections 2 and 8 also contain inconsistent type abbreviations. The formulas and diagrams have not yet been fully checked against the source.
+> **Editorial note:** This is a working version. The formulas and diagrams have not yet been fully checked against the source.
 
 ## 1. Vertness (extra/intro) Carefree/Farsighted  Intuitive/Sensory (1, a)
 
@@ -47,7 +47,7 @@ Single Irrational IME maps to Dimensions
 
 **\[Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\]→(dimension 3 \| **2 7** \| Cautious Situative Strong)
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\]→ (dimension 2  \| **3 6** \| Bold Situative Weak)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\]→ (dimension 2  \| **3 6** \| Bold Situative Weak)
 
 **\[Si \|** Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→(dimension 1 \| **4 5** \| Cautious Evaluatory Weak)
 
@@ -57,7 +57,7 @@ Single Irrational IME maps to Dimensions
 
 **\[Si \|** Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→(dimension 4 \| **1 8** \| Bold Evaluatory Strong)
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (dimension 3 \| **2 7** \| Cautious Situative Strong)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (dimension 3 \| **2 7** \| Cautious Situative Strong)
 
 **\[Ni \|**  Introverted Beta Detached gamma implicit irrational dynamic\] → (dimension 2  \| **3 6** \| Bold Situative Weak)
 
@@ -65,7 +65,7 @@ Single Irrational IME maps to Dimensions
 
 ### — ESE SLE SEE LSE — status —
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**dimension 4** \| 1 8 \| Bold Evaluatory Strong)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**dimension 4** \| 1 8 \| Bold Evaluatory Strong)
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]  → (**dimension 3** \| 2 7 \| Cautious Situative Strong)
 
@@ -81,7 +81,7 @@ Single Irrational IME maps to Dimensions
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**dimension 2**  \| 3 6 \| Bold Sitative Weak)
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**dimension 1** \| 4 5 \| Cautious Evaluatory Weak)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**dimension 1** \| 4 5 \| Cautious Evaluatory Weak)
 
 ## 2. Vertness Democrat/Aristocrat +/- (2, s)
 
@@ -90,7 +90,7 @@ Single Irrational IME maps to Dimensions
 <table id="diagram-2" class="color-diagram">
   <tr><td class="blue">ILE</td><td class="green">SEI</td><td class="blue">ESE</td><td class="green">LII</td></tr>
   <tr><td class="red">EIE</td><td class="gold">LSI</td><td class="red">SLE</td><td class="gold">IEI</td></tr>
-  <tr><td class="blue">LIE</td><td class="green">ESI</td><td class="blue">SEE</td><td class="green">OR</td></tr>
+  <tr><td class="blue">LIE</td><td class="green">ESI</td><td class="blue">SEE</td><td class="green">ILI</td></tr>
   <tr><td class="red">IEE</td><td class="gold">SLI</td><td class="red">LSE</td><td class="gold">EII</td></tr>
 </table>
 
@@ -499,7 +499,7 @@ Single Irrational Element into Long Vertical Blocking
 
 \[**Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**2 5** \| Cautious Valued Contact)
 
-\[**Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\]  → (**3 8** \| Bold subdued contact)
+\[**Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\]  → (**3 8** \| Bold subdued contact)
 
 \[**Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\]   → (**4 7** \| Cautious subdued inert)
 
@@ -511,11 +511,11 @@ Single Irrational Element into Long Vertical Blocking
 
 \[**Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\]  → (**3 8** \| Bold subdued contact)
 
-\[**Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**4 7** \| Cautious subdued inert)
+\[**Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**4 7** \| Cautious subdued inert)
 
 ### — EIE SLE LIE SEE — expansive —
 
-\[**Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\]→ (**1 6** \| Bold Valued Inert)
+\[**Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\]→ (**1 6** \| Bold Valued Inert)
 
 \[**Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] → (**2 5** \| Cautious Valued Contact)
 
@@ -527,7 +527,7 @@ Single Irrational Element into Long Vertical Blocking
 
 \[**Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\]  → (**1 6** \| Bold Valued Inert)
 
-\[**Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (**2 5** \| Cautious Valued Contact)
+\[**Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (**2 5** \| Cautious Valued Contact)
 
 \[**Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (**3 8** \| Bold subdued contact)
 
@@ -591,7 +591,7 @@ Model A Invariant properties:
 
 \[**Ti Fi \|** Introverted Rational Static\]**→** (**2 4 \|** Cautious Producing Mental)
 
-### — SEI IEE ILI SLI — Receptive-Adaptive —
+### — SEI IEI ILI SLI — Receptive-Adaptive —
 
 \[**Si Ni** \| Introverted Irrational Dynamic\]   → (**1 3** \| Bold Accepting Mental)
 
@@ -629,7 +629,7 @@ Model A Invariant properties:
   <tr><td class="blue">ILE</td><td class="blue">SEI</td><td class="green">ESE</td><td class="green">LII</td></tr>
   <tr><td class="red">EIE</td><td class="red">LSI</td><td class="gold">SLE</td><td class="gold">IEI</td></tr>
   <tr><td class="blue">LIE</td><td class="blue">ESI</td><td class="green">SEE</td><td class="green">ILI</td></tr>
-  <tr><td class="red">EEI</td><td class="red">SLI</td><td class="gold">LSE</td><td class="gold">EII</td></tr>
+  <tr><td class="red">IEE</td><td class="red">SLI</td><td class="gold">LSE</td><td class="gold">EII</td></tr>
 </table>
 
 Intertype Relationships properties:
@@ -1124,11 +1124,11 @@ Single irrational IME is mapped to vertical blocking
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (58 \|** Evaluatory Contact Vital**)**
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (32 \|** Situational Contact Mental **)**
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (32 \|** Situational Contact Mental **)**
 
 **\[Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (67 \|** Situational Inert Vital**)**
 
-### — SEI EII LIE SLI —
+### — SEI EIE LIE SLI —
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (14 \|** Evaluatory Inert Mental)
 
@@ -1136,13 +1136,13 @@ Single irrational IME is mapped to vertical blocking
 
 **\[Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (32 \|** Situational Contact Mental **)**
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (67 \|** Situational Inert Vital**)**
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (67 \|** Situational Inert Vital**)**
 
 ### — ESE IEI ILI LSE —
 
 **\[Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (14 \|** Evaluatory Inert Mental)
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (58 \|** Evaluatory Contact Vital**)**
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (58 \|** Evaluatory Contact Vital**)**
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] **→ (32 \|** Situational Contact Mental **)**
 
@@ -1150,7 +1150,7 @@ Single irrational IME is mapped to vertical blocking
 
 ### — LII SLE SEE EII —
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] **→ (14 \|** Evaluatory Inert Mental)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] **→ (14 \|** Evaluatory Inert Mental)
 
 **\[Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] **→ (58 \|** Evaluatory Contact Vital**)**
 
@@ -1561,7 +1561,7 @@ Single Irrational IME maps to horizontal blocks
 
 **\[Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] → (Id \| **78** \| Strong Subdued Vital)
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (Superego \| **34** \| Weak Subdued Mental)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (Superego \| **34** \| Weak Subdued Mental)
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]  → (Superid \| **56** \| Weak Valued Vital)
 
@@ -1569,7 +1569,7 @@ Single Irrational IME maps to horizontal blocks
 
 \[**Si \|** Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (Ego \| **1 2**  \| strong value mental)
 
-\[**Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (Id \| **7 8** \| Strong Subdued Vital)
+\[**Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (Id \| **7 8** \| Strong Subdued Vital)
 
 \[**Ni \|** Introverted Beta Detached gamma implicit irrational dynamic\] → (Superego \| **3 4** \| Weak Subdued Mental)
 
@@ -1583,11 +1583,11 @@ Single Irrational IME maps to horizontal blocks
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\]→ (Superego \| **34** \| Weak Subdued Mental)
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\] → (Superid \| **56** \| Weak Valued Vital)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\] → (Superid \| **56** \| Weak Valued Vital)
 
 ### — LSI SLE ESI SEE —
 
-**\[Se \|** Extravert Delta Involved Gamma Explicit Irrational Static\]   → (Ego \| **12**  \| strong value mental)
+**\[Se \|** Extravert Beta Involved Gamma Explicit Irrational Static\]   → (Ego \| **12**  \| strong value mental)
 
 **\[Si \|**  Introverted Delta Involved Alpha Explicit Irrational Dynamic\] → (Id \| **78** \| Strong Subdued Vital)
 
@@ -2355,7 +2355,7 @@ Negativist equivalence
 
 \[**Ne Te** \~ **Fe Se** \~ **Si Ti** \~ **Fi Ni**\] →  (**16** \~ **27** \~ **38** \~ **45**)
 
-### — ESE IEI LIE LSI —
+### — ESE IEI LIE SLI —
 
 Dynamic formula
 
@@ -2393,7 +2393,7 @@ Negativist equivalence
 
 ## 27. +/- = ?/!  Nalility (27, s)
 
-4 = 3 x 2 generations
+4 = 4 x 2 generations
 
 Pair  **(34, a)**
 
@@ -2531,9 +2531,9 @@ Irrational Formula
 
 ### — ESE LII EIE LSI —
 
-\[**Te Fi** \| delta gamma rational\] →  (**1 5** \| Evaluatory Valued Accepting)
+\[**Ti Fe** \| beta alpha rational\] →  (**1 5** \| Evaluatory Valued Accepting)
 
-\[**Ti Fe** \| beta alpha rational\] → (**3 7** \| Situational Subdued Accepting)
+\[**Te Fi** \| delta gamma rational\] → (**3 7** \| Situational Subdued Accepting)
 
 Irrational → producing entanglement
 
@@ -2541,9 +2541,9 @@ Irrational → producing entanglement
 
 ### — LIE ESI LSE EII —
 
-\[**Ti Fe** \| beta alpha rational\] →  (**1 5** \| Evaluatory Valued Accepting)
+\[**Te Fi** \| delta gamma rational\] →  (**1 5** \| Evaluatory Valued Accepting)
 
-\[**Te Fi** \| delta gamma rational\] → (**3 7** \| Situational Subdued Accepting)
+\[**Ti Fe** \| beta alpha rational\] → (**3 7** \| Situational Subdued Accepting)
 
 Irrational → producing entanglement
 
@@ -2689,9 +2689,9 @@ decisive formula
 
 \[**Ne Si** \| delta, alpha, irrational\] → (3478 \| subdued)
 
-Result sequence
+Process sequence
 
-\[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** \| Faculty\] → (**17** \> **28** \> **35** \> **46** \| semitact)
+\[**Ne Ni** \> **Te Ti** \> **Se Si** \> **Fe Fi** \| Faculty\] → (**17** \> **28** \> **35** \> **46** \| semitact)
 
 ### —SLE IEI LIE ESI —
 
@@ -2707,9 +2707,9 @@ decisive formula
 
 \[**Ne Si** \| delta, alpha, irrational\] → (3478 \| subdued)
 
-Process sequence
+Result sequence
 
-\[**Ne Ni** \> **Te Ti** \> **Se Si** \> **Fe Fi** \| Faculty\] → (**17** \> **28** \>**35** \>**46** \| semitact)
+\[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** \| Faculty\] → (**17** \> **28** \>**35** \>**46** \| semitact)
 
 ## 31. yielding/obstinate ?/!  tactical/strategic (31,a)
 
@@ -2778,7 +2778,7 @@ declaring equivalence
 
 \[**Ne Ti** \~ **Si Te** \~ **Fe N**i \~ **Fi Se**\]  **→** (**14** \~ **23** \~ **56** \~ **78)**
 
-### — ESE LSE ILI IEE —
+### — ESE LSI ILI IEE —
 
 obstinate formula
 
@@ -2839,7 +2839,7 @@ Model A Invariant properties:
 
 ### — ILE LSI SLE LII —
 
-\[**Ti** \| Introverted Beta Detached Alpha Implicit Rational Static\] → (**1 2** \| Strong Valued Mental)
+\[**Ti** \| Introverted Beta Detached Alpha Explicit Rational Static\] → (**1 2** \| Strong Valued Mental)
 
 **\[Te \|** Extraverted Delta Detached Gamma Explicit Rational Dynamic\] → (**78** \| Strong Subdued Vital)
 
@@ -2853,7 +2853,7 @@ Model A Invariant properties:
 
 **\[Fi \|** Introverted Delta Involved Gamma Implicit Rational Static\] → (**78** \| Strong Subdued Vital)
 
-\[**Ti** \| Introverted Beta Detached Alpha Implicit Rational Static\] → (**56** \| Weak Valued Vital)
+\[**Ti** \| Introverted Beta Detached Alpha Explicit Rational Static\] → (**56** \| Weak Valued Vital)
 
 **\[Te \|** Extraverted Delta Detached Gamma Explicit Rational Dynamic\] → (**34** \| Weak Subdued Mental)
 
@@ -2861,7 +2861,7 @@ Model A Invariant properties:
 
 **\[Te \|** Extraverted Delta Detached Gamma Explicit Rational Dynamic\] → (**1 2** \| Strong Valued Mental)
 
-\[**Ti** \| Introverted Beta Detached Alpha Implicit Rational Static\]  → (**78** \| Strong Subdued Vital)
+\[**Ti** \| Introverted Beta Detached Alpha Explicit Rational Static\]  → (**78** \| Strong Subdued Vital)
 
 **\[Fi \|** Introverted Delta Involved Gamma Implicit Rational Static\] → (**56** \| Weak Valued Vital)
 
@@ -2875,7 +2875,7 @@ Model A Invariant properties:
 
 **\[Te \|** Extraverted Delta Detached Gamma Explicit Rational Dynamic\]→ (**56** \| Weak Valued Vital)
 
-\[**Ti** \| Introverted Beta Detached Alpha Implicit Rational Static\] → (**34** \| Weak Subdued Mental)
+\[**Ti** \| Introverted Beta Detached Alpha Explicit Rational Static\] → (**34** \| Weak Subdued Mental)
 
 ## 33. logic/ethic constructivist/emotivist  Nalility (33, A)
 
