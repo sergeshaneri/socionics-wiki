@@ -288,4 +288,4 @@ categories: [applied]
 
 **Есть методичка и миникурс в записи.**
 
-[image1]: /socionics-wiki/images/extracted/doklad-metodika-tipirovaniya/img-01-vpbq72.png
+[image1]: /images/extracted/doklad-metodika-tipirovaniya/img-01-vpbq72.png

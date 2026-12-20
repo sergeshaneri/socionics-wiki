@@ -56,5 +56,5 @@ categories: [semantic]
 ## Связанные материалы
 
 - [Исходный документ «Model A EGO»](https://docs.google.com/document/d/1Y7u4pULl-izhQYExqowvywKTRTM7t8ie6IirgW4Z6vs/edit?usp=sharing)
-- [Функцион](/socionics-wiki/functions/funkcional/)
-- [Семантическая соционика](/socionics-wiki/categories/semanticheskaya-socionika/)
+- [Функцион](/functions/funkcional/)
+- [Семантическая соционика](/categories/semanticheskaya-socionika/)

@@ -85,28 +85,28 @@ categories: [applied]
 
 домашка для семантической соционики \- дается ситуация и надо ее описать разными аспектами
 
-[image1]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-01-ggjhaj.png
+[image1]: /images/extracted/struktury-dlya-tipirovaniya/img-01-ggjhaj.png
 
-[image2]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-02-i70t2c.png
+[image2]: /images/extracted/struktury-dlya-tipirovaniya/img-02-i70t2c.png
 
-[image3]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-03-l154jx.png
+[image3]: /images/extracted/struktury-dlya-tipirovaniya/img-03-l154jx.png
 
-[image4]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-04-jdhbjs.png
+[image4]: /images/extracted/struktury-dlya-tipirovaniya/img-04-jdhbjs.png
 
-[image5]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-05-tgqq1z.png
+[image5]: /images/extracted/struktury-dlya-tipirovaniya/img-05-tgqq1z.png
 
-[image6]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-06-d5scor.png
+[image6]: /images/extracted/struktury-dlya-tipirovaniya/img-06-d5scor.png
 
-[image7]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-07-vq0sc2.png
+[image7]: /images/extracted/struktury-dlya-tipirovaniya/img-07-vq0sc2.png
 
-[image8]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-08-yukmyu.png
+[image8]: /images/extracted/struktury-dlya-tipirovaniya/img-08-yukmyu.png
 
-[image9]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-09-zaoyzp.png
+[image9]: /images/extracted/struktury-dlya-tipirovaniya/img-09-zaoyzp.png
 
-[image10]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-10-4kd17d.png
+[image10]: /images/extracted/struktury-dlya-tipirovaniya/img-10-4kd17d.png
 
-[image11]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-11-z9w5m6.png
+[image11]: /images/extracted/struktury-dlya-tipirovaniya/img-11-z9w5m6.png
 
-[image12]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-12-xgazgx.png
+[image12]: /images/extracted/struktury-dlya-tipirovaniya/img-12-xgazgx.png
 
-[image13]: /socionics-wiki/images/extracted/struktury-dlya-tipirovaniya/img-13-tpe2q0.png
+[image13]: /images/extracted/struktury-dlya-tipirovaniya/img-13-tpe2q0.png

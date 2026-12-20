@@ -112,4 +112,4 @@ categories: [meta, formal]
 
 ![][image1]
 
-[image1]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya/img-01-6vxdyd.png
+[image1]: /images/extracted/doklad-teoriya-spleteniya/img-01-6vxdyd.png

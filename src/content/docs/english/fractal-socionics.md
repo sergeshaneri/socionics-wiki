@@ -256,6 +256,6 @@ EJ-EP-IJ-IP
 
 cmm: also am not sure that spectrum approach is adequate to socionics
 
-[image1]: /socionics-wiki/images/extracted/fractal-socionics/img-01-z9w5m6.png
+[image1]: /images/extracted/fractal-socionics/img-01-z9w5m6.png
 
-[image2]: /socionics-wiki/images/extracted/fractal-socionics/img-02-ugiyoe.png
+[image2]: /images/extracted/fractal-socionics/img-02-ugiyoe.png

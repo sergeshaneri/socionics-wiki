@@ -2106,8 +2106,8 @@ Result sequence
 
 — IEI LIE —
 
-[image1]: /socionics-wiki/images/extracted/octa-chotomies-8/img-01-idcygc.png
+[image1]: /images/extracted/octa-chotomies-8/img-01-idcygc.png
 
-[image2]: /socionics-wiki/images/extracted/octa-chotomies-8/img-02-pne97p.png
+[image2]: /images/extracted/octa-chotomies-8/img-02-pne97p.png
 
-[image3]: /socionics-wiki/images/extracted/octa-chotomies-8/img-03-jpbq3r.png
+[image3]: /images/extracted/octa-chotomies-8/img-03-jpbq3r.png

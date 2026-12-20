@@ -121,14 +121,14 @@ Each level manifest the same structure with gets more detailed with the amount o
 ![][image6]  
 credit for image: Andrew Joyton and Kimani White
 
-[image1]: /socionics-wiki/images/extracted/formal-socionics-2022/img-01-s4ng3g.png
+[image1]: /images/extracted/formal-socionics-2022/img-01-s4ng3g.png
 
-[image2]: /socionics-wiki/images/extracted/formal-socionics-2022/img-02-bvejpv.png
+[image2]: /images/extracted/formal-socionics-2022/img-02-bvejpv.png
 
-[image3]: /socionics-wiki/images/extracted/formal-socionics-2022/img-03-56bdi7.png
+[image3]: /images/extracted/formal-socionics-2022/img-03-56bdi7.png
 
-[image4]: /socionics-wiki/images/extracted/formal-socionics-2022/img-04-8ua8qs.png
+[image4]: /images/extracted/formal-socionics-2022/img-04-8ua8qs.png
 
-[image5]: /socionics-wiki/images/extracted/formal-socionics-2022/img-05-ccdnl1.png
+[image5]: /images/extracted/formal-socionics-2022/img-05-ccdnl1.png
 
-[image6]: /socionics-wiki/images/extracted/formal-socionics-2022/img-06-o1h90m.png
+[image6]: /images/extracted/formal-socionics-2022/img-06-o1h90m.png

@@ -2442,4 +2442,4 @@ categories: [formal]
 
 ---
 
-[image1]: /socionics-wiki/images/extracted/oktohotomii/img-01-3d9z20.png
+[image1]: /images/extracted/oktohotomii/img-01-3d9z20.png

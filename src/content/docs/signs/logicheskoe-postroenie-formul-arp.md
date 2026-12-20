@@ -67,48 +67,48 @@ Dich\_k \+ dich\_p \= тальI
 [![][image22]](https://www.codecogs.com/eqnedit.php?latex=%5Cleft%20%5B%20%5Cleft%5C%7Bdich_n\(i_a\)%20%3D%20dich_n\(i_b\)%5Cright%5C%7D%20%5Cwedge%20%20%5Cleft%5C%7Bdich_m\(i_a\)%20%3D%20dich_m\(i_b\)%5Cright%5C%7D%20%5Cright%20%5D%20%5Cwedge%20#0)  
 [![][image23]](https://www.codecogs.com/eqnedit.php?latex=%5Cleft%20%5B%20%5Cleft%5C%7B%20dich_k\(i_c\)%20%3D%20dich_k\(i_d\)%5Cright%5C%7D%20%5Cwedge%20%20%5Cleft%5C%7B%20dich_p\(i_c\)%20%3D%20dich_p\(i_c\)%5Cright%5C%7D%20%5Cright%20%5D%20#0)
 
-[image1]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-01-mchzqm.png
+[image1]: /images/extracted/logicheskoe-postroenie-formul-arp/img-01-mchzqm.png
 
-[image2]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-02-s0fggp.png
+[image2]: /images/extracted/logicheskoe-postroenie-formul-arp/img-02-s0fggp.png
 
-[image3]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-03-9e1gju.png
+[image3]: /images/extracted/logicheskoe-postroenie-formul-arp/img-03-9e1gju.png
 
-[image4]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-04-k3wolo.png
+[image4]: /images/extracted/logicheskoe-postroenie-formul-arp/img-04-k3wolo.png
 
-[image5]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-05-hxpfvz.png
+[image5]: /images/extracted/logicheskoe-postroenie-formul-arp/img-05-hxpfvz.png
 
-[image6]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-06-f88yvv.png
+[image6]: /images/extracted/logicheskoe-postroenie-formul-arp/img-06-f88yvv.png
 
-[image7]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-07-849hsj.png
+[image7]: /images/extracted/logicheskoe-postroenie-formul-arp/img-07-849hsj.png
 
-[image8]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-08-x8g6pb.png
+[image8]: /images/extracted/logicheskoe-postroenie-formul-arp/img-08-x8g6pb.png
 
-[image9]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-09-cfd919.png
+[image9]: /images/extracted/logicheskoe-postroenie-formul-arp/img-09-cfd919.png
 
-[image10]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-10-k3wolo.png
+[image10]: /images/extracted/logicheskoe-postroenie-formul-arp/img-10-k3wolo.png
 
-[image11]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-11-hxpfvz.png
+[image11]: /images/extracted/logicheskoe-postroenie-formul-arp/img-11-hxpfvz.png
 
-[image12]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-12-f88yvv.png
+[image12]: /images/extracted/logicheskoe-postroenie-formul-arp/img-12-f88yvv.png
 
-[image13]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-13-849hsj.png
+[image13]: /images/extracted/logicheskoe-postroenie-formul-arp/img-13-849hsj.png
 
-[image14]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-14-b77cw6.png
+[image14]: /images/extracted/logicheskoe-postroenie-formul-arp/img-14-b77cw6.png
 
-[image15]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-15-fe9uui.png
+[image15]: /images/extracted/logicheskoe-postroenie-formul-arp/img-15-fe9uui.png
 
-[image16]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-16-3580nu.png
+[image16]: /images/extracted/logicheskoe-postroenie-formul-arp/img-16-3580nu.png
 
-[image17]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-17-l5v5q6.png
+[image17]: /images/extracted/logicheskoe-postroenie-formul-arp/img-17-l5v5q6.png
 
-[image18]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-18-l5v5q6.png
+[image18]: /images/extracted/logicheskoe-postroenie-formul-arp/img-18-l5v5q6.png
 
-[image19]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-19-bxlo01.png
+[image19]: /images/extracted/logicheskoe-postroenie-formul-arp/img-19-bxlo01.png
 
-[image20]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-20-k3wolo.png
+[image20]: /images/extracted/logicheskoe-postroenie-formul-arp/img-20-k3wolo.png
 
-[image21]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-21-weo3ny.png
+[image21]: /images/extracted/logicheskoe-postroenie-formul-arp/img-21-weo3ny.png
 
-[image22]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-22-9q7o94.png
+[image22]: /images/extracted/logicheskoe-postroenie-formul-arp/img-22-9q7o94.png
 
-[image23]: /socionics-wiki/images/extracted/logicheskoe-postroenie-formul-arp/img-23-3omzio.png
+[image23]: /images/extracted/logicheskoe-postroenie-formul-arp/img-23-3omzio.png

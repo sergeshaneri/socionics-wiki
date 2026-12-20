@@ -1,0 +1,12 @@
+---
+import { getCollection } from 'astro:content';
+import { entryUrl } from '../lib/backlinks';
+const recordings = (await getCollection('docs'))
+  .filter((entry) => entry.id.startsWith('audio/') && entry.id !== 'audio/index' && !entry.data.draft)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, 'ru'));
+---
+
+<p>Аудиолекции, разборы и беседы о соционике.</p>
+<ul>
+  {recordings.map((entry) => <li><a href={entryUrl(entry)}>{entry.data.title}</a></li>)}
+</ul>

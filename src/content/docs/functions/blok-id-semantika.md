@@ -55,5 +55,5 @@ categories: [formal, semantic]
 
 ## Связанные материалы
 
-- [Функцион](/socionics-wiki/functions/funkcional/)
-- [Семантическая соционика](/socionics-wiki/categories/semanticheskaya-socionika/)
+- [Функцион](/functions/funkcional/)
+- [Семантическая соционика](/categories/semanticheskaya-socionika/)

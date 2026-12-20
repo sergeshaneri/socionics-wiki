@@ -56,5 +56,5 @@ categories: [semantic]
 ## Связанные материалы
 
 - [Исходный документ «СУПЕРЭГО»](https://docs.google.com/document/d/1NBiaDaXFfsJMCaz3AuvVAXJpXYoDOSv0UxnRLcl9Qqo/edit?usp=sharing)
-- [Функцион](/socionics-wiki/functions/funkcional/)
-- [Семантическая соционика](/socionics-wiki/categories/semanticheskaya-socionika/)
+- [Функцион](/functions/funkcional/)
+- [Семантическая соционика](/categories/semanticheskaya-socionika/)

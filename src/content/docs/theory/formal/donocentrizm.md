@@ -256,64 +256,64 @@ categories: [formal]
 
 ![][image31]
 
-[image1]: /socionics-wiki/images/extracted/donocentrizm/img-01-n3yokw.png
+[image1]: /images/extracted/donocentrizm/img-01-n3yokw.png
 
-[image2]: /socionics-wiki/images/extracted/donocentrizm/img-02-xgazgx.png
+[image2]: /images/extracted/donocentrizm/img-02-xgazgx.png
 
-[image3]: /socionics-wiki/images/extracted/donocentrizm/img-03-z9w5m6.png
+[image3]: /images/extracted/donocentrizm/img-03-z9w5m6.png
 
-[image4]: /socionics-wiki/images/extracted/donocentrizm/img-04-zaoyzp.png
+[image4]: /images/extracted/donocentrizm/img-04-zaoyzp.png
 
-[image5]: /socionics-wiki/images/extracted/donocentrizm/img-05-j9riro.png
+[image5]: /images/extracted/donocentrizm/img-05-j9riro.png
 
-[image6]: /socionics-wiki/images/extracted/donocentrizm/img-06-292xh7.png
+[image6]: /images/extracted/donocentrizm/img-06-292xh7.png
 
-[image7]: /socionics-wiki/images/extracted/donocentrizm/img-07-ecmnms.png
+[image7]: /images/extracted/donocentrizm/img-07-ecmnms.png
 
-[image8]: /socionics-wiki/images/extracted/donocentrizm/img-08-hq1ifm.png
+[image8]: /images/extracted/donocentrizm/img-08-hq1ifm.png
 
-[image9]: /socionics-wiki/images/extracted/donocentrizm/img-09-tfhvlf.png
+[image9]: /images/extracted/donocentrizm/img-09-tfhvlf.png
 
-[image10]: /socionics-wiki/images/extracted/donocentrizm/img-10-8ua8qs.png
+[image10]: /images/extracted/donocentrizm/img-10-8ua8qs.png
 
-[image11]: /socionics-wiki/images/extracted/donocentrizm/img-11-cmloon.png
+[image11]: /images/extracted/donocentrizm/img-11-cmloon.png
 
-[image12]: /socionics-wiki/images/extracted/donocentrizm/img-12-skjpr6.png
+[image12]: /images/extracted/donocentrizm/img-12-skjpr6.png
 
-[image13]: /socionics-wiki/images/extracted/donocentrizm/img-13-ckps50.png
+[image13]: /images/extracted/donocentrizm/img-13-ckps50.png
 
-[image14]: /socionics-wiki/images/extracted/donocentrizm/img-14-in0ibr.png
+[image14]: /images/extracted/donocentrizm/img-14-in0ibr.png
 
-[image15]: /socionics-wiki/images/extracted/donocentrizm/img-15-8k86tq.png
+[image15]: /images/extracted/donocentrizm/img-15-8k86tq.png
 
-[image16]: /socionics-wiki/images/extracted/donocentrizm/img-16-d8xf26.png
+[image16]: /images/extracted/donocentrizm/img-16-d8xf26.png
 
-[image17]: /socionics-wiki/images/extracted/donocentrizm/img-17-ff3ub4.png
+[image17]: /images/extracted/donocentrizm/img-17-ff3ub4.png
 
-[image18]: /socionics-wiki/images/extracted/donocentrizm/img-18-tgqq1z.png
+[image18]: /images/extracted/donocentrizm/img-18-tgqq1z.png
 
-[image19]: /socionics-wiki/images/extracted/donocentrizm/img-19-d5scor.png
+[image19]: /images/extracted/donocentrizm/img-19-d5scor.png
 
-[image20]: /socionics-wiki/images/extracted/donocentrizm/img-20-vq0sc2.png
+[image20]: /images/extracted/donocentrizm/img-20-vq0sc2.png
 
-[image21]: /socionics-wiki/images/extracted/donocentrizm/img-21-gd2k2t.png
+[image21]: /images/extracted/donocentrizm/img-21-gd2k2t.png
 
-[image22]: /socionics-wiki/images/extracted/donocentrizm/img-22-41nzkb.png
+[image22]: /images/extracted/donocentrizm/img-22-41nzkb.png
 
-[image23]: /socionics-wiki/images/extracted/donocentrizm/img-23-o6ly1y.png
+[image23]: /images/extracted/donocentrizm/img-23-o6ly1y.png
 
-[image24]: /socionics-wiki/images/extracted/donocentrizm/img-24-iwwbz3.png
+[image24]: /images/extracted/donocentrizm/img-24-iwwbz3.png
 
-[image25]: /socionics-wiki/images/extracted/donocentrizm/img-25-fmz2xc.png
+[image25]: /images/extracted/donocentrizm/img-25-fmz2xc.png
 
-[image26]: /socionics-wiki/images/extracted/donocentrizm/img-26-vf2zhm.png
+[image26]: /images/extracted/donocentrizm/img-26-vf2zhm.png
 
-[image27]: /socionics-wiki/images/extracted/donocentrizm/img-27-wg771q.png
+[image27]: /images/extracted/donocentrizm/img-27-wg771q.png
 
-[image28]: /socionics-wiki/images/extracted/donocentrizm/img-28-kt1q3e.png
+[image28]: /images/extracted/donocentrizm/img-28-kt1q3e.png
 
-[image29]: /socionics-wiki/images/extracted/donocentrizm/img-29-fvjbty.png
+[image29]: /images/extracted/donocentrizm/img-29-fvjbty.png
 
-[image30]: /socionics-wiki/images/extracted/donocentrizm/img-30-1m59gk.png
+[image30]: /images/extracted/donocentrizm/img-30-1m59gk.png
 
-[image31]: /socionics-wiki/images/extracted/donocentrizm/img-31-kik54y.png
+[image31]: /images/extracted/donocentrizm/img-31-kik54y.png

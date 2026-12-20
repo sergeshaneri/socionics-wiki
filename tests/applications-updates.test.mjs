@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-const origin = 'http://127.0.0.1:4321/socionics-wiki';
+const origin = 'http://127.0.0.1:4321';
 const release = '/updates/2026-10-01-formalizaciya-i-prilozheniya/';
 const formal = '/theory/formal/otkrytyj-korpus-formalizacii-socioniki/';
 async function page(path) {
@@ -16,14 +16,14 @@ test('archive keeps the October release ahead of the September release', async (
     const feed = feeds.map(([section]) => section)
       .find((section) => section.includes('/updates/2026-09-26-otnosheniya/'));
     assert.ok(feed);
-    assert.ok(feed.includes(`href="/socionics-wiki${release}"`));
+    assert.ok(feed.includes(`href="${release}"`));
     assert.ok(feed.indexOf(release) < feed.indexOf('/updates/2026-09-26-otnosheniya/'));
   }
 });
 test('release links to formalization and applications', async () => {
   const html = await page(release);
   for (const path of [formal, '/applications/']) {
-    assert.ok(html.includes(`/socionics-wiki${path}`));
+    assert.ok(html.includes(`${path}`));
     await page(path);
   }
 });

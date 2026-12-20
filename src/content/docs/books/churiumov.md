@@ -5,7 +5,7 @@ description: Дедуктивная соционика Семена Иванов
 
 ## Семен Иванович Чурюмов
 
-![Семен Иванович Чурюмов](/socionics-wiki/images/churiumov/portrait.jpg)
+![Семен Иванович Чурюмов](/images/churiumov/portrait.jpg)
 
 Соционик-теоретик · Ученик Аушры · Архитектор · Математик · Философ · Психолог · Астролог · Переводчик
 
@@ -51,8 +51,8 @@ description: Дедуктивная соционика Семена Иванов
 
 ### Читать также
 
-- [Введение во Фрактальную Соционику](/socionics-wiki/beginners/vvedenie-vo-fraktalnuyu-socioniku/)
-- [Дедуктивная Соционика ликбез](/socionics-wiki/theory/meta/deduktivnaya-socionika-likbez/)
+- [Введение во Фрактальную Соционику](/beginners/vvedenie-vo-fraktalnuyu-socioniku/)
+- [Дедуктивная Соционика ликбез](/theory/meta/deduktivnaya-socionika-likbez/)
 
 ## Книги
 
@@ -68,9 +68,9 @@ description: Дедуктивная соционика Семена Иванов
 
 ### Читать на этом сайте
 
-- [Улыбка Чеширского Кота](/socionics-wiki/books/ulybka/)
-- [БЛИН — Том 1](/socionics-wiki/books/blin-1/)
-- [БЛИН — Том 2](/socionics-wiki/books/blin-2/)
+- [Улыбка Чеширского Кота](/books/ulybka/)
+- [БЛИН — Том 1](/books/blin-1/)
+- [БЛИН — Том 2](/books/blin-2/)
 
 ## Порядок Социона
 
@@ -130,21 +130,21 @@ description: Дедуктивная соционика Семена Иванов
 
 ## Фотографии
 
-![Семен Иванович Чурюмов — фотография из архива, 1](/socionics-wiki/images/churiumov/photo-01.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 1](/images/churiumov/photo-01.jpg)
 
-![Семен Иванович Чурюмов — фотография из архива, 2](/socionics-wiki/images/churiumov/photo-02.jpeg)
+![Семен Иванович Чурюмов — фотография из архива, 2](/images/churiumov/photo-02.jpeg)
 
-![Семен Иванович Чурюмов — фотография из архива, 3](/socionics-wiki/images/churiumov/photo-03.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 3](/images/churiumov/photo-03.jpg)
 
-![Семен Иванович Чурюмов — фотография из архива, 4](/socionics-wiki/images/churiumov/photo-04.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 4](/images/churiumov/photo-04.jpg)
 
-![Семен Иванович Чурюмов — фотография из архива, 5](/socionics-wiki/images/churiumov/photo-05.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 5](/images/churiumov/photo-05.jpg)
 
-![Семен Иванович Чурюмов — фотография из архива, 6](/socionics-wiki/images/churiumov/photo-06.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 6](/images/churiumov/photo-06.jpg)
 
-![Семен Иванович Чурюмов — фотография из архива, 7](/socionics-wiki/images/churiumov/photo-07.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 7](/images/churiumov/photo-07.jpg)
 
-![Семен Иванович Чурюмов — фотография из архива, 8](/socionics-wiki/images/churiumov/photo-08.jpg)
+![Семен Иванович Чурюмов — фотография из архива, 8](/images/churiumov/photo-08.jpg)
 
 ## Другие статьи о Семене Ивановиче
 

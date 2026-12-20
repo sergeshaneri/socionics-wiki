@@ -363,8 +363,8 @@ Sergey Shaneri, \[Вт 01.03.22 8:54\]
 и между ними существует вертикальная семантическая связь, которая похоже обосновывает твои рассуждения  
 
 
-[image1]: /socionics-wiki/images/extracted/metapriznaki/img-01-ktcyg3.png
+[image1]: /images/extracted/metapriznaki/img-01-ktcyg3.png
 
-[image2]: /socionics-wiki/images/extracted/metapriznaki/img-02-zaoyzp.png
+[image2]: /images/extracted/metapriznaki/img-02-zaoyzp.png
 
-[image3]: /socionics-wiki/images/extracted/metapriznaki/img-03-zaoz0k.png
+[image3]: /images/extracted/metapriznaki/img-03-zaoz0k.png

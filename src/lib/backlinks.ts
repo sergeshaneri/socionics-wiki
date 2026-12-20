@@ -3,7 +3,7 @@
  *
  * Однократно (lazy) обходит коллекцию docs, парсит body на:
  *   - [[wiki-link]] / [[wiki-link|alias]]
- *   - [text](/socionics-wiki/path/) — абсолютные внутренние ссылки
+ *   - [text](/path/) — абсолютные внутренние ссылки
  *
  * Строит backlinks: targetId → entries, которые на него ссылаются.
  *
@@ -60,9 +60,9 @@ async function build(): Promise<Cache> {
 			if (target) addBacklink(target.id, source);
 		}
 
-		// [text](/socionics-wiki/path/)
-		for (const m of body.matchAll(/\]\((\/socionics-wiki\/[^)\s#]+?)\/?(?:#[^)\s]*)?\)/g)) {
-			const path = m[1].replace(/^\/socionics-wiki\//, '').replace(/\/$/, '');
+		// [text](/path/)
+		for (const m of body.matchAll(/\]\((\/(?!\/)[^)\s#]+?)\/?(?:#[^)\s]*)?\)/g)) {
+			const path = m[1].replace(/^\/(?:socionics-wiki\/)?/, '').replace(/\/$/, '');
 			if (!path) continue;
 			// id в коллекции = "types/maksimus" или "theory/formal/donocentrizm"
 			const target = byId.get(path) ?? findIdByPath(byId, path);

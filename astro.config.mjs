@@ -9,8 +9,8 @@ import { readFileSync } from 'node:fs';
 import { buildPermalinkMap, normalizeSlug } from './src/lib/wiki-links.mjs';
 import { withRedirectBase } from './src/lib/redirects.mjs';
 
-const base = '';
-const permalinkMap = buildPermalinkMap();
+const base = '/';
+const permalinkMap = buildPermalinkMap(base);
 
 // Редиректы со старых путей (articles/, новое/) на новые. См. migration-redirects.json
 const migrationRedirects = JSON.parse(
@@ -20,9 +20,9 @@ const migrationRedirects = JSON.parse(
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://fractalsocionics.ru',
-	base: '/',
+	base,
 	output: 'static',
-	redirects: withRedirectBase(migrationRedirects, base),
+	redirects: withRedirectBase(migrationRedirects, base.replace(/\/$/, '')),
 	markdown: {
 		remarkPlugins: [
 			remarkMath,
@@ -35,7 +35,7 @@ export default defineConfig({
 					permalinks: [...permalinkMap.keys()],
 					pageResolver: (name) => [normalizeSlug(name)],
 					hrefTemplate: (permalink) =>
-						permalinkMap.get(permalink) ?? `/socionics-wiki/${permalink}/`,
+						permalinkMap.get(permalink) ?? `${base}${permalink}/`,
 				},
 			],
 		],

@@ -30,4 +30,4 @@ categories: [meta, formal]
 
 ---
 
-Подробнее: [Доклад: Теория сплетения](./doklad-teoriya-spleteniya) · [Схемы к докладу](./doklad-teoriya-spleteniya-shemy)
+Подробнее: [Доклад: Теория сплетения](/theory/formal/doklad-teoriya-spleteniya/) · [Схемы к докладу](/theory/formal/doklad-teoriya-spleteniya-shemy/)

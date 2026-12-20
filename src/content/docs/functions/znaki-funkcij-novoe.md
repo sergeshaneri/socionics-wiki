@@ -68,14 +68,14 @@ PS. когда я увидил знаки по Ермаку, и то как в �
 а вообще я на практике знаки не использую  
 
 
-[image1]: /socionics-wiki/images/extracted/znaki-funkcij-novoe/img-01-dspjya.png
+[image1]: /images/extracted/znaki-funkcij-novoe/img-01-dspjya.png
 
-[image2]: /socionics-wiki/images/extracted/znaki-funkcij-novoe/img-02-pvdzat.png
+[image2]: /images/extracted/znaki-funkcij-novoe/img-02-pvdzat.png
 
-[image3]: /socionics-wiki/images/extracted/znaki-funkcij-novoe/img-03-o6sopj.png
+[image3]: /images/extracted/znaki-funkcij-novoe/img-03-o6sopj.png
 
-[image4]: /socionics-wiki/images/extracted/znaki-funkcij-novoe/img-04-t6zj2c.png
+[image4]: /images/extracted/znaki-funkcij-novoe/img-04-t6zj2c.png
 
-[image5]: /socionics-wiki/images/extracted/znaki-funkcij-novoe/img-05-chsnrt.png
+[image5]: /images/extracted/znaki-funkcij-novoe/img-05-chsnrt.png
 
-[image6]: /socionics-wiki/images/extracted/znaki-funkcij-novoe/img-06-yx12gn.png
+[image6]: /images/extracted/znaki-funkcij-novoe/img-06-yx12gn.png

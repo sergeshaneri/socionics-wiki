@@ -615,10 +615,10 @@ Dynamic
 
  
 
-[image1]: /socionics-wiki/images/extracted/dichotomies-formulas/img-01-i0kktl.png
+[image1]: /images/extracted/dichotomies-formulas/img-01-i0kktl.png
 
-[image2]: /socionics-wiki/images/extracted/dichotomies-formulas/img-02-8c3cwt.png
+[image2]: /images/extracted/dichotomies-formulas/img-02-8c3cwt.png
 
-[image3]: /socionics-wiki/images/extracted/dichotomies-formulas/img-03-6pf3az.png
+[image3]: /images/extracted/dichotomies-formulas/img-03-6pf3az.png
 
-[image4]: /socionics-wiki/images/extracted/dichotomies-formulas/img-04-d5scor.png
+[image4]: /images/extracted/dichotomies-formulas/img-04-d5scor.png

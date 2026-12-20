@@ -20,9 +20,9 @@ here you can see that the 4 in the top left corner and 4 in bottom right corner 
 # **left/right ITR cosets** 
 these are cosets built up in different dichotomy systems, credit to Lao (изменено)
 
-![Right Coset Hg](/socionics-wiki/images/obsidian/20231223222745.png)
+![Right Coset Hg](/images/obsidian/20231223222745.png)
 
-![Left Coset gH](/socionics-wiki/images/obsidian/20231223222750.png)
+![Left Coset gH](/images/obsidian/20231223222750.png)
 
 # **left/right formula direction** 
 here we can see that in one case its 4 functions and 2 elements in the formula for Reinins and 4 IMEs and 2 functions for Minaevs, I hypothesize that it can be done by just changing the direction of the mapping which leads to the other hypothesis (изменено)

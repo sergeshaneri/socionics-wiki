@@ -3,7 +3,7 @@
  * Используется компонентом JsonLd.astro и встраивается на лендинги/wiki.
  */
 
-const SITE_URL = 'https://sergeshaneri.github.io/socionics-wiki/';
+const SITE_URL = 'https://fractalsocionics.ru/';
 
 export const personSchema = {
   '@context': 'https://schema.org',

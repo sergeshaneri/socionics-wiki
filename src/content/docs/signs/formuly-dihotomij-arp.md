@@ -1293,18 +1293,18 @@ categories: [formal]
 
 ![][image8]
 
-[image1]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-01-d5scor.png
+[image1]: /images/extracted/formuly-dihotomij-arp/img-01-d5scor.png
 
-[image2]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-02-wrvj0h.png
+[image2]: /images/extracted/formuly-dihotomij-arp/img-02-wrvj0h.png
 
-[image3]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-03-v1bsko.png
+[image3]: /images/extracted/formuly-dihotomij-arp/img-03-v1bsko.png
 
-[image4]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-04-emx8qs.png
+[image4]: /images/extracted/formuly-dihotomij-arp/img-04-emx8qs.png
 
-[image5]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-05-qw9ocz.png
+[image5]: /images/extracted/formuly-dihotomij-arp/img-05-qw9ocz.png
 
-[image6]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-06-h6opoo.png
+[image6]: /images/extracted/formuly-dihotomij-arp/img-06-h6opoo.png
 
-[image7]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-07-zaoyzp.png
+[image7]: /images/extracted/formuly-dihotomij-arp/img-07-zaoyzp.png
 
-[image8]: /socionics-wiki/images/extracted/formuly-dihotomij-arp/img-08-l6vhke.png
+[image8]: /images/extracted/formuly-dihotomij-arp/img-08-l6vhke.png

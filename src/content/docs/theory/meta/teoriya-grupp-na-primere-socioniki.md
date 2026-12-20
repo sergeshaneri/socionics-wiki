@@ -265,14 +265,14 @@ https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D0%B2%D0%B8%D0%B2%D0%B0%D0%BB%D0%B5%D
 белое \- 0  
 
 
-[image1]: /socionics-wiki/images/extracted/teoriya-grupp-na-primere-socioniki/img-01-prk0iq.png
+[image1]: /images/extracted/teoriya-grupp-na-primere-socioniki/img-01-prk0iq.png
 
-[image2]: /socionics-wiki/images/extracted/teoriya-grupp-na-primere-socioniki/img-02-wi6zbj.png
+[image2]: /images/extracted/teoriya-grupp-na-primere-socioniki/img-02-wi6zbj.png
 
-[image3]: /socionics-wiki/images/extracted/teoriya-grupp-na-primere-socioniki/img-03-ale8f1.png
+[image3]: /images/extracted/teoriya-grupp-na-primere-socioniki/img-03-ale8f1.png
 
-[image4]: /socionics-wiki/images/extracted/teoriya-grupp-na-primere-socioniki/img-04-jngpdn.png
+[image4]: /images/extracted/teoriya-grupp-na-primere-socioniki/img-04-jngpdn.png
 
-[image5]: /socionics-wiki/images/extracted/teoriya-grupp-na-primere-socioniki/img-05-y1lrru.png
+[image5]: /images/extracted/teoriya-grupp-na-primere-socioniki/img-05-y1lrru.png
 
-[image6]: /socionics-wiki/images/extracted/teoriya-grupp-na-primere-socioniki/img-06-zariyo.png
+[image6]: /images/extracted/teoriya-grupp-na-primere-socioniki/img-06-zariyo.png

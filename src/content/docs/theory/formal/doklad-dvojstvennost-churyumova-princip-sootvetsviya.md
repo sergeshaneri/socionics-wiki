@@ -92,6 +92,6 @@ categories: [formal]
 С точки зрения сложных систем мы выбираем себе партнеров с такими характеристиками которые нужны нашему подсознания для выполнения развить по регуляции жизни  
 Каждым ИТО соответветвует 1 функция в расширенной модели типа Чурюмова. Пребывая в отношениях мы прокачиваем функции этой модели и становимся более полноценными личностями. Подробнее у Семена Ивановича эта тема в 4 главе Улыбки со страницы 28
 
-[image1]: /socionics-wiki/images/extracted/doklad-dvojstvennost-churyumova-princip-sootvetsviya/img-01-c52x3n.png
+[image1]: /images/extracted/doklad-dvojstvennost-churyumova-princip-sootvetsviya/img-01-c52x3n.png
 
-[image2]: /socionics-wiki/images/extracted/doklad-dvojstvennost-churyumova-princip-sootvetsviya/img-02-kt1q3e.png
+[image2]: /images/extracted/doklad-dvojstvennost-churyumova-princip-sootvetsviya/img-02-kt1q3e.png

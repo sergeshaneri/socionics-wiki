@@ -30,11 +30,11 @@ function extractTitle(filepath) {
 	}
 }
 
-function walk(dir, parentSlugs, map) {
+function walk(dir, parentSlugs, map, basePath) {
 	for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
 		const full = path.join(dir, entry.name);
 		if (entry.isDirectory()) {
-			walk(full, [...parentSlugs, normalizeSlug(entry.name)], map);
+			walk(full, [...parentSlugs, normalizeSlug(entry.name)], map, basePath);
 			continue;
 		}
 		if (!/\.(md|mdx)$/i.test(entry.name)) continue;
@@ -44,7 +44,7 @@ function walk(dir, parentSlugs, map) {
 		const segments = [...parentSlugs, slug].filter(Boolean);
 		// index.md / index.mdx represent a folder's own page — drop the final segment
 		const urlSegments = base.toLowerCase() === 'index' ? parentSlugs : segments;
-		const url = `/socionics-wiki/${urlSegments.join('/')}${urlSegments.length ? '/' : ''}`;
+		const url = `${basePath}${urlSegments.join('/')}${urlSegments.length ? '/' : ''}`;
 
 		// Primary key: the filename slug (matches how users write [[Title]] when title == filename)
 		map.set(slug, url);
@@ -66,8 +66,9 @@ function walk(dir, parentSlugs, map) {
  * Slug keys use the same normalization as our pageResolver, so a
  * `[[Multi Word Title]]` or `[[multi-word-title]]` both resolve.
  */
-export function buildPermalinkMap() {
+export function buildPermalinkMap(base = '/') {
+	const basePath = base.replace(/\/?$/, '/');
 	const map = new Map();
-	if (fs.existsSync(DOCS_DIR)) walk(DOCS_DIR, [], map);
+	if (fs.existsSync(DOCS_DIR)) walk(DOCS_DIR, [], map, basePath);
 	return map;
 }

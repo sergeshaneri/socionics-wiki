@@ -90,28 +90,28 @@ categories: [meta, formal]
 
 ![][image13]
 
-[image1]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-01-6gcgad.png
+[image1]: /images/extracted/polnaya-formalizaciya-socioniki/img-01-6gcgad.png
 
-[image2]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-02-cijbur.png
+[image2]: /images/extracted/polnaya-formalizaciya-socioniki/img-02-cijbur.png
 
-[image3]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-03-1kiyxi.png
+[image3]: /images/extracted/polnaya-formalizaciya-socioniki/img-03-1kiyxi.png
 
-[image4]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-04-2z8tgg.png
+[image4]: /images/extracted/polnaya-formalizaciya-socioniki/img-04-2z8tgg.png
 
-[image5]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-05-5vobxi.png
+[image5]: /images/extracted/polnaya-formalizaciya-socioniki/img-05-5vobxi.png
 
-[image6]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-06-yattz6.png
+[image6]: /images/extracted/polnaya-formalizaciya-socioniki/img-06-yattz6.png
 
-[image7]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-07-5vp58d.png
+[image7]: /images/extracted/polnaya-formalizaciya-socioniki/img-07-5vp58d.png
 
-[image8]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-08-fpu151.png
+[image8]: /images/extracted/polnaya-formalizaciya-socioniki/img-08-fpu151.png
 
-[image9]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-09-cxmww6.png
+[image9]: /images/extracted/polnaya-formalizaciya-socioniki/img-09-cxmww6.png
 
-[image10]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-10-itez6g.png
+[image10]: /images/extracted/polnaya-formalizaciya-socioniki/img-10-itez6g.png
 
-[image11]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-11-lgkeoy.png
+[image11]: /images/extracted/polnaya-formalizaciya-socioniki/img-11-lgkeoy.png
 
-[image12]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-12-tzsop8.png
+[image12]: /images/extracted/polnaya-formalizaciya-socioniki/img-12-tzsop8.png
 
-[image13]: /socionics-wiki/images/extracted/polnaya-formalizaciya-socioniki/img-13-4188zt.png
+[image13]: /images/extracted/polnaya-formalizaciya-socioniki/img-13-4188zt.png

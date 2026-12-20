@@ -4,7 +4,7 @@ description: "Иллюстрации к докладу ЮМП"
 categories: [formal]
 ---
 
-📹 [Видео доклада: Признаки Юнга-Минаева](../../video/признаки-юнга-минаева)
+📹 [Видео доклада: Признаки Юнга-Минаева](/video/признаки-юнга-минаева/)
 
 So i've found 5 points where it manifest:
 
@@ -23,14 +23,14 @@ So i've found 5 points where it manifest:
 
 ![][image6]
 
-[image1]: /socionics-wiki/images/extracted/doklad-yump/img-01-3lv3ka.png
+[image1]: /images/extracted/doklad-yump/img-01-3lv3ka.png
 
-[image2]: /socionics-wiki/images/extracted/doklad-yump/img-02-31iwcu.png
+[image2]: /images/extracted/doklad-yump/img-02-31iwcu.png
 
-[image3]: /socionics-wiki/images/extracted/doklad-yump/img-03-ma7ftw.png
+[image3]: /images/extracted/doklad-yump/img-03-ma7ftw.png
 
-[image4]: /socionics-wiki/images/extracted/doklad-yump/img-04-93uxxc.png
+[image4]: /images/extracted/doklad-yump/img-04-93uxxc.png
 
-[image5]: /socionics-wiki/images/extracted/doklad-yump/img-05-ig4alw.png
+[image5]: /images/extracted/doklad-yump/img-05-ig4alw.png
 
-[image6]: /socionics-wiki/images/extracted/doklad-yump/img-06-q6w7xx.png
+[image6]: /images/extracted/doklad-yump/img-06-q6w7xx.png

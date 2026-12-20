@@ -766,26 +766,26 @@ categories: [formal]
 
 Таким образом, Теория Поколений объясняет открытия Чурюмова и связь признаков Рейнина с моделью А.
 
-[image1]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-01-6m3hs3.png
+[image1]: /images/extracted/teoriya-pokolenij-novoe/img-01-6m3hs3.png
 
-[image2]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-02-730sx1.png
+[image2]: /images/extracted/teoriya-pokolenij-novoe/img-02-730sx1.png
 
-[image3]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-03-45smjc.png
+[image3]: /images/extracted/teoriya-pokolenij-novoe/img-03-45smjc.png
 
-[image4]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-04-lt11nz.png
+[image4]: /images/extracted/teoriya-pokolenij-novoe/img-04-lt11nz.png
 
-[image5]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-05-lt11nz.png
+[image5]: /images/extracted/teoriya-pokolenij-novoe/img-05-lt11nz.png
 
-[image6]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-06-lt11nz.png
+[image6]: /images/extracted/teoriya-pokolenij-novoe/img-06-lt11nz.png
 
-[image7]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-07-s9fnxh.png
+[image7]: /images/extracted/teoriya-pokolenij-novoe/img-07-s9fnxh.png
 
-[image8]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-08-9v1u34.png
+[image8]: /images/extracted/teoriya-pokolenij-novoe/img-08-9v1u34.png
 
-[image9]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-09-8w2tld.png
+[image9]: /images/extracted/teoriya-pokolenij-novoe/img-09-8w2tld.png
 
-[image10]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-10-6fsepr.png
+[image10]: /images/extracted/teoriya-pokolenij-novoe/img-10-6fsepr.png
 
-[image11]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-11-9h3pps.png
+[image11]: /images/extracted/teoriya-pokolenij-novoe/img-11-9h3pps.png
 
-[image12]: /socionics-wiki/images/extracted/teoriya-pokolenij-novoe/img-12-730sx1.png
+[image12]: /images/extracted/teoriya-pokolenij-novoe/img-12-730sx1.png

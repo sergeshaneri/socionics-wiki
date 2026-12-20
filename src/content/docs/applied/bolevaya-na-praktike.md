@@ -4,7 +4,7 @@ description: Болевая на практике
 categories: [applied]
 ---
 
-> По этой теме есть отдельный доклад — [«Глубинное понимание болевой»](/socionics-wiki/functions/doklad-bolevaya/).
+> По этой теме есть отдельный доклад — [«Глубинное понимание болевой»](/functions/doklad-bolevaya/).
 
 ## План исследования
 

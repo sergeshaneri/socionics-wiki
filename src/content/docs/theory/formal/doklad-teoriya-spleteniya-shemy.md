@@ -25,32 +25,32 @@ categories: [meta, formal]
 
 ![][image15]
 
-[image1]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-01-6vxdyd.png
+[image1]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-01-6vxdyd.png
 
-[image2]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-02-19t4fx.png
+[image2]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-02-19t4fx.png
 
-[image3]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-03-szo8op.png
+[image3]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-03-szo8op.png
 
-[image4]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-04-4fg1wh.png
+[image4]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-04-4fg1wh.png
 
-[image5]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-05-uwwp8r.png
+[image5]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-05-uwwp8r.png
 
-[image6]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-06-t1i8f2.png
+[image6]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-06-t1i8f2.png
 
-[image7]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-07-ll0eq7.png
+[image7]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-07-ll0eq7.png
 
-[image8]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-08-ysxggh.png
+[image8]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-08-ysxggh.png
 
-[image9]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-09-j952br.png
+[image9]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-09-j952br.png
 
-[image10]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-10-fggfxl.png
+[image10]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-10-fggfxl.png
 
-[image11]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-11-4zpzzu.png
+[image11]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-11-4zpzzu.png
 
-[image12]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-12-4leb8c.png
+[image12]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-12-4leb8c.png
 
-[image13]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-13-cbrzih.png
+[image13]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-13-cbrzih.png
 
-[image14]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-14-pk454p.png
+[image14]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-14-pk454p.png
 
-[image15]: /socionics-wiki/images/extracted/doklad-teoriya-spleteniya-shemy/img-15-yfceby.png
+[image15]: /images/extracted/doklad-teoriya-spleteniya-shemy/img-15-yfceby.png

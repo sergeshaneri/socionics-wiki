@@ -18,7 +18,7 @@ test('introverted temperament descriptions agree with the correspondence table',
 
 test('ILI has a plus sign in the diagram and is a positivist in the table', async () => {
   assert.match(article, /\|\s*ИЛИ\s*\|\s*Позитивист\s*\|/);
-  const imageReference = article.match(/^\[image1\]: \/socionics-wiki\/(.+)$/m)?.[1].trim();
+  const imageReference = article.match(/^\[image1\]: \/(.+)$/m)?.[1].trim();
   assert.ok(imageReference, 'the article references its correspondence diagram');
   const image = fileURLToPath(new URL(`../public/${imageReference}`, import.meta.url));
   const { data, info } = await sharp(image).raw().toBuffer({ resolveWithObject: true });

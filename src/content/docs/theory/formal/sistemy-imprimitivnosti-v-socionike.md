@@ -135,10 +135,10 @@ gB=B (g фиксирует B) или gB ∩ *B* \= ∅ (g сдвигает ве�
 
     
 
-[image1]: /socionics-wiki/images/extracted/sistemy-imprimitivnosti-v-socionike/img-01-c52x3n.png
+[image1]: /images/extracted/sistemy-imprimitivnosti-v-socionike/img-01-c52x3n.png
 
-[image2]: /socionics-wiki/images/extracted/sistemy-imprimitivnosti-v-socionike/img-02-73yaw9.png
+[image2]: /images/extracted/sistemy-imprimitivnosti-v-socionike/img-02-73yaw9.png
 
-[image3]: /socionics-wiki/images/extracted/sistemy-imprimitivnosti-v-socionike/img-03-73yaw9.png
+[image3]: /images/extracted/sistemy-imprimitivnosti-v-socionike/img-03-73yaw9.png
 
-[image4]: /socionics-wiki/images/extracted/sistemy-imprimitivnosti-v-socionike/img-04-73yaw9.png
+[image4]: /images/extracted/sistemy-imprimitivnosti-v-socionike/img-04-73yaw9.png

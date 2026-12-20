@@ -729,24 +729,24 @@ Generation Theory performs three key functions:
 
 Thus, Generation Theory explains the discoveries of Churyumov and the connection between the Reinin signs and Model A.
 
-[image1]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-01-6m3hs3.png
+[image1]: /images/extracted/generations-therory-gemini-translation/img-01-6m3hs3.png
 
-[image2]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-02-730sx1.png
+[image2]: /images/extracted/generations-therory-gemini-translation/img-02-730sx1.png
 
-[image3]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-03-45smjc.png
+[image3]: /images/extracted/generations-therory-gemini-translation/img-03-45smjc.png
 
-[image4]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-04-lt11nz.png
+[image4]: /images/extracted/generations-therory-gemini-translation/img-04-lt11nz.png
 
-[image5]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-05-lt11nz.png
+[image5]: /images/extracted/generations-therory-gemini-translation/img-05-lt11nz.png
 
-[image6]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-06-s9fnxh.png
+[image6]: /images/extracted/generations-therory-gemini-translation/img-06-s9fnxh.png
 
-[image7]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-07-9v1u34.png
+[image7]: /images/extracted/generations-therory-gemini-translation/img-07-9v1u34.png
 
-[image8]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-08-8w2tld.png
+[image8]: /images/extracted/generations-therory-gemini-translation/img-08-8w2tld.png
 
-[image9]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-09-6fsepr.png
+[image9]: /images/extracted/generations-therory-gemini-translation/img-09-6fsepr.png
 
-[image10]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-10-9h3pps.png
+[image10]: /images/extracted/generations-therory-gemini-translation/img-10-9h3pps.png
 
-[image11]: /socionics-wiki/images/extracted/generations-therory-gemini-translation/img-11-730sx1.png
+[image11]: /images/extracted/generations-therory-gemini-translation/img-11-730sx1.png

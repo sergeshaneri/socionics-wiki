@@ -71,7 +71,7 @@ function fileToUrl(filepath) {
 	const base = parts.pop().replace(/\.(md|mdx)$/i, '');
 	const segs = [...parts.map(normalizeSlug), normalizeSlug(base)].filter(Boolean);
 	const urlSegs = base.toLowerCase() === 'index' ? segs.slice(0, -1) : segs;
-	return `/socionics-wiki/${urlSegs.join('/')}${urlSegs.length ? '/' : ''}`;
+	return `/${urlSegs.join('/')}${urlSegs.length ? '/' : ''}`;
 }
 
 // ---------- анализаторы ----------
@@ -298,8 +298,8 @@ function extractInternalLinks(body) {
 		const target = m[1].split('|')[0].trim();
 		links.push({ raw: m[0], kind: 'wiki', target });
 	}
-	// [text](/socionics-wiki/path/)
-	for (const m of body.matchAll(/\]\((\/socionics-wiki\/[^)\s#]*)(?:#[^)\s]*)?\)/g)) {
+	// [text](/path/)
+	for (const m of body.matchAll(/\]\((\/(?!\/)[^)\s#]*)(?:#[^)\s]*)?\)/g)) {
 		links.push({ raw: m[0], kind: 'abs', target: m[1] });
 	}
 	return links;
@@ -367,7 +367,8 @@ for (const page of pages) {
 			}
 		} else {
 			// abs: нормализуем (trailing /)
-			const norm = link.target.endsWith('/') ? link.target : link.target + '/';
+			const target = link.target.replace(/^\/socionics-wiki\//, '/');
+			const norm = target.endsWith('/') ? target : target + '/';
 			if (!allUrls.has(norm)) broken.push(link);
 			else {
 				if (!incomingMap.has(norm)) incomingMap.set(norm, new Set());

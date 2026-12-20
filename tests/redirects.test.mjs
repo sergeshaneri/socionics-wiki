@@ -19,7 +19,7 @@ test('English catalog aliases redirect to the existing article routes', () => {
     ['/english/ili-2-1-machine-translate', '/english/ili-21-machine-translate/'],
     ['/english/minaev-dichotomies-left-right', '/english/minaev-dichotomies---left-right/'],
   ]) {
-    assert.ok(catalog.includes(`/socionics-wiki${source}/`), `missing catalog link: ${source}`);
+    assert.ok(catalog.includes(`${source}/`), `missing catalog link: ${source}`);
     assert.equal(redirects[source], target, `missing redirect: ${source}`);
   }
 });
@@ -35,13 +35,12 @@ test('migration redirect destinations include the deployment base exactly once',
   assert.equal(result['/articles/аксиома-тождества'], '/socionics-wiki/theory/meta/aksioma-tozhdestva');
 });
 
-test('built migration pages use base-prefixed refresh and canonical destinations', () => {
+test('built migration pages use root refresh and canonical destinations', () => {
   for (const [source, destination] of Object.entries(redirects)) {
-    const target = destination.startsWith('/socionics-wiki/')
-      ? destination : `/socionics-wiki${destination}`;
+    const target = destination;
     const html = readFileSync(new URL(`../dist${source}/index.html`, import.meta.url), 'utf8');
     assert.ok(html.includes(`content="0;url=${target}"`), `wrong refresh destination: ${source}`);
-    assert.ok(html.includes(`href="https://sergeshaneri.github.io${target}"`), `wrong canonical: ${source}`);
+    assert.ok(html.includes(`href="https://fractalsocionics.ru${target}"`), `wrong canonical: ${source}`);
   }
 });
 

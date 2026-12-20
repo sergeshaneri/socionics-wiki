@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
-const base = '/socionics-wiki';
+const base = '';
 const relatedHeading = '\n\n## Связанные материалы\n';
 // SHA-256 of the full source Markdown after CRLF -> LF normalization.
 // Sources: Proj/semant/semant/функции; preserve author terminology and typos.
