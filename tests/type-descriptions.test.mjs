@@ -92,3 +92,27 @@ for (const { code, slug } of entries) {
     }
   });
 }
+
+test('primary type descriptions have permanent Latin URLs with exact legacy redirects', () => {
+  const redirects = JSON.parse(readFileSync(new URL('../migration-redirects.json', import.meta.url), 'utf8'));
+  const historical = [
+    ['ile', 'илэ-семантика-2016'], ['sei', 'сэи-семантика-2016'],
+    ['ese', 'эсэ-семантика-2016'], ['lii', 'лии-v15-2026'],
+    ['eie', 'эиэ-v16-2026'], ['lsi', 'лси-семантика-2016'],
+    ['sle', 'слэ-семантика-2016'], ['iei', 'иэи-семантика-2016'],
+    ['lie', 'лиэ-семантика-2016'], ['esi', 'эси-семантика-2016'],
+    ['see', 'сээ-семантика-2016'], ['ili', 'или-семантика-2016'],
+    ['iee', 'иээ-семантика-2016'], ['sli', 'сли-семантика-2016'],
+    ['lse', 'лсэ-семантика-2016'], ['eii', 'эии-v15-2026'],
+  ];
+  assert.deepEqual(entries.map(({ slug }) => slug), historical.map(([code]) => `types/${code}`));
+  for (const [code, old] of historical) {
+    const target = `/types/${code}/`;
+    assert.equal(redirects[`/types/${old}`], target);
+    assert.ok(!Object.hasOwn(redirects, target.slice(0, -1)));
+    const legacyHtml = readFileSync(new URL(`../dist/types/${old}/index.html`, import.meta.url), 'utf8');
+    assert.ok(legacyHtml.includes(`content="0;url=${target}"`) || legacyHtml.includes(`url=${target}`));
+    const articleHtml = readFileSync(new URL(`../dist/types/${code}/index.html`, import.meta.url), 'utf8');
+    assert.ok(articleHtml.includes(`rel="canonical" href="https://fractalsocionics.ru${target}"`));
+  }
+});

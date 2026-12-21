@@ -212,5 +212,22 @@
   "/applied/kvantovoe-tipirovanie": "/theory/meta/kvantovoe-tipirovanie",
   "/applied/kvantovoe-tipirovanie-novoe": "/theory/meta/kvantovoe-tipirovanie-novoe",
   "/applied/kvantovoe-tipirovanie-gemini": "/theory/meta/kvantovoe-tipirovanie-gemini",
-  "/information-elements/rodstvennye-ito-semantika": "/relations/rodstvennye-ito-semantika"
+  "/information-elements/rodstvennye-ito-semantika": "/relations/rodstvennye-ito-semantika",
+
+  "/types/илэ-семантика-2016": "/types/ile/",
+  "/types/сэи-семантика-2016": "/types/sei/",
+  "/types/эсэ-семантика-2016": "/types/ese/",
+  "/types/лии-v15-2026": "/types/lii/",
+  "/types/эиэ-v16-2026": "/types/eie/",
+  "/types/лси-семантика-2016": "/types/lsi/",
+  "/types/слэ-семантика-2016": "/types/sle/",
+  "/types/иэи-семантика-2016": "/types/iei/",
+  "/types/лиэ-семантика-2016": "/types/lie/",
+  "/types/эси-семантика-2016": "/types/esi/",
+  "/types/сээ-семантика-2016": "/types/see/",
+  "/types/или-семантика-2016": "/types/ili/",
+  "/types/иээ-семантика-2016": "/types/iee/",
+  "/types/сли-семантика-2016": "/types/sli/",
+  "/types/лсэ-семантика-2016": "/types/lse/",
+  "/types/эии-v15-2026": "/types/eii/"
 }
