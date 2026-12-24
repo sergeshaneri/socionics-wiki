@@ -28,7 +28,7 @@ const categories = entry.data.categories ?? [];
     >
       <meta itemprop="identifier" content={pageUrl} />
       <meta itemprop="headline" content={entry.data.title} />
-      <meta itemprop="author" content="Сергей Шанэри" />
+      <meta itemprop="author" content={/^books\/tosus-[12](?:\.mdx)?$/.test(entry.id) ? "С. И. Чурюмов" : "Сергей Шанэри"} />
       <link itemprop="url" href={pageUrl} />
       {lastUpdated && (
         <meta itemprop="dateModified" content={lastUpdated.toISOString()} />

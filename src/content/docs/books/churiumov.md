@@ -105,7 +105,8 @@ description: Дедуктивная соционика Семена Иванов
 
 ## Порядок Социона
 
-Теорема о строгой упорядоченности социона.([первый](https://docs.google.com/document/d/1s8lXBx0KOrHP4QGXeNCN72ume-IAWweP/edit?usp=sharing&ouid=114656635484091178945&rtpof=true&sd=true) и [второй](https://docs.google.com/document/d/0B95ZK7ch_5kwM1VTejNDWXVWQXc/edit?usp=sharing&ouid=114656635484091178945&resourcekey=0-HCihUau6-jB_BhDobQAN7w&rtpof=true&sd=true) варианты)
+- [Теорема о строгой упорядоченности ТИМов в соционе (ТОСУС)](/books/tosus-1/) — первый вариант.
+- [Доказательства теоремы «О строгой упорядоченности социона» (ТОСУС)](/books/tosus-2/) — второй вариант.
 
 Семен Иванович рассматривал Социон как периодическую систему в которой есть строгий порядок. (вариант, где в дельте: ИЭЭ СЛИ ЛСЭ ЭИИ)
 
@@ -182,7 +183,3 @@ description: Дедуктивная соционика Семена Иванов
 - [На сайте университета эфективного развития](http://www.university.kiev.ua/person/73)
 - [На сайте socioniko.net со списком литературы](https://www.socioniko.net/ru/authors/churyumov.html)
 - [Интервью с Семеном Ивановичем на truesocionics.ru](https://truesocionics.ru/intervju-s-semenom-churjumovym-2011g/)
-
-## Обсуждение
-
-Присоединяйтесь к обсуждению темы в [DISCORD](https://discord.gg/cWgeZfhp) и [TELEGRAM](https://t.me/socionicsfractal).
