@@ -1,0 +1,36 @@
+---
+import { buildTheoryNavigation } from '../lib/theory-navigation.mjs';
+interface Props { branch: 'formal'|'meta'|'functions'|'relations'|'signs' }
+const { branch } = Astro.props;
+const groups = buildTheoryNavigation()[branch].filter(g=>g.entries.length || g.index);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<div class="theory-hub">
+  <nav class="theory-jumps" aria-label="Разделы страницы">
+    {groups.map((g,i)=><a href={'#section-'+branch+'-'+(i+1)}>{g.label}</a>)}
+  </nav>
+  {groups.map((g,i)=>(
+    <section class="theory-section" id={'section-'+branch+'-'+(i+1)}>
+      <h2>{g.label} <span class="count">({g.entries.length})</span></h2>
+      {g.index && <p><a href={base+'/'+g.index+'/'}>Обзор раздела</a></p>}
+      <ul class="theory-list">
+        {g.entries.map(e=>(
+          <li><a href={base+'/'+e.slug+'/'}><span>{e.label}</span>{e.description && e.description!==e.label && <small>{e.description}</small>}</a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+<style>
+.theory-jumps { display:flex; flex-wrap:wrap; gap:.55rem 1rem; margin:1.2rem 0 1.5rem; }
+.theory-jumps a { font-size:.9375rem; }
+.theory-section { margin: 1.8rem 0 2.2rem; scroll-margin-top: 6rem; }
+.theory-section h2 { margin-block: 0 1rem; border-bottom: 1px solid var(--sl-color-gray-5); padding-bottom:.6rem; }
+.count { font-size:.75em; font-weight:400; color:var(--sl-color-gray-3); }
+.theory-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:.45rem 1.1rem; }
+.theory-list li { margin:0; }
+.theory-list a { text-decoration:none; display:flex; flex-direction:column; gap:.2rem; padding:.55rem .7rem; border-left:2px solid var(--sl-color-gray-5); height:100%; }
+.theory-list a:hover,.theory-list a:focus-visible { border-color:var(--sl-color-text-accent); background:var(--sl-color-bg-sidebar); }
+.theory-list span { font-weight:550; color:var(--sl-color-white); }
+.theory-list small { font-size:.9375rem; color:var(--sl-color-text-weak); line-height:1.5; }
+</style>

@@ -1,7 +1,7 @@
 ---
 title: болевая заметки
 description: болевая заметки
-categories: [formal, applied]
+categories: [applied]
 ---
 
 

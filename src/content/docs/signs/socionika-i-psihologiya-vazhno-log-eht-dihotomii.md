@@ -1,7 +1,7 @@
 ---
 title: соционика и психология, важно лог-эт дихотомии
 description: соционика и психология, важно лог-эт дихотомии
-categories: [formal]
+categories: [applied]
 ---
 
 

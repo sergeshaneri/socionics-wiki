@@ -1,7 +1,7 @@
 ---
 title: Введение на сайт
 description: Введение во фрактальную соционику
-categories: [meta, formal]
+categories: [meta]
 ---
 
 # Введение

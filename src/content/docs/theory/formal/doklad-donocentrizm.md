@@ -1,7 +1,7 @@
 ---
 title: Доклад Доноцентризм
 description: Доклад Доноцентризм
-categories: [formal]
+categories: [meta, semantic]
 ---
 
 

@@ -1,0 +1,24 @@
+---
+title: "Семантическая соционика"
+description: "Семантика информационных аспектов, функций, типов и отношений"
+graph:
+  visible: false
+---
+
+import { CardGrid } from '@astrojs/starlight/components';
+import NoirCard from '../../../../components/NoirCard.astro';
+
+import TaggedCategoryHub from '../../../../components/TaggedCategoryHub.astro';
+
+Семантическая соционика изучает содержание информационных аспектов, психические функции, функции Модели А и смыслы интертипных отношений.
+
+<div class="theory-overview-cards">
+<CardGrid>
+  <NoirCard title="Информационные аспекты" href="/information-elements/" lead="Психонимы, семантические поля и тезаурусы восьми аспектов" />
+  <NoirCard title="Функции и модели" href="/functions/" lead="Семантика функций Модели А, блоки и взаимодействия" />
+  <NoirCard title="Интертипные отношения" href="/relations/" lead="Описания отношений и их функциональная семантика" />
+  <NoirCard title="Типы" href="/categories/tipy/" lead="Описания Сергея Шанэри и Семёна Чурюмова" />
+</CardGrid>
+</div>
+
+<TaggedCategoryHub category="semantic" />

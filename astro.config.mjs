@@ -8,6 +8,8 @@ import remarkWikiLink from 'remark-wiki-link';
 import { readFileSync } from 'node:fs';
 import { buildPermalinkMap, normalizeSlug } from './src/lib/wiki-links.mjs';
 import { withRedirectBase } from './src/lib/redirects.mjs';
+import { buildTheoryNavigation, asSidebarGroups, asSidebarLinks } from './src/lib/theory-navigation.mjs';
+const theoryNav = buildTheoryNavigation();
 
 const base = '/';
 const permalinkMap = buildPermalinkMap(base);
@@ -75,52 +77,46 @@ export default defineConfig({
 					collapsed: true,
 					autogenerate: { directory: 'beginners' },
 				},
-				{
-					label: 'Типы',
-					collapsed: true,
-					autogenerate: { directory: 'types' },
-				},
-				{
-					label: 'Теория',
-					collapsed: true,
-					items: [
-						{
-							label: 'Метасоционика',
-							collapsed: true,
-							autogenerate: { directory: 'theory/meta' },
-						},
-						{
-							label: 'Формальная соционика',
-							collapsed: true,
-							autogenerate: { directory: 'theory/formal' },
-						},
-					],
-				},
-				{
-					label: 'Информационные аспекты',
-					collapsed: true,
-					autogenerate: { directory: 'information-elements' },
-				},
-				{
-					label: 'Функции',
-					collapsed: true,
-					autogenerate: { directory: 'functions' },
-				},
-				{
-					label: 'Признаки',
-					collapsed: true,
-					autogenerate: { directory: 'signs' },
-				},
-				{
-					label: 'Отношения',
-					collapsed: true,
-					autogenerate: { directory: 'relations' },
-				},
-				{
-					label: 'Прикладное',
-					collapsed: true,
-					autogenerate: { directory: 'applied' },
-				},
+                {
+                    label: 'Типы', collapsed: true, items: [
+                        { label: 'Все типы', slug: 'categories/tipy' },
+                        { label: 'Описания типов', collapsed: true, autogenerate: { directory: 'types' } },
+                    ],
+                },
+                {
+                    label: 'Теория', collapsed: true, items: [
+                        { label: 'Обзор теории', slug: 'theory' },
+                        { label: 'Метасоционика', collapsed: true, items: [
+                            { label: 'Обзор метасоционики', slug: 'theory/meta' },
+                            ...asSidebarGroups(theoryNav.meta),
+                        ]},
+                        { label: 'Формальная соционика', collapsed: true, items: [
+                            { label: 'Обзор формальной соционики', slug: 'theory/formal' },
+                            ...asSidebarGroups(theoryNav.formal),
+                        ]},
+                        { label: 'Семантическая соционика', collapsed: true, items: [
+                            { label: 'Обзор семантической соционики', slug: 'theory/semantic' },
+                            { label: 'Информационные аспекты', collapsed: true, autogenerate: { directory: 'information-elements' } },
+                            { label: 'Функции и модели', collapsed: true, items: [
+                                { label: 'Все функции и модели', slug: 'functions' },
+                                ...asSidebarLinks(theoryNav.fnSemantic),
+                            ]},
+                            { label: 'Интертипные отношения', collapsed: true, items: [
+                                { label: 'Все отношения', slug: 'relations' },
+                                ...asSidebarLinks(theoryNav.relSemantic),
+                            ]},
+                            { label: 'Описания типов', slug: 'categories/tipy' },
+                            { label: 'Другие семантические материалы', collapsed: true, items: asSidebarLinks(theoryNav.semanticOther) },
+                        ]},
+                    ],
+                },
+                {
+                    label: 'Прикладная соционика', collapsed: true, items: [
+                        { label: 'Обзор прикладной соционики', slug: 'applied' },
+                        { label: 'Практические материалы', collapsed: true, items: asSidebarLinks(theoryNav.appliedCore) },
+                        { label: 'Связанные материалы', collapsed: true, items: asSidebarLinks(theoryNav.extraApplied) },
+                    ],
+                },
 				{
 					label: 'English',
 					collapsed: true,

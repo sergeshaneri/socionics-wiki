@@ -1,7 +1,7 @@
 ---
 title: Информационный Метаболизм Функции Юнга
 description: Информационный Метаболизм Функции Юнга
-categories: [formal]
+categories: [semantic]
 ---
 
   

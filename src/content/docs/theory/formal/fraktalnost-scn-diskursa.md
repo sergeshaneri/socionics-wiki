@@ -1,7 +1,7 @@
 ---
 title: фрактальность сцн дискурса
 description: фрактальность сцн дискурса
-categories: [meta, formal]
+categories: [meta]
 ---
 
 

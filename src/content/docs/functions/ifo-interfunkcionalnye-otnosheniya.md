@@ -1,7 +1,7 @@
 ---
 title: ИФО ИнтерФункциональные Отношения
 description: ИФО ИнтерФункциональные Отношения
-categories: [formal]
+categories: [semantic]
 ---
 
 

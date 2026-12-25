@@ -1,10 +1,19 @@
 ---
-title: Теория
-description: Теоретические статьи соционики — аксиоматика, методология, математика, квантовая интерпретация
+title: "Теория"
+description: "Метасоционика, формальная и семантическая соционика"
 graph:
   visible: false
-sitemap:
-  include: false
 ---
 
-Статьи теоретического уровня: метасоционика, формальная теория, фрактальная и квантовая соционика, математические основания и методология.
+import { CardGrid } from '@astrojs/starlight/components';
+import NoirCard from '../../../components/NoirCard.astro';
+
+<div class="theory-overview-cards theory-overview-cards--root">
+<CardGrid>
+  <NoirCard title="Метасоционика" href="/theory/meta/" lead="Предмет, аксиоматика, философия и методология соционики" />
+  <NoirCard title="Формальная соционика" href="/theory/formal/" lead="Признаки, математические структуры, симметрии и формальные модели" />
+  <NoirCard title="Семантическая соционика" href="/theory/semantic/" lead="Информационные аспекты, психические функции, Модель А и отношения" />
+</CardGrid>
+</div>
+
+[Типы](/categories/tipy/) · [Для начинающих](/beginners/) · [Прикладная соционика](/applied/)

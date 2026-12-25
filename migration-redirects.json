@@ -29,7 +29,6 @@
   "/articles/многоуровневая-аксиоматика-2024": "/theory/meta/mnogourovnevaya-aksiomatika-2024",
   "/articles/мой-путь-в-соционике": "/theory/meta/moj-put-v-socionike",
   "/articles/набросок-лсп-2017": "/theory/meta/nabrosok-lsp-2017",
-
   "/articles/связь-юмпов-и-право-лево": "/theory/formal/svyaz-yumpov-i-pravo-levo",
   "/articles/семантическая-соционика-доклад": "/theory/meta/semanticheskaya-socionika-doklad",
   "/articles/социон-простым-языком-2017": "/theory/meta/socion-prostym-yazykom-2017",
@@ -43,7 +42,6 @@
   "/articles/терминосистема-соционики": "/theory/meta/terminosistema-socioniki",
   "/articles/философия-соционики-gemini": "/theory/meta/filosofiya-socioniki-gemini",
   "/articles/экстенсивные-характеристики": "/theory/formal/ehkstensivnye-harakteristiki",
-
   "/новое/markdown-таблицы": "/theory/formal/markdown-tablicy",
   "/новое/доклад-базис-чурюмова": "/theory/meta/doklad-bazis-churyumova",
   "/новое/доклад-границы-применимости": "/theory/meta/doklad-granicy-primenimosti",
@@ -67,7 +65,6 @@
   "/articles/квантовое-типирование": "/theory/meta/kvantovoe-tipirovanie",
   "/articles/конспект-типирующие-дон": "/applied/konspekt-tipiruyushhie-don",
   "/articles/методика-типирования-new": "/applied/oprosnik-ehkspress-tipirovanie",
-
   "/articles/разбор-урганта": "/applied/razbor-urganta",
   "/articles/семантика-для-типирования": "/information-elements/semantika-aspekton",
   "/новое/доклад-методика-типирования": "/applied/doklad-metodika-tipirovaniya",
@@ -179,7 +176,6 @@
   "/новое/описания-тимов-от-нейронок": "/types/opisaniya-timov-ot-nejronok",
   "/theory/meta/davajte-obshhatsya-o-socionike": "/beginners/davajte-obshhatsya-o-socionike",
   "/theory/meta/metodichka": "/beginners/metodichka",
-
   "/theory/meta/socionika-vvedenie-2016": "/beginners/socionika-vvedenie-2016",
   "/theory/formal/vvedenie-vo-fraktalnuyu-socioniku": "/beginners/vvedenie-vo-fraktalnuyu-socioniku",
   "/theory/formal/zhil-byl-fraktal-2022": "/beginners/zhil-byl-fraktal-2022",
@@ -203,7 +199,6 @@
   "/theory/meta/teoriya-pokolenij": "/theory/formal/teoriya-pokolenij",
   "/theory/meta/teoriya-pokolenij-novoe": "/theory/formal/teoriya-pokolenij-novoe",
   "/theory/meta/teoriya-ritma": "/theory/formal/teoriya-ritma",
-
   "/theory/formal/kvantovaya-socionika": "/theory/meta/kvantovaya-socionika",
   "/theory/formal/kvantovye-svojstva-socioniki": "/theory/meta/kvantovye-svojstva-socioniki",
   "/theory/formal/novatorstvo-fraktalnoj-socioniki": "/theory/meta/novatorstvo-fraktalnoj-socioniki",
@@ -213,7 +208,6 @@
   "/applied/kvantovoe-tipirovanie-novoe": "/theory/meta/kvantovoe-tipirovanie-novoe",
   "/applied/kvantovoe-tipirovanie-gemini": "/theory/meta/kvantovoe-tipirovanie-gemini",
   "/information-elements/rodstvennye-ito-semantika": "/relations/rodstvennye-ito-semantika",
-
   "/types/илэ-семантика-2016": "/types/ile/",
   "/types/сэи-семантика-2016": "/types/sei/",
   "/types/эсэ-семантика-2016": "/types/ese/",
@@ -229,5 +223,10 @@
   "/types/иээ-семантика-2016": "/types/iee/",
   "/types/сли-семантика-2016": "/types/sli/",
   "/types/лсэ-семантика-2016": "/types/lse/",
-  "/types/эии-v15-2026": "/types/eii/"
+  "/types/эии-v15-2026": "/types/eii/",
+  "/categories/formalnaya-socionika": "/theory/formal/",
+  "/categories/metasocionika": "/theory/meta/",
+  "/categories/semanticheskaya-socionika": "/theory/semantic/",
+  "/types": "/categories/tipy/",
+  "/categories/prikladnaya-socionika": "/applied/"
 }

@@ -1,7 +1,7 @@
 ---
 title: Модель А 2016
 description: Модель А 2016
-categories: [formal]
+categories: [semantic]
 ---
 
 

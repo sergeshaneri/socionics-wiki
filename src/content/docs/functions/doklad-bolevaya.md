@@ -1,7 +1,7 @@
 ---
 title: "Доклад болевая"
 description: "Доклад болевая"
-categories: [formal, applied]
+categories: [applied]
 ---
 
 

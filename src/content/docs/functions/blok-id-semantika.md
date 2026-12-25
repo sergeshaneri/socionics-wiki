@@ -1,7 +1,7 @@
 ---
 title: Блок ИД Семантика
 description: Незавершённый авторский материал о семантике блока ИД
-categories: [formal, semantic]
+categories: [semantic]
 ---
 
 

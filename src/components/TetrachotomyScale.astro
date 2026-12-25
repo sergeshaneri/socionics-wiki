@@ -1,0 +1,40 @@
+---
+import dataset from '../data/tetrachotomies-scale.json';
+interface Props { id: number }
+const { id } = Astro.props;
+const tet = dataset.tetrachotomies.find(t => t.n === id)!;
+const positive = (t: number, q: number) => ((t & q).toString(2).split('1').length - 1) % 2 === 0;
+const palette: Record<string, string[]> = { B: ['#4285f4','#a4c2f4'], G: ['#6aa84f','#b6d7a8'], R: ['#cc0000','#ea9999'], Y: ['#f1c232','#fff2cc'], N: ['#999999','#d9d9d9'] };
+---
+<figure class="scale">
+  <div class="scale-scroll" tabindex="0" aria-label="Цветовая развёртка тетрахотомии">
+    <div class="scale-board">
+      {dataset.types.map((tim,t) => (
+        <div class="scale-type">
+          <div class="scale-type-name">{tim}</div>
+          <div class="scale-cells">
+            {dataset.signs.map((sign,q) => {
+              const plus=positive(t,q);
+              const hue=tet.U.includes(q) ? tet.colors[t] : 'N';
+              const bg=palette[hue][plus ? 0 : 1];
+              const fg=hue==='R'&&plus ? '#fff' : '#101018';
+              const label=tim+' · '+sign+' '+(plus?'+':'−');
+              return <span class="scale-cell" style={`--cell-bg:${bg};--cell-fg:${fg}`} title={label} aria-label={label}>{plus?'+':'−'}</span>;
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+  <figcaption>{tet.U.map(q=>dataset.signs[q]).join(' · ')}. Тетрада ИЛЭ: {tet.V.map(t=>dataset.types[t]).join(', ')}.</figcaption>
+</figure>
+<style>
+.scale { margin: 1.2rem 0 2rem; }
+.scale-scroll { overflow-x: auto; padding: .6rem .3rem .8rem; scrollbar-color: var(--sl-color-gray-4) transparent; }
+.scale-board { display: grid; grid-template-columns: repeat(4, minmax(105px,1fr)); gap: 10px; min-width: 450px; max-width: 650px; margin-inline: auto; }
+.scale-type { margin: 0; padding: 5px 6px 7px; border: 1px solid var(--sl-color-gray-5); border-radius: 5px; background: var(--sl-color-bg-sidebar); }
+.scale-type-name { text-align:center; font-size:.82rem; font-weight:650; line-height:1.25; margin-bottom:5px; }
+.scale-cells { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; margin:0; }
+.scale-cell { display:grid; place-items:center; aspect-ratio:1.35; min-height:16px; line-height:1; font-size:.72rem; font-weight:600; border-radius:2px; background:var(--cell-bg); color:var(--cell-fg); margin:0; }
+.scale figcaption { font-size:.86rem; line-height:1.5; text-align:center; color:var(--sl-color-gray-2); margin: .35rem 0 0; }
+</style>

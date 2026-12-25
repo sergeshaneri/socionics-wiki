@@ -1,7 +1,7 @@
 ---
 title: Асимметричные отношения по функциям
 description: Асимметричные отношения по функциям
-categories: [applied]
+categories: [applied, semantic]
 ---
 
 

@@ -1,7 +1,7 @@
 ---
 title: Полутакты
 description: Полутакты
-categories: [formal]
+categories: [semantic]
 ---
 
 

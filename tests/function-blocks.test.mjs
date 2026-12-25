@@ -69,7 +69,7 @@ function article(html) {
 }
 
 test('rendered semantic hub lists every block in Functions and Models', { skip: !preview }, async () => {
-  const html = await page('categories/semanticheskaya-socionika');
+  const html = await page('theory/semantic');
   const sections = [...html.matchAll(/<section\b[^>]*class="[^"]*\btagged-category-section\b[^"]*"[^>]*>([\s\S]*?)<\/section>/g)];
   const section = sections.find((match) => match[1].includes('Функции и модели'));
   assert.ok(section, 'Functions and Models section exists');

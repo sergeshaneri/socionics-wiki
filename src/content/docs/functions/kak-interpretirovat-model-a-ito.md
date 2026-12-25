@@ -1,7 +1,7 @@
 ---
 title: Как интерпретировать модель А ИТО
 description: Как интерпретировать модель А ИТО
-categories: [formal]
+categories: [semantic]
 ---
 
 

@@ -1,7 +1,7 @@
 ---
 title: "Доноцентризм"
 description: "Доноцентризм"
-categories: [formal]
+categories: [meta, semantic]
 ---
 
 ![][image1]  

@@ -146,3 +146,47 @@ article.sl-markdown-content table.color-diagram:has(td:nth-child(11)) :is(td:nth
     --unit: 10cqi;
   }
 }
+
+/* Dual tetrachotomy pairs: compact, wrapping diagrams. */
+.tetra-dual-grids { display: flex; align-items: flex-start; flex-wrap: wrap; justify-content: center; gap: 1rem 1.5rem; }
+article.sl-markdown-content .tetra-dual-grids table.color-diagram { --unit: clamp(2.2rem, 8cqi, 3.4rem); margin: .4rem 0; }
+.tetra-dual-grids caption { padding-block: .4rem; font-size: .9rem; color: var(--sl-color-gray-2); }
+article.sl-markdown-content .tetra-dual-grids table.color-diagram td { white-space: nowrap; font-size: clamp(.72rem, 2.2cqi, .95rem); padding: .15em; }
+
+/* Aligned theory landing cards. */
+.theory-overview-cards .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.theory-overview-cards--root .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.theory-overview-cards .noir-card__title { overflow-wrap: normal; word-break: normal; }
+@media (max-width: 760px) { .theory-overview-cards .card-grid { grid-template-columns: 1fr; gap: .8rem; } }
+
+/* A quadra is a single four-card row when the reading pane has room. */
+article.sl-markdown-content:has(.churyumov-quadra-grid) {
+  container-type: inline-size;
+}
+.churyumov-quadra-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .8rem;
+  align-items: stretch;
+}
+.churyumov-quadra-grid > .sl-link-card {
+  min-width: 0;
+  margin: 0 !important;
+  padding: .9rem .8rem !important;
+}
+.churyumov-quadra-grid .noir-card__title {
+  font-size: 1.2rem;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+.churyumov-quadra-grid .noir-card__lead {
+  font-size: .98rem;
+  margin-top: auto;
+  padding-bottom: .55rem;
+}
+@container (max-width: 36.99rem) {
+  .churyumov-quadra-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 19.99rem) {
+  .churyumov-quadra-grid { grid-template-columns: 1fr; }
+}
