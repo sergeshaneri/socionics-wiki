@@ -32,9 +32,14 @@ function findTrail(items: SidebarEntry[], trail: SidebarEntry[] = []): SidebarEn
 
 const trail = (sidebar && findTrail(sidebar as SidebarEntry[])) ?? [];
 // Убираем последний элемент (сама страница — отображается как h1)
-const crumbs = trail.slice(0, -1);
-if (crumbs.at(-1)?.label === pageTitle) crumbs.pop();
 const homeHref = import.meta.env.BASE_URL || '/';
+const crumbs = trail.slice(0, -1).map((crumb): SidebarEntry => {
+  if (pageId.startsWith('audio/') && crumb.label === 'Аудио') {
+    return { type: 'link', label: crumb.label, href: `${homeHref.replace(/\/?$/, '/')}audio/` };
+  }
+  return crumb;
+});
+if (crumbs.at(-1)?.label === pageTitle) crumbs.pop();
 ---
 
 {crumbs.length > 0 && (

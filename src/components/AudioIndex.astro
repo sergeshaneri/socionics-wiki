@@ -1,12 +1,138 @@
 ---
 import { getCollection } from 'astro:content';
 import { entryUrl } from '../lib/backlinks';
-const recordings = (await getCollection('docs'))
-  .filter((entry) => entry.id.startsWith('audio/') && entry.id !== 'audio/index' && !entry.data.draft)
-  .sort((a, b) => a.data.title.localeCompare(b.data.title, 'ru'));
+import topics from '../data/audio.json';
+
+const episode = 'books/churiumov';
+const labels: Record<string, string> = {
+  [episode]: 'Открытия и вклад Семёна Чурюмова в соционику',
+  'audio/дм-ар': 'Демократия и аристократия (ДМ-АР)',
+  'audio/кв-дк': 'Квестимность и деклатимность (КВ-ДК)',
+  'audio/пз-нг': 'Позитивизм и негативизм (ПЗ-НГ)',
+  'audio/ус-уп': 'Уступчивость и упрямость (УС-УП)',
+};
+const docs = await getCollection('docs', ({ id, data }) =>
+  (id === episode || (id.startsWith('audio/') && id !== 'audio/index')) &&
+  !data.draft && !data.categories?.includes('draft'));
+const remaining = new Map(docs.map((entry) => [entry.id, entry]));
+function duration(seconds: number) {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const min = Math.floor(seconds / 60);
+  return `${min >= 60 ? `${Math.floor(min / 60)}:${pad(min % 60)}` : min}:${pad(seconds % 60)}`;
+}
+const groups = Object.entries(topics).map(([topic, entries]) => ({
+  topic,
+  items: Object.entries(entries).map(([id, seconds]) => {
+    const entry = remaining.get(id);
+    if (!entry || !Number.isInteger(seconds) || seconds <= 0) throw new Error(`Проверьте audio.json: ${id}`);
+    remaining.delete(id);
+    const href = entryUrl(entry) + (id === episode ? '#audio-churiumov' : '');
+    return { href, title: labels[id] ?? entry.data.title, seconds };
+  }),
+}));
+if (remaining.size) throw new Error(`Добавьте записи в audio.json: ${[...remaining.keys()].join(', ')}`);
 ---
 
-<p>Аудиолекции, разборы и беседы о соционике.</p>
-<ul>
-  {recordings.map((entry) => <li><a href={entryUrl(entry)}>{entry.data.title}</a></li>)}
-</ul>
+<div class="audio-index not-content" data-audio-index>
+  <div class="filters" hidden>
+    <input type="search" placeholder="Поиск по названию" aria-label="Поиск по названию" />
+    <select aria-label="Тема">
+      <option value="">Все темы</option>
+      {groups.map(({ topic }) => <option>{topic}</option>)}
+    </select>
+  </div>
+  <div class="summary">
+    <span role="status" aria-live="polite">Записей: {docs.length}</span>
+    <button type="button" hidden>Сбросить</button>
+  </div>
+  {groups.map(({ topic, items }) => (
+    <section data-topic={topic}>
+      <h2>{topic}</h2>
+      <ul role="list">
+        {items.map(({ title, href, seconds }) => (
+          <li data-recording>
+            <a href={href}>{title}</a>
+            <time datetime={`PT${seconds}S`}>{duration(seconds)}</time>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-audio-index]');
+  if (root) {
+    const input = root.querySelector('input')!;
+    const select = root.querySelector('select')!;
+    const reset = root.querySelector('button')!;
+    const status = root.querySelector('[role="status"]')!;
+    const normalize = (s: string) => s.toLowerCase().replaceAll('ё', 'е').replace(/[^а-яa-z0-9]+/g, ' ').trim();
+    const groups = Array.from(root.querySelectorAll<HTMLElement>('[data-topic]'), (section) => ({
+      section,
+      rows: Array.from(section.querySelectorAll('li'), (li) => ({ li, title: normalize(li.querySelector('a')!.textContent ?? '') })),
+    }));
+    function update() {
+      const words = normalize(input.value).split(' ');
+      let count = 0;
+      for (const { section, rows } of groups) {
+        const active = !select.value || select.value === section.dataset.topic;
+        let visible = 0;
+        for (const { li, title } of rows) {
+          li.hidden = !active || !words.every((word) => title.includes(word));
+          if (!li.hidden) visible++;
+        }
+        section.hidden = !visible;
+        count += visible;
+      }
+      status.textContent = count ? `Записей: ${count}` : 'Ничего не найдено';
+      reset.hidden = !input.value && !select.value;
+    }
+    input.addEventListener('input', update);
+    select.addEventListener('change', update);
+    window.addEventListener('pageshow', update);
+    reset.addEventListener('click', () => {
+      input.value = select.value = '';
+      update();
+      input.focus();
+    });
+    root.querySelector<HTMLElement>('.filters')!.hidden = false;
+    update();
+  }
+</script>
+
+<style>
+  .audio-index { container-type: inline-size; }
+  .audio-index [hidden] { display: none !important; }
+  .filters { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .filters :is(input, select) {
+    background: var(--sl-color-bg);
+    border: 1px solid var(--reader-muted, var(--sl-color-gray-3));
+    border-radius: .4rem;
+    color: inherit;
+    font: inherit;
+    font-size: 1rem;
+    min-height: 2.8rem;
+    padding-inline: .75rem;
+    min-width: 0;
+    width: 100%;
+  }
+  .filters input::placeholder { color: var(--reader-muted); opacity: 1; }
+  .summary { display: flex; align-items: center; justify-content: space-between; min-height: 2.8rem; }
+  .summary, time { font-size: .9rem; color: var(--reader-muted, var(--sl-color-gray-2)); font-variant-numeric: tabular-nums; }
+  .summary button { font: inherit; background: none; border: 0; color: var(--sl-color-text-accent); padding: .6rem 0; cursor: pointer; }
+  .summary button:hover { text-decoration: underline; }
+  .audio-index h2 { margin: 0 0 .4rem; text-wrap: balance; }
+  .audio-index section + section { margin-top: 2rem; }
+  .audio-index ul[role='list'] { list-style: none; margin: 0; padding: 0; }
+  .audio-index ul[role='list'] li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: baseline;
+    gap: 1rem;
+    margin: 0;
+    border-bottom: 1px solid var(--reader-line, var(--sl-color-border));
+  }
+  .audio-index li a { padding-block: .65rem; line-height: 1.45; overflow-wrap: anywhere; }
+  @container (max-width: 35rem) { .filters { grid-template-columns: minmax(0, 1fr); } }
+</style>
