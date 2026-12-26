@@ -1,5 +1,6 @@
 ---
 import originals from '../data/socion-originals.json';
+import urls from '../data/sketchfab-links.json';
 import ids from '../data/sketchfab-uids.json';
 import data from '../data/tetrachotomies-scale.json';
 import palette from '../data/socion-palette.json';
@@ -27,6 +28,8 @@ const short=model==='functionon'?text.functions:undefined;
 const types=group?.labels.map((v,i)=>short?short[i]+' · '+v:v)??names.types;
 const hint=en?'Drag to rotate. Select a group to inspect its traits.':'Вращайте схему мышью или пальцем. Выберите группу, чтобы увидеть её признаки.';
 const slug=original??model??String(n).padStart(2,'0');
+const canonical=(urls as Record<string,string>)[group?.key??String(n)];
+const viewer=original?source.url:uid && canonical?.endsWith(uid)?canonical:'https://sketchfab.com/models/'+uid;
 const embed=uid?'https://sketchfab.com/models/'+uid+'/embed':'';
 const cover=uid && !original ? base+'/socion-3d/'+(group?.key??(n+'-'+lang))+'.webp':'';
 const poster=cover?`<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
@@ -45,7 +48,7 @@ const title=t?(en?'Tetrachotomy ':'Тетрахотомия № ')+t.n:group?.ti
   {uid && <>
     <iframe src={embed} srcdoc={poster} title={title}
       loading="lazy" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
-    <a href={original?source.url:'https://sketchfab.com/3d-models/'+uid}>{en?'Open on Sketchfab':'Открыть в Sketchfab'} ↗</a>
+    <a href={viewer}>{en?'Open on Sketchfab':'Открыть в Sketchfab'} ↗</a>
   </>}
   {(t||group) && <>
     <details open={!uid}>
