@@ -1,0 +1,112 @@
+---
+import originals from '../data/socion-originals.json';
+import ids from '../data/sketchfab-uids.json';
+import data from '../data/tetrachotomies-scale.json';
+import palette from '../data/socion-palette.json';
+import text from '../data/socion-languages.json';
+import Language from './SocionLanguage.astro';
+interface Props {n?:number; original?:keyof typeof originals; model?:keyof typeof text.groups; en?:boolean}
+const {n,original,model,en=false}=Astro.props;
+const lang=en?'en':'ru';
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const root=base+'/theory/formal/3d/'+(en?'en/':'');
+const link=(id:number)=>root+String(id).padStart(2,'0')+'/';
+const t=data.tetrachotomies.find(a=>a.n===n);
+const group=model?text.groups[model][lang]:null;
+const small=model==='functionon'||model==='aspecton';
+const sourceKey=original??(small?'socion-cube':'socion-hypercube');
+const source=originals[sourceKey];
+const info=en?text.originals[sourceKey]:source;
+const uid=original?source.uid:(ids as Record<string,string>)[group?.key??String(n)];
+if(uid && !/^[a-f0-9]{32}$/.test(uid))throw Error('Invalid Sketchfab UID');
+const hues=['B','G','R','Y'] as const;
+const names=en?text:data;
+const signs=group?.signs??names.signs;
+const glossary=group && 'fullSigns' in group?group.fullSigns:names.fullSigns;
+const short=model==='functionon'?text.functions:undefined;
+const types=group?.labels.map((v,i)=>short?short[i]+' · '+v:v)??names.types;
+const hint=en?'Drag to rotate. Select a group to inspect its traits.':'Вращайте схему мышью или пальцем. Выберите группу, чтобы увидеть её признаки.';
+const slug=original??model??String(n).padStart(2,'0');
+const embed=uid?'https://sketchfab.com/models/'+uid+'/embed':'';
+const cover=uid && !original ? base+'/socion-3d/'+(group?.key??(n+'-'+lang))+'.webp':'';
+const poster=cover?`<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;background:#100d20}a{display:flex;height:100vh;justify-content:center;align-items:center;color:white;font:600 16px system-ui;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:contain}span{position:absolute;bottom:6%;padding:12px 19px;border:1px solid #bca5f5;background:#201735ed;border-radius:7px}a:hover span,a:focus span{background:#483170}
+</style><a href="${embed}?autostart=1"><img alt="" src="${cover}"><span>▶ &nbsp; ${en?'View in 3D':'Смотреть в 3D'}</span></a></html>`:undefined;
+const title=t?(en?'Tetrachotomy ':'Тетрахотомия № ')+t.n:group?.title??info.title;
+---
+<div class="socion" lang={lang}>
+  <nav aria-label={en?'3D models':'3D-модели'}>
+    <a href={root}>{en?'All 3D models':'Все 3D-модели'}</a>
+    {t && (t.dual===t.n?<strong>{en?'Self-dual':'Самодуальная'}</strong>:<a href={link(t.dual)}>{en?'Dual model':'Дуальная №'} {t.dual} ↔</a>)}
+    <Language en={en} slug={slug}/>
+  </nav>
+  {original && <p>{info.description}</p>}
+  {t && <p>{en?'Traits':'Признаки схемы'} <strong>{t.U.map(i=>signs[i]).join(' · ')}</strong></p>}
+  {uid && <>
+    <iframe src={embed} srcdoc={poster} title={title}
+      loading="lazy" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
+    <a href={original?source.url:'https://sketchfab.com/3d-models/'+uid}>{en?'Open on Sketchfab':'Открыть в Sketchfab'} ↗</a>
+  </>}
+  {(t||group) && <>
+    <details open={!uid}>
+      <summary>{en?'Interactive diagram':'Интерактивная схема'}</summary>
+      <div class="stage" data-socion={JSON.stringify({t,types,signs,palette,hint,short})}>
+        <canvas tabindex="0" aria-label={title+(en?'. Drag or use the arrow keys to rotate.':'. Вращайте перетаскиванием или стрелками клавиатуры.')}></canvas>
+        <div class="tools">
+          <select aria-label={en?'Select a group':'Выберите группу'}><option value="-1">{small?(en?'All 8 groups':'Все 8 групп'):(en?'All 16 types':'Все 16 ТИМов')}</option>{types.map((name,i)=><option value={i}>{name}</option>)}</select>
+          <button type="button">{en?'Reset view':'Исходный вид'}</button>
+        </div>
+        <output aria-live="polite">{hint}</output>
+      </div>
+    </details>
+    {group && <>
+      <p>{en?'Blue marks the first pole (+), white the second (−).':'Синий обозначает первый полюс (+), белый — второй (−).'}</p>
+      {small && <div class="legend">{text.functions.map((f,i)=><div><b>{f}</b>{text.groups.aspecton[lang].labels[i]} · {text.groups.functionon[lang].labels[i]}</div>)}</div>}
+      {small && <a href={root+(model==='functionon'?'aspecton':'functionon')+'/'}>{text.groups[model==='functionon'?'aspecton':'functionon'][lang].title} →</a>}
+    </>}
+    {t && <>
+      <div class="legend">
+        {hues.map((h,k)=><div>
+          <span aria-label={(en?['Blue','Green','Red','Yellow']:['Синий','Зелёный','Красный','Жёлтый'])[k]} role="img" style={'background:linear-gradient(90deg,#'+palette[h][0]+' 50%,#'+palette[h][1]+' 50%)'}></span>
+          {types.filter((_,i)=>t.colors[i]===h).join(' · ')}
+        </div>)}
+      </div>
+      <p>{en?'Saturated colours mark the first pole (+), pale colours the second (−). Grey marks traits outside the selected four.':'Насыщенный цвет обозначает первый полюс (+), светлый — второй (−). Серым отмечены остальные признаки.'}</p>
+      <p>{en?'The ILE tetrad':'Тетрада ИЛЭ'} ({t.V.map(i=>types[i]).join(', ')}) {en?'determines the traits of':'задаёт признаки'} {t.dual===t.n?(en?'this same model':'этой же схемы'):<a href={link(t.dual)}>{en?'tetrachotomy':'тетрахотомии №'} {t.dual}</a>} — {t.V.map(i=>signs[i]).join(', ')}.</p>
+    </>}
+    <details><summary>{en?'Trait abbreviations and poles':'Сокращения и полюса признаков'}</summary>
+      <dl>{signs.map((s,i)=><div><dt>{s}</dt><dd>{glossary[i]}</dd></div>)}</dl>
+    </details>
+    {en?<nav><a href={base+'/english/churiumovs-correspondence/'}>Churiumov’s correspondence</a>
+      {t && <a href={base+'/english/socion-tetrachotomies/'}>Socion tetrachotomies</a>}</nav>:t && <nav>
+      <a href={base+'/signs/tetrahotomii-masshtab/#scale-'+t.n}>4 масштаб</a><a href={base+'/signs/4-svezhak/#tetra-'+t.n}>Формула</a>
+      <a href={base+'/signs/dualnye-tetrahotomii-sociona/'}>Дуальность</a></nav>}
+  </>}
+  <small>{en?'Geometry':'Геометрия'} — <a href={source.url}>{info.title}</a>, <a href="https://sketchfab.com/Bayun">Bayun</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. {!original && (en?'Adapted with labels and colour coding.':'Добавлены подписи и цветовая разметка.')}</small>
+</div>
+<script>
+  import { drawSocion } from '../lib/draw-socion';
+  document.querySelectorAll<HTMLElement>('[data-socion]').forEach(drawSocion);
+</script>
+<style>
+.socion dl div{display:grid;grid-template-columns:5.5rem 1fr;gap:.6rem;margin:.5rem 0;font-size:.92rem}
+.socion dl dd{margin:0}
+.socion dt,.socion b{color:var(--sl-color-text-accent)}
+.socion .tools select{max-width:100%}
+.socion nav,.socion .tools{display:flex;gap:.6rem 1rem;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.socion nav a,.socion nav strong,.socion .tools>*{margin:0}
+.socion iframe{display:block;border:0;width:100%;aspect-ratio:16/10;min-height:325px;background:#120d22;border-radius:6px}
+.socion details{border:0;padding:0}
+.socion summary{cursor:pointer}
+.socion .stage{background:#100d20;color:#efeaff;border-radius:8px;overflow:hidden;border:1px solid #44365e}
+.stage canvas{display:block;width:100%;height:min(57vh,540px);max-height:100vw;min-height:295px;touch-action:none;cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.socion .tools{margin:0;padding:.75rem 1rem;gap:.5rem}
+.socion .tools>*{font:inherit;font-size:.9rem;padding:.4rem .6rem;background:#251c3a;color:#fff;border:1px solid #70618e;border-radius:5px;cursor:pointer}
+.socion output,.socion small{display:block;font-size:.875rem;line-height:1.5}
+.socion output{padding:0 1rem .85rem;margin:0;color:#d5c7f4}
+.socion .legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.65rem}
+.legend div{display:flex;align-items:center;gap:.6rem;font-size:.94rem;margin:0}
+.legend span{display:inline-block;width:2rem;height:1rem;border-radius:3px}
+.socion small{border-top:1px solid var(--sl-color-gray-5);padding-top:.8rem}
+</style>

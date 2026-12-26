@@ -1,0 +1,20 @@
+{
+  "socion-cube": {
+    "title": "Куб социона",
+    "description": "Восемь вершин и восемь малых кубиков в каждой вершине. На этой геометрии строятся схемы аспектона и функциона.",
+    "uid": "df93da026ea649dd99ff14d930701da0",
+    "url": "https://sketchfab.com/3d-models/socion-cube-df93da026ea649dd99ff14d930701da0"
+  },
+  "socion-hypercube": {
+    "title": "Гиперкуб социона",
+    "description": "Каждая из 16 групп соответствует ТИМу. Внутри каждой группы расположены 16 малых кубиков, которые кодируют Сщ и пятнадцать признаков АРП.",
+    "uid": "4a968d3d531744f7a5b0e354dda46dea",
+    "url": "https://sketchfab.com/3d-models/socion-hypercube-4a968d3d531744f7a5b0e354dda46dea"
+  },
+  "socion-meta-hypercube": {
+    "title": "Метагиперкуб социона",
+    "description": "Вложенные кубы показывают структуру на нескольких уровнях. Сопоставьте расположение крупных групп с гиперкубом социона.",
+    "uid": "f6373759b5b6413383255380141dc14e",
+    "url": "https://sketchfab.com/3d-models/socion-meta-hypercube-f6373759b5b6413383255380141dc14e"
+  }
+}

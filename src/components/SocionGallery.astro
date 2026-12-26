@@ -1,0 +1,62 @@
+---
+import originals from '../data/socion-originals.json';
+import { tetrachotomies as all } from '../data/tetrachotomies-scale.json';
+import text from '../data/socion-languages.json';
+import Language from './SocionLanguage.astro';
+interface Props { en?:boolean }
+const {en=false}=Astro.props;
+const lang=en?'en':'ru';
+const formula=(t:typeof all[number])=>en?t.U.slice(1).map(i=>text.signs[i]).reduce((s,v,i)=>s+(i===1?' = ':' × ')+v):t.h.split(' (')[0];
+const base = import.meta.env.BASE_URL.replace(/\/$/,'');
+const root = base + '/theory/formal/3d/' + (en?'en/':'');
+const pairs = all.filter(t=>t.n<t.dual).map(t=>[t,all.find(m=>m.n===t.dual)!]);
+const self = all.filter(t=>t.n===t.dual);
+---
+<div class="gallery" lang={lang}>
+  <Language en={en}/>
+  <p>{en?'Explore the models with English labels or select one of the 35 tetrachotomies. Rotate the diagram and focus on an individual type.':'Выберите модель с подписями или одну из 35 тетрахотомий. Вращайте схему и рассматривайте каждый ТИМ отдельно.'}</p>
+  <div class="bases">
+    {Object.entries(text.groups).map(([slug,group])=>
+      <a href={root+slug+'/'}>
+        <div class="sample" aria-hidden="true">{(slug==='functionon'?text.functions:group[lang].labels.slice(0,8)).map(v=><span>{v}</span>)}</div>
+        {group[lang].title}
+      </a>)}
+  </div>
+  <h2>{en?'Original models on Sketchfab':'Исходные модели на Sketchfab'}</h2>
+  <div class="bases">
+    {Object.entries(en?text.originals:originals).map(([slug,item],level)=>
+      <a href={root+slug+'/'}>
+        <svg viewBox="0 0 160 110" aria-hidden="true">
+          {Array.from({length:level+1},(_,i)=>(
+            <g transform={'translate(80 55) scale('+Math.pow(.6,i)+')'}>
+              <path d="M0 -50 55 -28 55 26 0 50 -55 26 -55 -28Z M-55 -28 0 -5 55 -28 M0 -5V50 M-55 26 0 5 55 26 M0 5V-50" stroke="#bca0ff" fill="none" stroke-width="1.6" />
+              {[[0,-50],[55,-28],[55,26],[0,50],[-55,26],[-55,-28],[0,-5],[0,5]].map(([x,y])=><circle cx={x} cy={y} r="3" fill="#efeaff"/>)}
+            </g>))}
+        </svg>
+        {item.title}
+      </a>)}
+  </div>
+  <h2>{en?'Dual tetrachotomies':'Дуальные тетрахотомии'}</h2>
+  <p>{en?"Each row pairs two tetrachotomies. Through Churiumov’s correspondence, the tetrad containing ILE in one model determines the four traits of the other.":"В каждой строке две связанные схемы. Тетрада ИЛЭ в одной задаёт четыре признака другой по горизонтальному соответствию Чурюмова."}</p>
+  {pairs.map(pair=><div class="pair">{pair.map(t=>
+    <a href={root+String(t.n).padStart(2,'0')+'/'}><b>{String(t.n).padStart(2,'0')}</b>{formula(t)}</a>)}</div>)}
+  <h2>{en?'Self-dual tetrachotomies':'Самодуальные тетрахотомии'}</h2>
+  {self.map(t=><div class="pair"><a href={root+t.n+'/'}><b>{t.n}</b>{formula(t)}</a></div>)}
+  {en?<p><a href={base+'/english/churiumovs-correspondence/'}>Churiumov’s correspondence</a> · <a href={base+'/english/socion-tetrachotomies/'}>Socion tetrachotomies</a></p>:<p><a href={base+'/signs/dualnye-tetrahotomii-sociona/'}>О дуальности тетрахотомий</a> · <a href={base+'/signs/tetrahotomii-masshtab/'}>Таблицы «4 масштаб»</a></p>}
+</div>
+<style>
+.gallery .sample{display:grid;grid-template-columns:repeat(4,1fr);width:100%;gap:3px;font:600 .75rem system-ui}
+.sample span{margin:0;padding:.45rem .05rem;background:#383054;color:#f6f3ff;border-radius:2px}
+.sample span:nth-child(4n+1){background:#294f97}
+@media(max-width:640px){.gallery .bases .sample{font-size:.63rem;gap:1px}.sample span{padding:.28rem 0}.gallery .bases a:has(.sample){grid-template-columns:100px 1fr}}
+.gallery .bases,.gallery .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+.gallery .bases{grid-template-columns:repeat(3,1fr)}
+.gallery .bases a{display:grid;justify-items:center;padding:1rem .3rem;background:#161128;color:#eee7ff;border:1px solid #514368;border-radius:7px;text-align:center;gap:.8rem;font-size:.91rem}
+.gallery svg{width:100%;max-width:145px}
+.gallery a{margin:0;text-decoration:none}
+.gallery .pair{border-bottom:1px solid var(--sl-color-gray-5);margin:0;padding:.4rem 0}
+.pair a{display:flex;gap:.8rem;align-items:baseline;padding:.45rem;color:var(--sl-color-white);font-size:.96rem}
+.pair b{font:500 .9rem monospace;color:var(--sl-color-text-accent)}
+.gallery a:hover{text-decoration:underline}
+@media(max-width:640px){.gallery .pair,.gallery .bases{grid-template-columns:1fr}.gallery .bases a{grid-template-columns:68px 1fr;align-items:center;justify-items:start;padding:.5rem}.gallery .pair{gap:0}}
+</style>

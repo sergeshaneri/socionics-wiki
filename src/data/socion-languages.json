@@ -1,0 +1,304 @@
+{
+  "types": [
+    "ILE",
+    "SEI",
+    "ESE",
+    "LII",
+    "EIE",
+    "LSI",
+    "SLE",
+    "IEI",
+    "LIE",
+    "ESI",
+    "SEE",
+    "ILI",
+    "IEE",
+    "SLI",
+    "LSE",
+    "EII"
+  ],
+  "signs": [
+    "Ex",
+    "E/I",
+    "Cf/Fs",
+    "N/S",
+    "Dem/Ar",
+    "Pos/Neg",
+    "Yld/Obs",
+    "L/Eth",
+    "Sub/Obj",
+    "Con/Em",
+    "Prc/Res",
+    "Q/D",
+    "Jud/Dec",
+    "Tac/Str",
+    "Irr/Rat",
+    "Sta/Dyn"
+  ],
+  "fullSigns": [
+    "Existence",
+    "Extraversion / Introversion",
+    "Carefree / Farsighted",
+    "Intuition / Sensing",
+    "Democracy / Aristocracy",
+    "Positivism / Negativism",
+    "Yielding / Obstinate",
+    "Logic / Ethics",
+    "Subjectivism / Objectivism",
+    "Constructivism / Emotivism",
+    "Process / Result",
+    "Questimism / Declatimism",
+    "Judicious / Decisive",
+    "Tactics / Strategy",
+    "Irrationality / Rationality",
+    "Static / Dynamic"
+  ],
+  "originals": {
+    "socion-cube": {
+      "title": "Socion cube",
+      "description": "Eight clusters of eight cubes form the basis of the Aspecton and Functionon models."
+    },
+    "socion-hypercube": {
+      "title": "Socion hypercube",
+      "description": "Each of the 16 groups represents one type. Its 16 cubes encode Existence and the 15 Reinin dichotomies."
+    },
+    "socion-meta-hypercube": {
+      "title": "Socion metahypercube",
+      "description": "Explore the nested cubes and compare the positions of their outer groups with the socion hypercube."
+    }
+  },
+  "groups": {
+    "aspecton": {
+      "ru": {
+        "title": "Аспектон",
+        "labels": [
+          "ЧИ",
+          "БС",
+          "ЧЭ",
+          "БЛ",
+          "ЧЛ",
+          "БЭ",
+          "ЧС",
+          "БИ"
+        ],
+        "key": "aspecton-ru",
+        "signs": [
+          "Сщ",
+          "Верт",
+          "Дт/Бт",
+          "От/Вл",
+          "Аф/Гм",
+          "−яв/яв",
+          "Наль",
+          "Таль"
+        ],
+        "fullSigns": [
+          "Существование",
+          "Экстравертные / Интровертные",
+          "Ценности Дельты / Беты",
+          "Отвлечённые / Вовлечённые",
+          "Ценности Альфы / Гаммы",
+          "Неявные / Явные",
+          "Иррациональные / Рациональные",
+          "Статические / Динамические"
+        ]
+      },
+      "en": {
+        "title": "Aspecton",
+        "labels": [
+          "Ne",
+          "Si",
+          "Fe",
+          "Ti",
+          "Te",
+          "Fi",
+          "Se",
+          "Ni"
+        ],
+        "key": "aspecton-en",
+        "signs": [
+          "Ex",
+          "E/I",
+          "Δ/β",
+          "Det/Att",
+          "α/γ",
+          "Imp/Exp",
+          "Irr/Rat",
+          "Sta/Dyn"
+        ],
+        "fullSigns": [
+          "Existence",
+          "Extraverted / Introverted",
+          "Delta / Beta values",
+          "Detached / Attached",
+          "Alpha / Gamma values",
+          "Implicit / Explicit",
+          "Irrational / Rational",
+          "Static / Dynamic"
+        ]
+      }
+    },
+    "functionon": {
+      "ru": {
+        "title": "Функцион",
+        "labels": [
+          "Программная",
+          "Суггестивная",
+          "Активационная",
+          "Творческая",
+          "Фоновая",
+          "Болевая",
+          "Ролевая",
+          "Ограничительная"
+        ],
+        "key": "functionon-ru",
+        "signs": [
+          "Сщ",
+          "Верт",
+          "Оц/Сит",
+          "Силь/Сб",
+          "Вб/Лб",
+          "Ин/Кт",
+          "Наль",
+          "Таль"
+        ],
+        "fullSigns": [
+          "Существование",
+          "Экстравертные / Интровертные",
+          "Оценочные / Ситуативные",
+          "Сильные / Слабые",
+          "Вербальные / Лаборные",
+          "Инертные / Контактные",
+          "Акцептные / Продуктивные",
+          "Ментальные / Витальные"
+        ]
+      },
+      "en": {
+        "title": "Functionon",
+        "labels": [
+          "Program",
+          "Suggestive",
+          "Activating",
+          "Creative",
+          "Background",
+          "Vulnerable",
+          "Role",
+          "Restrictive"
+        ],
+        "key": "functionon-en",
+        "signs": [
+          "Ex",
+          "Bld/Cau",
+          "Eval/Sit",
+          "Str/Wk",
+          "V/NV",
+          "In/Con",
+          "Acc/Pro",
+          "M/V"
+        ],
+        "fullSigns": [
+          "Existence",
+          "Bold / Cautious",
+          "Evaluatory / Situational",
+          "Strong / Weak",
+          "Verbal / Non-verbal",
+          "Inert / Contact",
+          "Accepting / Producing",
+          "Mental / Vital"
+        ]
+      }
+    },
+    "types": {
+      "ru": {
+        "title": "Социон · 16 ТИМов",
+        "labels": [
+          "ИЛЭ",
+          "СЭИ",
+          "ЭСЭ",
+          "ЛИИ",
+          "ЭИЭ",
+          "ЛСИ",
+          "СЛЭ",
+          "ИЭИ",
+          "ЛИЭ",
+          "ЭСИ",
+          "СЭЭ",
+          "ИЛИ",
+          "ИЭЭ",
+          "СЛИ",
+          "ЛСЭ",
+          "ЭИИ"
+        ],
+        "key": "types-ru",
+        "signs": [
+          "Сщ",
+          "Верт",
+          "Бс/Пр",
+          "Ин/Сн",
+          "Дм/Ар",
+          "+/-",
+          "Ус/Уп",
+          "Лг/Эт",
+          "Сб/Об",
+          "Кн/Эм",
+          "Пц/Рз",
+          "?/!",
+          "Рс/Рш",
+          "Тк/Ст",
+          "Наль",
+          "Таль"
+        ]
+      },
+      "en": {
+        "title": "Socion · 16 types",
+        "labels": [
+          "ILE",
+          "SEI",
+          "ESE",
+          "LII",
+          "EIE",
+          "LSI",
+          "SLE",
+          "IEI",
+          "LIE",
+          "ESI",
+          "SEE",
+          "ILI",
+          "IEE",
+          "SLI",
+          "LSE",
+          "EII"
+        ],
+        "key": "types-en",
+        "signs": [
+          "Ex",
+          "E/I",
+          "Cf/Fs",
+          "N/S",
+          "Dem/Ar",
+          "Pos/Neg",
+          "Yld/Obs",
+          "L/Eth",
+          "Sub/Obj",
+          "Con/Em",
+          "Prc/Res",
+          "Q/D",
+          "Jud/Dec",
+          "Tac/Str",
+          "Irr/Rat",
+          "Sta/Dyn"
+        ]
+      }
+    }
+  },
+  "functions": [
+    1,
+    5,
+    6,
+    2,
+    8,
+    4,
+    3,
+    7
+  ]
+}

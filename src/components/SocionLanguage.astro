@@ -1,0 +1,16 @@
+---
+interface Props {en:boolean; slug?:string}
+const {en,slug=''}=Astro.props;
+const root=import.meta.env.BASE_URL.replace(/\/$/,'')+'/theory/formal/3d/';
+---
+<div class="languages" role="group" aria-label={en?'Language':'Язык'}>
+  {['ru','en'].map(lang=><a lang={lang} hreflang={lang}
+    href={root+(lang==='en'?'en/':'')+(slug?slug+'/':'')}
+    aria-current={(lang==='en')===en?'page':undefined}>{lang.toUpperCase()}</a>)}
+</div>
+<style>
+.languages{display:inline-flex;align-items:center;border:1px solid var(--sl-color-gray-4);border-radius:.4rem;overflow:hidden;margin:0}
+.languages a{display:block;margin:0;padding:.4rem .9rem;font-size:.9rem;font-weight:600;line-height:1.4;text-decoration:none}
+.languages a[aria-current]{background:var(--sl-color-text-accent);color:var(--sl-color-black)}
+.languages a:hover{text-decoration:underline}
+</style>

@@ -40,6 +40,7 @@ export function buildTheoryNavigation() {
     group('Модель А, симметрии и интертипные отношения',take(e=>folder(e,'functions')||folder(e,'relations')||contains(e,/\/(?:cikly-perestanovok|simmetrii-i|sistemy-imprimitivnosti|ehkstensivnye|markdown-tablicy|svyaz-yumpov)/))),
     group('Теория сплетения и гиперкомплексные структуры',take(e=>contains(e,/\/(?:teoriya-spleteniya|doklad-teoriya-spleteniya|zagadka-spletennosti|giperkompleksnaya)/))),
     group('Исследовательский корпус и доклады',take(()=>true)),
+    group('3D-модели',take(e=>folder(e,'theory/formal/3d')),'theory/formal/3d'),
     group('Черновики',formal.filter(e=>is(e,'draft')))
   ];
   const meta=all.filter(e=>is(e,'meta')&&folder(e,'theory')&&!is(e,'formal')&&!is(e,'applied'));
