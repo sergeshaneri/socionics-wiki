@@ -118,7 +118,7 @@ democrat
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -142,7 +142,7 @@ democrat
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -164,7 +164,7 @@ Extravert formula
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -670,7 +670,7 @@ Democrat equivalence
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -686,7 +686,7 @@ Democrat equivalence
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -702,7 +702,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -718,7 +718,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1191,7 +1191,7 @@ Democrat equivalence
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1207,7 +1207,7 @@ Democrat equivalence
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1223,7 +1223,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1239,7 +1239,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1687,7 +1687,7 @@ dm/ar alternating
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1701,7 +1701,7 @@ dm/ar alternating
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1715,7 +1715,7 @@ dm/ar alternating
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1729,7 +1729,7 @@ dm/ar alternating
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1772,7 +1772,7 @@ democrat
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1788,7 +1788,7 @@ democrat
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1802,7 +1802,7 @@ democrat
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1816,7 +1816,7 @@ democrat
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1871,7 +1871,7 @@ Democrat equivalences
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1893,7 +1893,7 @@ Democrat equivalences
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1915,7 +1915,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1937,7 +1937,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -1982,7 +1982,7 @@ Democrat  equivalence
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -2006,7 +2006,7 @@ Democrat  equivalence
 
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -2030,7 +2030,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 
@@ -2054,7 +2054,7 @@ Aristocrat equivalence
 
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**14** \~ **23** \~ **58** \~ **67** \| vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **46** \| long vertical)
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**16** \~ **25** \~ **38** \~ **47** \| long vertical)
 
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**18** \~ **27** \~ **36** \~ **45** \| dimension)
 

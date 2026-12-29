@@ -4,6 +4,8 @@ description: "Octa chotomies 8"
 categories: [meta]
 ---
 
+> Working edition: the missing numerical formulas were supplemented from the corrected Russian text (10 October 2026) and checked against the 16 Model A assignments. The reconstructed parts remain subject to authorial review.
+
  \\Inf 3 \- Aspecton \- H8 matrix is a prototype of octotomies
 
 Socion
@@ -60,11 +62,23 @@ Democrat equivalence
 Result sequence  
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitact)
 
+### **— EIE LSI —**
+
+\[**Fe Ti** | beta alpha rational\] → (**1 5** | accepting verbal evaluatory)    
+\[**Te Fi** | delta gamma rational\] → (**3 7** | accepting labor situational)    
+\[**Ne Si** | delta alpha irrational\] → (**4 8** | producing labor evaluatory)    
+\[**Se Ni** | beta gamma irrational\] → (**2 6** | producing verbal situational)  
+\[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)    
+\[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)    
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Si Fi**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)    
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)  
+\[**Ne Ni** \> **Te Ti** \> **Se Si** \> **Fe Fi** | macroaspects\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitacts)  
+
 — **SLE IEI** —  
-\[**Fe Ti** | beta alpha rational\] → (**1 5** | accepting valued evaluatory)  
-\[**Se Ni** | beta gamma irrational\] → (**3 7** | accepting subdued situational)  
-\[**Ne Si** | delta alpha irrational\] → (**4 8** | producing subdued evaluatory)  
-\[**Te Fi** | delta gamma rational\] → (**2 6** | producing valued situational)
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | accepting valued evaluatory)  
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | accepting subdued situational)  
+\[**Te Fi** | delta gamma rational\] → (**4 8** | producing subdued evaluatory)  
+\[**Fe Ti** | beta alpha rational\] → (**2 6** | producing valued situational)
 
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
@@ -91,10 +105,10 @@ Result sequence
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitact)
 
 — **SEE ILI** —  
-\[**Te Fi** | delta gamma rational\] → (**1 5** | accepting valued evaluatory)  
-\[**Se Ni** | beta gamma irrational\] → (**2 6** | producing valued situational)  
-\[**Fe Ti** | beta alpha rational\] → (**3 7** | accepting subdued situational)  
-\[**Ne Si** | delta alpha irrational\] → (**4 8** | producing subdued evaluatory)
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | accepting valued evaluatory)  
+\[**Te Fi** | delta gamma rational\] → (**2 6** | producing valued situational)  
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | accepting subdued situational)  
+\[**Fe Ti** | beta alpha rational\] → (**4 8** | producing subdued evaluatory)
 
 Democrat equivalence  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
@@ -121,10 +135,10 @@ Result sequence
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**1 7** \> **2 8** \> **3 5** \> **4 6** | semitact)
 
 — **LSE EII** —  
-\[**Ne Si** | delta alpha irrational\] → (**1 5** | accepting valued evaluatory)  
-\[**Te Fi** | delta gamma rational\] → (**2 6** | producing valued situational)  
-\[**Se Ni** | beta gamma irrational\] → (**3 7** | accepting subdued situational)  
-\[**Fe Ti** | beta alpha rational\] → (**4 8** | producing subdued evaluatory)
+\[**Te Fi** | delta gamma rational\] → (**1 5** | accepting valued evaluatory)  
+\[**Ne Si** | delta alpha irrational\] → (**2 6** | producing valued situational)  
+\[**Fe Ti** | beta alpha rational\] → (**3 7** | accepting subdued situational)  
+\[**Se Ni** | beta gamma irrational\] → (**4 8** | producing subdued evaluatory)
 
 Aristocrat equivalence  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
@@ -206,11 +220,11 @@ Negativist equivalence
 
 ## **— LSI IEI —**
 
-\[**Fe Se** | extraverted beta involved\] → (**1 6** | bold valued inert)  
-\[**Ti Ni** | introverted beta abstract\] → (**2 5** | cautious valued contact)
+\[**Ti Ni** | introverted beta abstract\] → (**1 6** | bold valued inert)  
+\[**Fe Se** | extraverted beta involved\] → (**2 5** | cautious valued contact)
 
 \[**Ne Te** | extraverted delta abstract\] → (**4 7** | cautious subdued inert)  
-\[**Fi Si** | introverted delta involved\] → (**1 3** | bold subdued contact)
+\[**Fi Si** | introverted delta involved\] → (**3 8** | bold subdued contact)
 
 **Aristocrat Equivalence:**  
 \[**Ne Fi \~ Se Ti \~ Si Te \~ Ni Fe**\] → (**1 2 \~ 3 4 \~ 5 6 \~ 7 8** | horizontal)  
@@ -242,8 +256,8 @@ Negativist equivalence
 
 ### **— ESI ILI —**
 
-\[**Te Se** | extraverted gamma explicit\] → (**1 6** | bold valued inert)  
-\[**Fi Ni** | introverted gamma implicit\] → (**2 5** | cautious valued contact)
+\[**Fi Ni** | introverted gamma implicit\] → (**1 6** | bold valued inert)  
+\[**Te Se** | extraverted gamma explicit\] → (**2 5** | cautious valued contact)
 
 \[**Ti Si** | introverted alpha explicit\]→ (**3 8** | bold subdued contact)  
 \[**Ne Fe** | extraverted alpha implicit\]→ (**4 7** | cautious subdued inert)
@@ -322,7 +336,7 @@ static/dynamic
 
 **Democrat Equivalence:**  
 \[**Ne Ti \~ Se Fi \~ Si Fe \~ Ni Te**\] → (**1 2 \~ 3 4 \~ 5 6 \~ 7 8** | horizontal)  
-\[**Ne Fi \~ Se Ti \~ Si Te \~ Ni Te**\] → (**1 4 \~ 2 3 \~ 5 8 \~ 6 7** | vertical)  
+\[**Ne Fi \~ Se Ti \~ Si Te \~ Ni Fe**\] → (**1 4 \~ 2 3 \~ 5 8 \~ 6 7** | vertical)  
 \[**Ne Fe \~ Ti Si \~ Se Te \~ Fi Ni**\] → (**1 6 \~ 2 5 \~ 3 8 \~ 4 7** | long vertical)  
 \[**Ne Te \~ Ti Ni \~ Se Fe \~ Fi Si**\] → (**1 8 \~ 2 7 \~ 3 6 \~ 4 5** | dimension)
 
@@ -967,8 +981,8 @@ declaring equivalence
 \[**Ne Ni** | Implicit Abstract Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Se Si** | Explicit Involved Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Ti Fe** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Fe Ti** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
 
 positivist  
 \[**Ne Te** \~ **Fe Se** \~ **Si Ti** \~ **Fi Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -983,8 +997,8 @@ declaring equivalence
 \[**Se Si** | Explicit Involved Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Ti Fe** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Fe Ti** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
 
 negativist  
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -999,8 +1013,8 @@ Asking equivalence
 \[**Se Si** | Explicit Involved Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Ti Fe** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Fe Ti** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
 
 positivist  
 \[**Ne Te** \~ **Fe Se** \~ **Si Ti** \~ **Fi Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -1015,8 +1029,8 @@ declaring equivalence
 \[**Ne Ni** | Implicit Abstract Irrational\] →  (**4 6 |** weak inert producing**)**  
 \[**Se Si** | Explicit Involved Irrational\] → (**2 8 |** strong contact producing)
 
-\[**Ti Fe** | beta alpha rational\] →  (**1 5** | Evaluatory Valued Accepting)  
-\[**Te Fi** | delta gamma rational\] → (**3 7** | Situational Subdued Accepting)
+\[**Te Fi** | delta gamma rational\] →  (**1 5** | Evaluatory Valued Accepting)  
+\[**Fe Ti** | beta alpha rational\] → (**3 7** | Situational Subdued Accepting)
 
 negativist  
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] → (**1 8** \~ **2 5** \~ **3 6** \~ **4 7**)  
@@ -1084,6 +1098,12 @@ Yielding/obstinate
 
 ## **— ILE LIE —**
 
+\[**Ne Te** | extraverted delta abstract\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Ni Ti** | introverted beta abstract\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Se Fe** | extraverted beta involved\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Si Fi** | introverted delta involved\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
+
 **\[Ne Te |** Extraverted Delta Abstract\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Ni Ti** |  Introverted Beta Abstract\] → (3 dimension | **2 7** | Cautious Situative Strong)  
 **\[Se Fe** | Extraverted Beta Involved\] → (2 dimension | **3 6** | Bold Sitative Weak)  
@@ -1101,6 +1121,12 @@ positivist
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] →  (**1 6** \~ **2 7** \~ **3 8** \~ **4 5**)
 
 ## **— SEI ESI —**
+
+\[**Si Fi** | introverted delta involved\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Se Fe** | extraverted beta involved\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Ni Ti** | introverted beta abstract\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Ne Te** | extraverted delta abstract\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
 
 **\[Si Fi |** Introverted Delta Involved\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Se Fe** | Extraverted Beta Involved\] → (3 dimension | **2 7** | Cautious Situative Strong)  
@@ -1120,6 +1146,12 @@ negativist
 
 ## **— ESE SEE —**
 
+\[**Se Fe** | extraverted beta involved\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Si Fi** | introverted delta involved\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Ne Te** | extraverted delta abstract\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Ni Ti** | introverted beta abstract\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
+
 **\[Se Fe** | Extraverted Beta Involved\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Si Fi |** Introverted Delta Involved\] → (3 dimension | **2 7** | Cautious Situative Strong)  
 **\[Ne Te |** Extraverted Delta Abstract\] → (2 dimension | **3 6** | Bold Sitative Weak)  
@@ -1137,6 +1169,12 @@ positivist
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] →  (**1 6** \~ **2 7** \~ **3 8** \~ **4 5**)
 
 ## **— LII ILI —**
+
+\[**Ni Ti** | introverted beta abstract\] → (dimension 4 | **1 8** | extraverted evaluatory strong)    
+\[**Ne Te** | extraverted delta abstract\] → (dimension 3 | **2 7** | introverted situational strong)    
+\[**Si Fi** | introverted delta involved\] → (dimension 2 | **3 6** | extraverted situational weak)    
+\[**Se Fe** | extraverted beta involved\] → (dimension 1 | **4 5** | introverted evaluatory weak)  
+
 
 **\[Ni Ti** |  Introverted Beta Abstract\] → (4 dimension | **1 8** | Bold Evaluatory Strong)  
 **\[Ne Te |** Extraverted Delta Abstract\] → (3 dimension | **2 7** | Cautious Situative Strong)  
@@ -1467,7 +1505,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 positivist  
@@ -1492,7 +1530,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 negativist  
@@ -1517,7 +1555,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 negativist  
@@ -1542,7 +1580,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 positivist  
@@ -1567,7 +1605,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 negativist  
@@ -1592,7 +1630,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 positivist  
@@ -1625,7 +1663,7 @@ irrational/rational
 ## **— ILE ILI —**
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ti Te |** abstract explicit rational\] → **(2 8 |** strong contact producing)  
 \[**Fe Fi |** involved implicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1634,7 +1672,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1653,7 +1691,7 @@ Tactics constructivist partition:
 ## **— SEI SEE—**
 
 \[**Se Si** | Explicit Involved Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Fe Fi |** involved implicit rational\] → **(2 8 |** strong contact producing)  
 \[**Ti Te |** abstract explicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1662,7 +1700,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1671,7 +1709,7 @@ process sequence
 ## **— ESE ESI —**
 
 \[**Fe Fi |** involved implicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Se Si** | Explicit Involved Irrational\]→ **(2 8 |** strong contact producing)  
 \[**Ne Ni** | Implicit Abstract Irrational\]**→ (4 6 |** weak inert producing**)**
@@ -1680,7 +1718,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1689,7 +1727,7 @@ Result sequence
 ## **— LII LIE —**
 
 \[**Ti Te |** abstract explicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → **(2 8 |** strong contact producing)  
 \[**Se Si** | Explicit Involved Irrational\] **→ (4 6 |** weak inert producing**)**
@@ -1698,7 +1736,7 @@ democrat equivalence
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1707,7 +1745,7 @@ Result sequence
 ## **— EIE EII —**
 
 \[**Fe Fi |** involved implicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Ti Te |** abstract explicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → **(2 8 |** strong contact producing)  
 \[**Se Si** | Explicit Involved Irrational\] **→ (4 6 |** weak inert producing**)**
@@ -1716,7 +1754,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1725,7 +1763,7 @@ process sequence
 ## **— LSI LSE —**
 
 \[**Ti Te |** abstract explicit rational\] → (**1 7** | Inert Strong accepting)  
-\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Producing)
+\[**Fe Fi |** involved implicit rational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Se Si** | Explicit Involved Irrational\]→ **(2 8 |** strong contact producing)  
 \[**Ne Ni** | Implicit Abstract Irrational\]**→ (4 6 |** weak inert producing**)**
@@ -1734,7 +1772,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 process sequence  
@@ -1743,7 +1781,7 @@ process sequence
 ## **— SLE SLI —**
 
 \[**Se Si** | Explicit Involved Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Ne Ni** | Implicit Abstract Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Ti Te |** abstract explicit rational\] → **(2 8 |** strong contact producing)  
 \[**Fe Fi |** involved implicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1752,7 +1790,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1761,7 +1799,7 @@ Result sequence
 ## **— IEI IEE —**
 
 \[**Ne Ni** | Implicit Abstract Irrational\] → (**1 7** | Inert Strong accepting)  
-\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Producing)
+\[**Se Si** | Explicit Involved Irrational\] → (**3 5** | Contact Weak Accepting)
 
 \[**Fe Fi |** involved implicit rational\] → **(2 8 |** strong contact producing)  
 \[**Ti Te |** abstract explicit rational\] **→ (4 6 |** weak inert producing**)**
@@ -1770,7 +1808,7 @@ Aristocrat equivalence
 \[**Ne Fi** \~ **Se Ti** \~ **Si Te** \~ **Ni Fe**\] → (**1 2** \~ **3 4** \~ **5 6** \~ **7 8** | horizontal)  
 \[**Ne Ti** \~ **Se Fi** \~ **Si Fe** \~ **Ni Te**\] → (**1 4** \~ **2 3** \~ **5 8** \~ **6 7** | vertical)
 
-\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 6** | long vertical)  
+\[**Ne Te** \~ **Ti Ni** \~ **Se Fe** \~ **Fi Si**\] → (**1 6** \~ **2 5** \~ **3 8** \~ **4 7** | long vertical)  
 \[**Ne Fe** \~ **Ti Si** \~ **Se Te** \~ **Fi Ni**\] → (**1 8** \~ **2 7** \~ **3 6** \~ **4 5** | dimension)
 
 Result sequence  
@@ -1807,17 +1845,73 @@ static/dynamic
 
 — SEI SLI —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**5** | introverted evaluatory weak verbal contact accepting vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**1** | extraverted evaluatory strong verbal inert accepting mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**7** | introverted situational strong labor inert accepting vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**3** | extraverted situational weak labor contact accepting mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**2 4** | introverted producing mental)    
+\[**Ti Fi** | introverted rational static\] → (**6 8** | extraverted producing vital)    
+
+
 — ESE LSE —
+
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**1 3** | extraverted accepting mental)    
+\[**Ti Fi** | introverted rational static\] → (**5 7** | introverted accepting vital)    
+
 
 — LII EII —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Fe Te** | extraverted rational dynamic\] → (**5 7** | introverted accepting vital)    
+\[**Ti Fi** | introverted rational static\] → (**1 3** | extraverted accepting mental)    
+
+
 — EIE LIE —
+
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**1 3** | extraverted accepting mental)    
+\[**Ti Fi** | introverted rational static\] → (**5 7** | introverted accepting vital)    
+
 
 — LSI ESI —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**4** | introverted evaluatory weak labor inert producing mental)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**8** | extraverted evaluatory strong labor contact producing vital)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**2** | introverted situational strong verbal contact producing mental)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**6** | extraverted situational weak verbal inert producing vital)    
+\[**Fe Te** | extraverted rational dynamic\] → (**5 7** | introverted accepting vital)    
+\[**Ti Fi** | introverted rational static\] → (**1 3** | extraverted accepting mental)    
+
+
 — SLE SEE —
 
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**3** | extraverted situational weak labor contact accepting mental)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**7** | introverted situational strong labor inert accepting vital)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**1** | extraverted evaluatory strong verbal inert accepting mental)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**5** | introverted evaluatory weak verbal contact accepting vital)    
+\[**Fe Te** | extraverted rational dynamic\] → (**6 8** | extraverted producing vital)    
+\[**Ti Fi** | introverted rational static\] → (**2 4** | introverted producing mental)    
+
+
 — IEI ILI —
+
+\[**Ne** | extraverted delta abstract alpha implicit irrational static\] → (**7** | introverted situational strong labor inert accepting vital)    
+\[**Si** | introverted delta involved alpha explicit irrational dynamic\] → (**3** | extraverted situational weak labor contact accepting mental)    
+\[**Se** | extraverted beta involved gamma explicit irrational static\] → (**5** | introverted evaluatory weak verbal contact accepting vital)    
+\[**Ni** | introverted beta abstract gamma implicit irrational dynamic\] → (**1** | extraverted evaluatory strong verbal inert accepting mental)    
+\[**Fe Te** | extraverted rational dynamic\] → (**2 4** | introverted producing mental)    
+\[**Ti Fi** | introverted rational static\] → (**6 8** | extraverted producing vital)    
+
 
 # 14\. Semidual
 
@@ -1853,17 +1947,87 @@ Asking equivalence
 
 — SEI IEE —
 
+\[**Ne Si** | delta alpha irrational\] → (**1 5** | evaluatory verbal accepting)    
+\[**Se Ni** | beta gamma irrational\] → (**3 7** | situational labor accepting)    
+\[**Fe Fi** | involved implicit rational\] → (**2 8** | strong contact producing)    
+\[**Ti Te** | abstract explicit rational\] → (**4 6** | weak inert producing)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
+
 — ESE EII —
+
+\[**Ne Si** | delta alpha irrational\] → (**2 6** | situational verbal producing)    
+\[**Se Ni** | beta gamma irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Fe Fi** | involved implicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
 
 — LII LSE —
 
+\[**Ne Si** | delta alpha irrational\] → (**2 6** | situational verbal producing)    
+\[**Se Ni** | beta gamma irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Fe Fi** | involved implicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+
+
 — EIE ESI —
+
+\[**Ne Si** | delta alpha irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Se Ni** | beta gamma irrational\] → (**2 6** | situational verbal producing)    
+\[**Fe Fi** | involved implicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+
 
 — LSI LIE —
 
+\[**Ne Si** | delta alpha irrational\] → (**4 8** | evaluatory labor producing)    
+\[**Se Ni** | beta gamma irrational\] → (**2 6** | situational verbal producing)    
+\[**Fe Fi** | involved implicit rational\] → (**3 5** | weak contact accepting)    
+\[**Ti Te** | abstract explicit rational\] → (**1 7** | strong inert accepting)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
+
 — SLE ILI —
 
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | situational labor accepting)    
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | evaluatory verbal accepting)    
+\[**Fe Fi** | involved implicit rational\] → (**4 6** | weak inert producing)    
+\[**Ti Te** | abstract explicit rational\] → (**2 8** | strong contact producing)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+
+
 — IEI SEE —
+
+\[**Ne Si** | delta alpha irrational\] → (**3 7** | situational labor accepting)    
+\[**Se Ni** | beta gamma irrational\] → (**1 5** | evaluatory verbal accepting)    
+\[**Fe Fi** | involved implicit rational\] → (**2 8** | strong contact producing)    
+\[**Ti Te** | abstract explicit rational\] → (**4 6** | weak inert producing)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ti \~ Si Te \~ Fe Ni \~ Fi Se**\] → (**1 2 \~ 3 4 \~ 5 8 \~ 6 7**)    
+\[**Ne Fi \~ Si Fe \~ Ti Se \~ Te Ni**\] → (**1 4 \~ 2 3 \~ 5 6 \~ 7 8**)    
+
 
 # 15\. Shtirliz
 
@@ -2051,6 +2215,10 @@ static/dynamic
 
 ## **— ILE EII —**
 
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Te Ti** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+
+
 \[**Ne Ti Se Fi** | static\] → (**1 2 3 4**  | mental)  
 \[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)
 
@@ -2071,6 +2239,10 @@ Positivist equivalence
 \[**Ne Fe** \~ **Te Se** \~ **Si Fi** \~ **Ti Ni**\] →  (**16** \~ **27** \~ **38** \~ **45**)
 
 ## **— SEI LSE —**
+
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Te Ti** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+
 
 \[**Si Fe Te Ni** | dynamic\]  → (**1 2 3 4**  | mental)  
 \[**Ne Ti Se Fi** | static\] → (**5 6 7 8** | vital)
@@ -2093,18 +2265,107 @@ Process sequence
 
 — ESE SLI —
 
+\[**Ne Ti Fi Se** | static\] → (**5 6 7 8** | vital)    
+\[**Si Fe Te Ni** | dynamic\] → (**1 2 3 4** | mental)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**3 4 5 6** | weak)    
+\[**Si Se** | involved explicit irrational\] → (**1 2 7 8** | strong)    
+\[**Ne Si** | delta alpha irrational\] → (**1 2 5 6** | verbal)    
+\[**Se Ni** | beta gamma irrational\] → (**3 4 7 8** | labor)    
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Ti Te** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+
+
 Result sequence  
 \[**Ne Ni** \> **Fe Fi** \> **Se Si** \> **Te Ti** | Faculty\] → (**17** \> **28** \> **35** \> **46** | semitact)
 
 — LII IEE —
 
+\[**Ne Ti Fi Se** | static\] → (**1 2 3 4** | mental)    
+\[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**1 2 7 8** | strong)    
+\[**Si Se** | involved explicit irrational\] → (**3 4 5 6** | weak)    
+\[**Ne Si** | delta alpha irrational\] → (**1 2 5 6** | verbal)    
+\[**Se Ni** | beta gamma irrational\] → (**3 4 7 8** | labor)    
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Ti Te** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ni \> Fe Fi \> Se Si \> Te Ti** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
+
 — EIE ILI —
+
+\[**Ne Ti Fi Se** | static\] → (**5 6 7 8** | vital)    
+\[**Si Fe Te Ni** | dynamic\] → (**1 2 3 4** | mental)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**1 2 7 8** | strong)    
+\[**Si Se** | involved explicit irrational\] → (**3 4 5 6** | weak)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Ti Te** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ni \> Te Ti \> Se Si \> Fe Fi** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
 
 — LSI SEE —
 
+\[**Ne Ti Fi Se** | static\] → (**1 2 3 4** | mental)    
+\[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)    
+\[**Te Fi** | delta gamma rational\] → (**2 3 6 7** | situational)    
+\[**Fe Ti** | beta alpha rational\] → (**1 4 5 8** | evaluatory)    
+\[**Ne Ni** | abstract implicit irrational\] → (**3 4 5 6** | weak)    
+\[**Si Se** | involved explicit irrational\] → (**1 2 7 8** | strong)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Ti Te** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ni \> Te Ti \> Se Si \> Fe Fi** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
+
 — SLE ESI —-
 
+\[**Ne Ti Fi Se** | static\] → (**1 2 3 4** | mental)    
+\[**Si Fe Te Ni** | dynamic\] → (**5 6 7 8** | vital)    
+\[**Te Fi** | delta gamma rational\] → (**1 4 5 8** | evaluatory)    
+\[**Fe Ti** | beta alpha rational\] → (**2 3 6 7** | situational)    
+\[**Ne Ni** | abstract implicit irrational\] → (**3 4 5 6** | weak)    
+\[**Si Se** | involved explicit irrational\] → (**1 2 7 8** | strong)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**1 4 6 7** | inert)    
+\[**Ti Te** | abstract explicit rational\] → (**2 3 5 8** | contact)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Ni \> Fe Fi \> Se Si \> Te Ti** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
+
 — IEI LIE —
+
+\[**Ne Ti Fi Se** | static\] → (**5 6 7 8** | vital)    
+\[**Si Fe Te Ni** | dynamic\] → (**1 2 3 4** | mental)    
+\[**Te Fi** | delta gamma rational\] → (**1 4 5 8** | evaluatory)    
+\[**Fe Ti** | beta alpha rational\] → (**2 3 6 7** | situational)    
+\[**Ne Ni** | abstract implicit irrational\] → (**1 2 7 8** | strong)    
+\[**Si Se** | involved explicit irrational\] → (**3 4 5 6** | weak)    
+\[**Ne Si** | delta alpha irrational\] → (**3 4 7 8** | labor)    
+\[**Se Ni** | beta gamma irrational\] → (**1 2 5 6** | verbal)    
+\[**Fe Fi** | involved implicit rational\] → (**2 3 5 8** | contact)    
+\[**Ti Te** | abstract explicit rational\] → (**1 4 6 7** | inert)    
+\[**Ne Te \~ Fe Se \~ Si Ti \~ Fi Ni**\] → (**1 8 \~ 2 5 \~ 3 6 \~ 4 7**)    
+\[**Ne Fe \~ Te Se \~ Si Fi \~ Ti Ni**\] → (**1 6 \~ 2 7 \~ 3 8 \~ 4 5**)    
+\[**Ne Ni \> Fe Fi \> Se Si \> Te Ti** | macroaspects\] → (**1 7 \> 2 8 \> 3 5 \> 4 6** | semitacts)  
+
 
 [image1]: /images/extracted/octa-chotomies-8/img-01-idcygc.png
 
