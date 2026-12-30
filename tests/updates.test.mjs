@@ -11,15 +11,15 @@ async function page(path) {
 
 test('home lists a dated release after the hub cards', async () => {
   const html = await page('/');
-  assert.ok(html.includes('Две работы Чурюмова о строгой упорядоченности социона'));
-  assert.ok(html.includes('/updates/2026-12-24-tosus/'));
-  assert.ok(html.indexOf('Две работы Чурюмова о строгой упорядоченности социона') > html.indexOf('Методика типирования'));
+  assert.ok(html.includes('Математическая соционика с ИИ'));
+  assert.ok(html.includes('/updates/2026-12-30-matematicheskaya-socionika-ii/'));
+  assert.ok(html.indexOf('Математическая соционика с ИИ') > html.indexOf('Методика типирования'));
 });
 
 test('article right sidebar links to the release', async () => {
   const html = await page('/relations/зеркальные-отношения/');
   assert.ok(html.includes('right-sidebar-panel'));
-  assert.ok(html.includes('/updates/2026-12-24-tosus/'));
+  assert.ok(html.includes('/updates/2026-12-30-matematicheskaya-socionika-ii/'));
 });
 
 test('release post lists the published materials and an explicit date', async () => {
@@ -91,6 +91,14 @@ test('November release remains in the archive and links to the corrected materia
 });
 
 const datedReleases = [
+  {"slug":"2026-12-25-dualnye-tetrahotomii","date":"2026-12-25","links":["/signs/dualnye-tetrahotomii-sociona/","/signs/tetrahotomii-masshtab/"]},
+  {"slug":"2026-12-25-razdely-teorii","date":"2026-12-25","links":["/theory/","/theory/meta/","/theory/formal/","/theory/semantic/"]},
+  {"slug":"2026-12-26-audiokatalog","date":"2026-12-26","links":["/audio/"]},
+  {"slug":"2026-12-26-3d-modeli","date":"2026-12-26","links":["/theory/formal/3d/","/theory/formal/3d/en/"]},
+  {"slug":"2026-12-28-doklady","date":"2026-12-28","links":["/video/","/video/doklad-formalnaya-socionika/","/video/doklad-teoriya-pokolenij-dihotomij/"]},
+  {"slug":"2026-12-29-opisaniya-timov","date":"2026-12-29","links":["/types/description-methodology/","/types/ai-2026-12/see-r6/","/types/ai-2026-12/iei-r6/"]},
+  {"slug":"2026-12-30-dostoevskiy","date":"2026-12-30","links":["/types/ai-2026-12/","/types/ai-2026-12/eii-r6/"]},
+  {"slug":"2026-12-30-matematicheskaya-socionika-ii","date":"2026-12-30","links":["/theory/formal/ai-research/"]},
   {
     "slug": "2026-11-21-stoimost-konsultaciy",
     "date": "2026-11-21",
@@ -178,8 +186,20 @@ test('dated releases appear newest first, with actual change dates and working m
     const html = await page(path);
     const localFeed = html.match(/<section[^>]*aria-label="Новое"[\s\S]*?<\/section>/)?.[0];
     assert.ok(localFeed);
-    assert.equal(localFeed.match(/<a\s+href="([^"]+)"/)?.[1], '/updates/2026-12-24-tosus/');
-    assert.ok(localFeed.includes('/updates/2026-12-21-audiokonspekty/'));
-    assert.ok(localFeed.includes('/updates/2026-12-21-novyj-domen/'));
+    const visible = [...localFeed.matchAll(/<time datetime="([^"]+)"[^>]*>[^<]*<\/time>\s*<a href="([^"]+)"/g)].map(m => m[2]);
+    assert.equal(visible.length, 3);
+    assert.deepEqual(visible, items.slice(0,3).map(m => m[2]));
   }
+});
+
+
+test('AI mathematical research page is discoverable and links to actual catalog examples', async () => {
+  const hub = await page('/theory/formal/');
+  const research = await page('/theory/formal/ai-research/');
+  const catalog = 'https://shaneri.ru/socionics-formalization/catalog/reader/';
+  assert.ok(hub.includes('href="/theory/formal/ai-research/"'));
+  assert.ok(hub.includes(catalog));
+  assert.ok(research.includes(catalog));
+  assert.ok(research.includes('https://shaneri.ru/socionics-formalization/catalog/reader-en/'));
+  for(const id of ['A0027','A0059','A0121','A0047']) assert.ok(research.includes(catalog+id+'.html'),id);
 });

@@ -11,7 +11,7 @@ const { limit, compact = false, heading = true } = Astro.props;
 const posts = (await getCollection('docs', ({ id, data }) =>
   id.startsWith('updates/') && id !== 'updates/index' && !!data.updateDate && !data.draft
 ))
-  .sort((a, b) => b.data.updateDate!.getTime() - a.data.updateDate!.getTime())
+  .sort((a, b) => b.data.updateDate!.getTime() - a.data.updateDate!.getTime() || b.id.localeCompare(a.id))
   .slice(0, limit);
 const formatter = new Intl.DateTimeFormat('ru-RU', {
   day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
