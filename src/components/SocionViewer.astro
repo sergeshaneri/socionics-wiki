@@ -1,7 +1,5 @@
 ---
 import originals from '../data/socion-originals.json';
-import urls from '../data/sketchfab-links.json';
-import ids from '../data/sketchfab-uids.json';
 import data from '../data/tetrachotomies-scale.json';
 import palette from '../data/socion-palette.json';
 import text from '../data/socion-languages.json';
@@ -18,7 +16,8 @@ const small=model==='functionon'||model==='aspecton';
 const sourceKey=original??(small?'socion-cube':'socion-hypercube');
 const source=originals[sourceKey];
 const info=en?text.originals[sourceKey]:source;
-const uid=original?source.uid:(ids as Record<string,string>)[group?.key??String(n)];
+const hasDiagram=Boolean(t||group);
+const uid=!hasDiagram && original?source.uid:undefined;
 if(uid && !/^[a-f0-9]{32}$/.test(uid))throw Error('Invalid Sketchfab UID');
 const hues=['B','G','R','Y'] as const;
 const names=en?text:data;
@@ -28,13 +27,7 @@ const short=model==='functionon'?text.functions:undefined;
 const types=group?.labels.map((v,i)=>short?short[i]+' · '+v:v)??names.types;
 const hint=en?'Drag to rotate. Select a group to inspect its traits.':'Вращайте схему мышью или пальцем. Выберите группу, чтобы увидеть её признаки.';
 const slug=original??model??String(n).padStart(2,'0');
-const canonical=(urls as Record<string,string>)[group?.key??String(n)];
-const viewer=original?source.url:uid && canonical?.endsWith(uid)?canonical:'https://sketchfab.com/models/'+uid;
 const embed=uid?'https://sketchfab.com/models/'+uid+'/embed':'';
-const cover=uid && !original ? base+'/socion-3d/'+(group?.key??(n+'-'+lang))+'.webp':'';
-const poster=cover?`<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
-*{box-sizing:border-box}body{margin:0;background:#100d20}a{display:flex;height:100vh;justify-content:center;align-items:center;color:white;font:600 16px system-ui;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:contain}span{position:absolute;bottom:6%;padding:12px 19px;border:1px solid #bca5f5;background:#201735ed;border-radius:7px}a:hover span,a:focus span{background:#483170}
-</style><a href="${embed}?autostart=1"><img alt="" src="${cover}"><span>▶ &nbsp; ${en?'View in 3D':'Смотреть в 3D'}</span></a></html>`:undefined;
 const title=t?(en?'Tetrachotomy ':'Тетрахотомия № ')+t.n:group?.title??info.title;
 ---
 <div class="socion" lang={lang}>
@@ -46,12 +39,12 @@ const title=t?(en?'Tetrachotomy ':'Тетрахотомия № ')+t.n:group?.ti
   {original && <p>{info.description}</p>}
   {t && <p>{en?'Traits':'Признаки схемы'} <strong>{t.U.map(i=>signs[i]).join(' · ')}</strong></p>}
   {uid && <>
-    <iframe src={embed} srcdoc={poster} title={title}
+    <iframe src={embed} title={title}
       loading="lazy" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>
-    <a href={viewer}>{en?'Open on Sketchfab':'Открыть в Sketchfab'} ↗</a>
+    <a href={source.url}>{en?'Open on Sketchfab':'Открыть в Sketchfab'} ↗</a>
   </>}
-  {(t||group) && <>
-    <details open={!uid}>
+  {hasDiagram && <>
+    <details open>
       <summary>{en?'Interactive diagram':'Интерактивная схема'}</summary>
       <div class="stage" data-socion={JSON.stringify({t,types,signs,palette,hint,short})}>
         <canvas tabindex="0" aria-label={title+(en?'. Drag or use the arrow keys to rotate.':'. Вращайте перетаскиванием или стрелками клавиатуры.')}></canvas>
