@@ -31,12 +31,15 @@ const article = isArticle
       headline: entry.data.title,
       description: entry.data.description ?? undefined,
       url: Astro.url.toString(),
+      inLanguage: route.entryMeta.lang,
       dateModified: route.lastUpdated?.toISOString(),
       keywords: Array.isArray(entry.data.categories) ? entry.data.categories : undefined,
     })
   : null;
 const articleData = article && entry.id.startsWith('types/типы-по-чурюмову/')
   ? { ...article, author: { '@type': 'Person', name: 'Семён Иванович Чурюмов' } }
+  : article && route.entryMeta.lang === 'en'
+  ? { ...article, author: { '@type': 'Person', name: 'Sergey Shaneri', url: siteBase } }
   : article;
 ---
 

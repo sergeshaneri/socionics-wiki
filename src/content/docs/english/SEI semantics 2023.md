@@ -1,8 +1,11 @@
 ---
-title: SEI semantics 2023
-description: SEI semantics 2023
+title: "SEI (Dumas) - Socionics Type Description (2023)"
+description: "Sensory Ethical Introvert (SEI, Dumas): Sergey Shaneri’s semantic description of the eight Model A functions, dichotomies and small groups. English edition, 2023."
 ---
 
+[All English descriptions](/english/descriptions/) · [Russian description](/types/sei/)
+
+*Sergey Shaneri. English edition, 2023.*
 
 [Ego block 1](https://docs.google.com/document/d/1acC_5KKhB-WCY4m5E5VWlaK1ZWY7RW_feacsaOLx2o0/edit#heading=h.tibri58vw2nh)
 
@@ -32,7 +35,7 @@ description: SEI semantics 2023
 
   
 
-# Ego block
+## Ego block
 
 It's the most important thing in Subject’s personality.
 
@@ -46,7 +49,7 @@ The most important things for SEI are balance and support based on a good attitu
 
 SEI's main principle in all endeavors is balance.
 
-## Leading function
+### Leading function
 
 Leading function creates an image of the world.
 
@@ -66,7 +69,7 @@ More often a Subject comes up with ideas on the topic of this function. 
 
 SEI is primarily set to comfort and harmony, balance in physical world, so they are often thoughtful and practical. They look at everything in terms of value, beauty and pleasantness. They pay a lot of attention to their general condition, how comfortable they are and what they need now. They think and talk a lot about their desires, as well as about needs and conditions of others. They care for relaxation and resource replenishment. They stick to aesthetic consumption. They often have good taste, at least it's consistent and conscious. They are practical and they think about quality of household items and take care of them. SEI is programmed on harmony, well-balanced life (efficient living standards) and emotions. SEI may like soft environment, they pay attention to textures of surrounding surfaces, rely on their feelings, style and sense of balance. They pay a lot of attention to products/clothes/interior items match and they love nature.
 
-## Creative function
+### Creative function
 
 A Subject is guided in the world by their creative function. Its topic is what they think and talk about.
 
@@ -80,7 +83,7 @@ It's very flexible and easily triggered. Its topic is usually discussed with del
 
 They are set on emotional support. They think a lot about their own and others' emotions, about how to cheer people up or make a joke. SEI often speaks artistically, jokes and laughs. They constantly play with emotions, intonation, and humor. They like to induce joy communicating with people. If they find a person who needs encouragement, they are happy to support them. Sometimes SEI is stuck in negative emotions and they can tell about it only to the closest people. In communication they use emotions to maintain harmony. They are prone to be emotionally active communicating with others. They aspire to maintain a harmonic vibe. SEI also pays attention to people's motivation. 
 
-# Super-ego block
+## Super-ego block
 
 Super-ego serves for socialization.
 
@@ -88,7 +91,7 @@ It contains weak functions which a Subject needs to develop. 
 
 SEI considers it their duty to work hard to ensure their future, however, they may be afraid to make a mistake in what they do and it's hard for them to cope with it. It causes their skepticism and deliberation. It also expressed in a dislike of excessive entrepreneurship, which SEI is able to show either due to an unusual upbringing, or in the most critical situation. SEI considers it unacceptable to postpone life support issues for a long time.
 
-## Role function
+### Role function
 
 This topic causes Subject's stress. A Subject mobilizes when they have to interact with the topic of Vulnerable function. 
 
@@ -98,7 +101,7 @@ This topic causes Subject's stress. A Subject mobilizes when they have to intera
 
 A stressful situation for SEI is the one which bounds freedom of expression, especially if it is work-related. They try to wait out difficult situations without interfering. That's how they use the concept of time as a way to solve problems. When they have any issues in their matters, they may start to romanticize and pay little attention to them or hide them so that others wouldn't be able to pay attention. Thus they create an illusion that there are no problems. If they do not know how to fix things, they can refer to someone else's experience. Alternatively they refer to their bad experience and decide that this problem cannot be fixed, unwilling to change their behavior this way.
 
-## Vulnerable function
+### Vulnerable function
 
 The most important topic. If a Subject is not good at this, they won't feel good at all. Each person has their own education in this function. It's important if a person's behavior on this topic corresponds to the idea of what is right or wrong which they and their inner circle have.
 
@@ -108,7 +111,7 @@ The most important topic. If a Subject is not good at this, they won't feel good
 
 It's hardly bearable for SEI if their work is criticized. At the least, it causes their protest and negative attitude. Their activity is the most important thing, it's the heart of the psyche. One should not unnecessarily advise SEI how to do their work more effectively. SEI feels it as an intrusion in the most personal matters. It can be hard for SEI to think through the effectiveness of actions. They may also follow instructions inaccurately because they are too stagnant in their learning of methods. It doesn't mean that they will always do things poorly, it means that they will do as they were educated. They work as they can and they don't accept any restrictions in their work process. This is especially relevant to the topic of self-expression.
 
-# Super-Id block
+## Super-Id block
 
 Super-Id is a child-like block according to which a person demands or expects something from the world.
 
@@ -118,7 +121,7 @@ This is a block of rational egoism, anti-conscience. 
 
 As for people's qualities, SEI appreciates acuteness and logic. SEI respects creative and dedicated people, especially if at the same time they know how to express their thoughts clearly. They are set to search for self-expression.
 
-## Suggestive function
+### Suggestive function
 
 The most pleasant topic. The subject subconsciously expects information on the topic of Suggestive function. It's not easy for a person to pay much attention to it by themselves. It feels nice when someone helps with it.
 
@@ -130,7 +133,7 @@ SEI is practical and precise and due to that they may not pay enough attention t
 
   
 
-## Activating function
+### Activating function
 
 It's the energy mental system. Information on the topic of Activating function gets an emotional response in the subject's consciousness. Constant support on the topic powers up a Subject. A Subject gets de-energized if conditions on this topic are unsatisfactory.
 
@@ -140,13 +143,13 @@ It's the energy mental system. Information on the topic of Activating function g
 
 They are inspired by accurately and clearly structured information. In many situations the may ask "why?" Their mood improves if they are explained how something they are interested in is designed. If SEI cannot understand a situation, imagine it logically, and does not understand the reasons, it might be a sign of their emotional exhaustion. They are “turned off". SEI needs deep communication support.
 
-# Id Block
+## Id Block
 
 Id block is an implementing mental block through which the Subject helps others, provides time, work and product of their activity to society.
 
 SEI uses power to support close ones and their relationships. They form a “balanced and correct” (according to their opinion) approach to life in people.
 
-## Ignoring function
+### Ignoring function
 
 The most unconscious topic.
 
@@ -160,7 +163,7 @@ This function automatically switches on if SEI needs help on its topic.
 
 SEI subconsciously and reflexively regulates the level of pressure in their life. This is especially evident in interactions and relationships. When it is necessary to establish relations or form priorities, they begin to show their willpower, somehow putting pressure. Moreover, they are not consciously aware of this, like it works by itself. Being concentrated they pay a lot of attention to their willpower and goals.
 
-## Demonstrative function
+### Demonstrative function
 
 The Subject provides their product and work through this function.
 
@@ -172,7 +175,7 @@ They can perform the work by themselves if necessary or give specific methodolog
 
 If they feel that others need support on the topic of relationships or priorities they try to help. It can be expressed in SEI's diplomacy when it's necessary to negotiate with others (preferably close ones). SEI can also behave as a mentor pointing out important daily routine activities.
 
-# SEI's dichotomies and small groups characteristics
+## SEI's dichotomies and small groups characteristics
 
 Introvert. Their attention is directed to internal (implicit) objects. They do not like to spread themselves and prefer quality rather than quantity. SEI also expresses it in a great attention to harmony and compatibility, which are the internal characteristics of objects.
 

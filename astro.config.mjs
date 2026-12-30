@@ -50,6 +50,7 @@ export default defineConfig({
 			description: 'Wiki about socionics',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/sergeshaneri/socionics-wiki' }],
 			lastUpdated: true,
+			routeMiddleware: './src/starlightRouteData.ts',
 			locales: {
 				root: {
 					label: 'Русский',

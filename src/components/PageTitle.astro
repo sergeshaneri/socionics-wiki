@@ -6,9 +6,13 @@
 import Breadcrumbs from './Breadcrumbs.astro';
 import CategoryTags from './CategoryTags.astro';
 import HeadingAnchors from './HeadingAnchors.astro';
+import { englishDescriptions, normalizeDescriptionId } from '../lib/english-descriptions.mjs';
 
 const { starlightRoute } = Astro.locals;
 const { entry } = starlightRoute;
+const isEnglish = starlightRoute.entryMeta.lang === 'en';
+const linkedDescription = englishDescriptions.find(x => x.ru === normalizeDescriptionId(entry.id) || (['lii','eie'].includes(x.code) && normalizeDescriptionId(entry.id) === `types/${x.code}`));
+const englishHref = linkedDescription ? import.meta.env.BASE_URL.replace(/\/?$/, '/') + linkedDescription.en + '/' : null;
 const pageTitle = entry.data.title;
 
 const isHome = entry.id === '' || entry.id === 'index' || entry.slug === '';
@@ -27,7 +31,7 @@ const minutes = Math.max(1, Math.round(words / 180));
 // не на splash-лендингах, не на hero-страницах, не на category-хабах.
 const showReadingTime =
   !hasHero && !isHome && !isSplash && !isCategoryHub && words >= 350;
-const readingTimeLabel = `${minutes} мин чтения`;
+const readingTimeLabel = isEnglish ? `${minutes} min read` : `${minutes} мин чтения`;
 
 const categories = entry.data.categories;
 const hasCategories = !hasHero && !isHome && categories && categories.length > 0;
@@ -36,11 +40,12 @@ const hasCategories = !hasHero && !isHome && categories && categories.length > 0
 {!hasHero && <Breadcrumbs />}
 
 <h1 id="_top">{pageTitle}</h1>
+{englishHref && <p class="english-description-link"><a href={englishHref} lang="en">English description{linkedDescription && ['lii','eie','ili'].includes(linkedDescription.code) ? ' (2016 edition)' : ''}</a></p>}
 
 {(showReadingTime || hasCategories) && (
   <div class="page-meta">
     {showReadingTime && (
-      <span class="reading-time" aria-label={`Время чтения: ${readingTimeLabel}`}>
+      <span class="reading-time" aria-label={isEnglish ? `Reading time: ${readingTimeLabel}` : `Время чтения: ${readingTimeLabel}`}>
         {readingTimeLabel}
       </span>
     )}

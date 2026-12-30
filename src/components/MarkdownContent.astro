@@ -6,7 +6,7 @@
  */
 import '@astrojs/starlight/style/markdown.css';
 
-const { entry, lastUpdated } = Astro.locals.starlightRoute;
+const { entry, lastUpdated, entryMeta } = Astro.locals.starlightRoute;
 const isHome = entry.id === '' || entry.id === 'index' || entry.slug === '';
 const isSplash = entry.data.template === 'splash';
 const isCategoryHub =
@@ -28,6 +28,7 @@ const categories = entry.data.categories ?? [];
     >
       <meta itemprop="identifier" content={pageUrl} />
       <meta itemprop="headline" content={entry.data.title} />
+      <meta itemprop="inLanguage" content={entryMeta.lang} />
       <meta itemprop="author" content={/^books\/tosus-[12](?:\.mdx)?$/.test(entry.id) ? "С. И. Чурюмов" : "Сергей Шанэри"} />
       <link itemprop="url" href={pageUrl} />
       {lastUpdated && (

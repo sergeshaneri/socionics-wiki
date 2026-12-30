@@ -1,9 +1,11 @@
 ---
-title: EII v1.5 2026
-description: A semantic description of EII, version 1.5
+title: "EII (Dostoevsky) - Socionics Type Description (v1.5, 2026)"
+description: "Ethical Intuitive Introvert (EII, Dostoevsky): Sergey Shaneri’s semantic description of Model A functions and type characteristics, version 1.5 (2026)."
 ---
 
-# EII
+[All English descriptions](/english/descriptions/) · [Russian original](/types/eii/)
+
+*Sergey Shaneri. Version 1.5, 2026.*
 
 ## How to Read This Description
 
