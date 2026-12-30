@@ -68,3 +68,20 @@ test('the fourteen new translations retain four blocks and eight functions', () 
     assert.ok(!/\bpositions? of Model A\b/i.test(md),code);
   }
 });
+
+
+test('Russian author descriptions have searchable type names, author and indexable canonical URLs', async () => {
+  const local = ['categories/tipy', ...englishDescriptions.map(x=>'types/'+x.code), ...englishDescriptions.filter(x=>['lii','eie'].includes(x.code)).map(x=>x.ru)];
+  const sitemap = fs.readFileSync('dist/sitemap-0.xml','utf8');
+  const seen = new Set();
+  for (const slug of local) {
+    const html = await page(slug);
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    assert.ok(title && title.includes('Сергей Шанэри') && /описани/i.test(title), slug);
+    assert.ok(!seen.has(title), slug);
+    seen.add(title);
+    assert.ok(html.includes('rel="canonical" href="'+canonical+encodeURI(slug)+'/"'),slug);
+    assert.ok(sitemap.includes(canonical+encodeURI(slug)+'/'),slug);
+    assert.ok(!/<meta[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(html),slug);
+  }
+});
